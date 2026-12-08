@@ -123,6 +123,22 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
 @media(max-width:900px){.p{grid-template-columns:minmax(0,1fr)}.p .media{order:-1}}
 @media(max-width:520px){.nums{grid-template-columns:minmax(0,1fr);gap:12px}.dg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
+.lc{grid-column:1/-1;list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(var(--n,5),minmax(0,1fr));border-top:1px solid var(--rule);counter-reset:lc}
+.lc li{padding:14px 18px 0 0;position:relative;counter-increment:lc}
+.lc li::before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:var(--lc)}
+.lc b{display:block;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--lc);margin-bottom:3px}
+.lc span{font-size:14.5px;color:var(--mut);line-height:1.45;display:block}
+@media(max-width:900px){.lc{grid-template-columns:minmax(0,1fr);border-top:0;border-left:1px solid var(--rule);margin-left:4px}.lc li{padding:0 0 12px 18px}.lc li::before{top:6px;left:-5px}.p .lc{order:3}}
+.news{grid-column:1/-1;margin-top:8px}
+.news h4{font:600 15px "IBM Plex Sans",sans-serif;color:var(--mut);margin:0 0 12px}
+.vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.vids figure{margin:0}.vids iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#000}
+.vids figcaption{font-size:14px;color:var(--mut);margin-top:8px}
+@media(max-width:700px){.vids{grid-template-columns:minmax(0,1fr)}}
+.mosaic3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mosaic3 .shot:first-child{grid-column:span 3}.mosaic3 .shot img{height:150px;object-fit:cover}.mosaic3 .shot:first-child img{height:290px}
+@media(max-width:640px){.mosaic3 .shot img{height:100px}.mosaic3 .shot:first-child img{height:200px}}
+
 /* mini cards */
 .sub{font:600 15px "IBM Plex Sans",sans-serif;color:var(--mut);margin:0 0 20px}
 .minis{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:22px;align-items:start}
@@ -157,7 +173,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
 .mosaic{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .mosaic .shot:first-child{grid-column:span 2}
 .mosaic .shot img{height:180px;object-fit:cover}.mosaic .shot:first-child img{height:290px}
-.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:6px 0 14px}
+.gal{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:6px 0 14px}
 .gal .shot img{aspect-ratio:4/3;object-fit:cover}
 @media(max-width:640px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.mosaic .shot img{height:130px}.mosaic .shot:first-child img{height:200px}}
 
@@ -231,7 +247,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
      <figure><button class="shot" data-full="tc-fs-mode.jpg" data-cap="TransCAD: nested logit mode choice."><img src="tc-fs-mode.jpg" alt="TransCAD nested logit model"></button><figcaption>3 Mode choice</figcaption></figure>
      <figure><button class="shot" data-full="tc-fs-assign.jpg" data-cap="TransCAD: user-equilibrium traffic assignment."><img src="tc-fs-assign.jpg" alt="TransCAD traffic assignment settings"></button><figcaption>4 Assignment</figcaption></figure>
     </div></div></details></figure>
-   <figure class="sw"><button class="shot" data-full="vis-signals.jpg" data-cap="PTV VISSIM: four-phase signal program with pedestrian phases."><img src="vis-signals.jpg" alt="VISSIM signal program"></button><h3>PTV VISSIM</h3><p>Microsimulation and signal design for cars, trams, bikes and pedestrians.</p></figure>
+   <figure class="sw"><button class="shot" data-full="vis-signals.jpg" data-cap="PTV VISSIM: four-phase signal program with pedestrian phases."><img src="vis-signals.jpg" alt="VISSIM signal program"></button><h3>PTV VISSIM and Viswalk</h3><p>Microsimulation and signal design for cars, trams, bikes and pedestrians.</p></figure>
    <figure class="sw"><button class="shot" data-full="tsm-qgis.jpg" data-cap="QGIS with AequilibraE: travel times across the Chicago network."><img src="tsm-qgis.jpg" alt="QGIS travel time map with skim table"></button><h3>AequilibraE and QGIS</h3><p>Assignment, skims and public transport on city-scale networks.</p></figure>
   </div>
   <div class="swl">
@@ -257,30 +273,31 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
    <div>
     <span class="role">Built end to end</span>
     <h3>Metro Tunnel: how many trips leave the car?</h3>
-    <p class="one">A mode-choice model estimated from Victoria's household travel survey, then applied to Sunbury-line trips to Parkville with a train trip about 17 minutes faster.</p>
-    <div class="nums"><div><strong>+5 points</strong><span>public transport share, 9.4% to 14.6%</span></div><div><strong>−5 points</strong><span>car share, 88.0% to 83.0%</span></div><div><strong>31,876</strong><span>survey trips used to estimate the model</span></div></div>
+    <p class="one">A mode-choice model estimated on Melbourne's household travel survey, calibrated to the Sunbury line to Parkville corridor, then tested with train trips 10 to 20 minutes faster.</p>
+    <div class="nums"><div><strong>+6 to +13</strong><span>points of public transport share</span></div><div><strong>10–20 min</strong><span>faster train trips tested</span></div><div><strong>31,876</strong><span>survey trips used to estimate the model</span></div></div>
     <details><summary>Details</summary><div class="d">
-     <ul><li>Prepared VISTA survey data in PostgreSQL</li><li>Estimated the model in TransCAD: 15 parameters, adjusted ρ² 0.685</li><li>Applied the scenario to 122 surveyed Sunbury-line trips to Parkville, expanded by survey weights</li></ul>
+     <ul><li>Prepared VISTA survey data in PostgreSQL</li><li>Estimated the model in TransCAD: 15 parameters, adjusted ρ² 0.685</li><li>Calibrated mode constants so the base case matches the shares surveyed in this corridor</li><li>Applied the scenario to 122 surveyed trips, expanded to about 54,000 weekday trips</li></ul>
      <div class="dg" style="--n:2">
       <figure><button class="shot" data-full="tc-tc-estimate.jpg" data-cap="The mode-choice model in TransCAD with estimated coefficients."><img src="tc-tc-estimate.jpg" alt="TransCAD logit estimation window"></button><figcaption>Model in TransCAD</figcaption></figure>
       <figure><button class="shot" data-full="tc-tc-probs.jpg" data-cap="Mode probabilities for every surveyed trip after the tunnel opens."><img src="tc-tc-probs.jpg" alt="TransCAD table of mode probabilities"></button><figcaption>Scenario output</figcaption></figure>
      </div>
-     <p>The 17 minutes is the median saving in train travel time for these trips. I also ran this question as a course project in Transport Systems.</p>
+     <p>Car share falls from 49% to between 43% and 37%. I also ran this question as a course project in Transport Systems.</p>
      <p class="tl"><b>Tools</b> TransCAD, Python, PostgreSQL</p>
     </div></details>
    </div>
    <figure class="media panel" style="margin:0">
-    <h4>Public transport share rises by about 5 points</h4>
-    <div class="fig" id="shift" role="img" aria-label="Mode shares before and after: car 88.0 to 83.0 percent, public transport 9.4 to 14.6 percent"><svg id="shiftsvg"></svg></div>
-    <p class="cap">Open dot before, filled dot after. A first-order estimate: car times are held fixed and no new trips are added.</p>
+    <h4>Public transport share for trips to Parkville, by time saved</h4>
+    <div class="bars" id="mtbars"></div>
+    <p class="cap">Share of weekday trips from the Sunbury line catchment to Parkville. The Victorian Government has published savings of up to 20 minutes to Parkville. Indicative: 122 surveyed trips, car times held fixed.</p>
    </figure>
+   <ol class="lc" style="--n:5"><li><b>Need</b><span>How many car trips would a faster train to Parkville replace?</span></li><li><b>Data</b><span>Household travel survey: 31,876 trips, five modes</span></li><li><b>Model</b><span>Mode-choice model estimated in TransCAD</span></li><li><b>Check</b><span>The city-wide model gave 9% public transport; the survey shows 49% here, so I calibrated it</span></li><li><b>Result</b><span>10 to 20 minutes faster: public transport rises from 49% to 55–62%</span></li></ol>
   </article>
 
   <article class="p" id="carbon">
    <div>
     <span class="role">Planned and supervised</span>
     <h3>Household carbon footprint and travel demand</h3>
-    <p class="one">Survey trips turned into household CO2, then into the trip distribution and mode choice models behind a strategic plan.</p>
+    <p class="one">Which households produce the most travel CO2, and why? Survey trips turned into a carbon footprint for every household, then into demand models.</p>
     <div class="nums"><div><strong>14×</strong><span>CO2 per km, driving alone against bus</span></div><div><strong>307</strong><span>zones in the trip matrix</span></div><div><strong>6</strong><span>travel modes modelled</span></div></div>
     <details><summary>Details</summary><div class="d">
      <ul><li>Set the project and guided each student through data, code and model choices</li><li>Regression of household CO2; gravity model; logit and nested logit</li></ul>
@@ -293,6 +310,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
     <div class="bars" id="co2bars"></div>
     <p class="cap">Grams of CO2 per passenger-km.</p>
    </figure>
+   <ol class="lc" style="--n:5"><li><b>Need</b><span>Which households produce the most travel CO2, and why?</span></li><li><b>Data</b><span>Survey trips by mode and distance, with emission factors</span></li><li><b>Model</b><span>Regression for CO2, gravity model, logit mode choice</span></li><li><b>Result</b><span>Car ownership and living outside Melbourne raise CO2 most; apartments lower it</span></li><li><b>Use</b><span>Shows where policy can cut emissions fastest</span></li></ol>
   </article>
 
   <article class="p" id="chicago">
@@ -311,6 +329,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
     </div></details>
    </div>
    <figure class="media" style="margin:0"><button class="shot" data-full="tsm-map-pair.jpg" data-cap="Travel time from the CBD: free flow (top) and morning peak (bottom). Student project output."><img src="tsm-map-pair.jpg" alt="Two maps of travel time from the CBD, free flow and congested"></button><figcaption class="cap">Travel time from the CBD: free flow (top), morning peak (bottom).</figcaption></figure>
+   <ol class="lc" style="--n:5"><li><b>Need</b><span>Where is the network congested, and what would an upgrade do?</span></li><li><b>Data</b><span>Chicago road network, demand matrices and GTFS feeds</span></li><li><b>Model</b><span>Equilibrium assignment with three algorithms</span></li><li><b>Result</b><span>Biconjugate Frank–Wolfe converged fastest; rerouting changes the benefit of an upgrade</span></li><li><b>Use</b><span>Travel-time maps for car and public transport</span></li></ol>
   </article>
 
   <p class="sub">AI for demand modelling: my research</p>
@@ -373,6 +392,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
     <p class="cap" style="margin:16px 0 8px;font-weight:600;color:var(--ink)">Electric</p>
     <div class="bars" id="fleete"></div>
    </figure>
+   <ol class="lc" style="--n:5"><li><b>Need</b><span>Can electric buses run today's timetable?</span></li><li><b>Data</b><span>PTV timetables for seven routes and depot travel times</span></li><li><b>Plan</b><span>Vehicle schedules with interlining and midday charging</span></li><li><b>Result</b><span>14 electric buses instead of 21, against 13 for diesel</span></li><li><b>Use</b><span>Fleet size and energy cost for a business case</span></li></ol>
   </article>
 
   <article class="p" id="swanston">
@@ -392,6 +412,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
     </div></details>
    </div>
    <figure class="media" style="margin:0"><button class="shot" data-full="vis-conflicts.jpg" data-cap="Conflict areas in VISSIM: protected right turns (left), permissive right turns (right). Student project output."><img src="vis-conflicts.jpg" alt="Two VISSIM views of an intersection with conflict areas"></button><figcaption class="cap">Conflict areas: protected right turns (left), permissive (right).</figcaption></figure>
+   <ol class="lc" style="--n:5"><li><b>Need</b><span>Safer or faster right turns on a tram corridor?</span></li><li><b>Data</b><span>Site counts, tram timetables and pedestrian counters</span></li><li><b>Model</b><span>VISSIM network with four modes and two signal plans</span></li><li><b>Result</b><span>Permissive: 18 s delay but many conflicts. Protected: 77 s</span></li><li><b>Use</b><span>Protected turns recommended for this corridor</span></li></ol>
   </article>
  </div>
 </section>
@@ -411,32 +432,43 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
      <ul><li>Built the in-vehicle data-collection dashboard</li><li>Developed and integrated cameras, LiDAR, GNSS and IMU</li><li>Ran field data collection and quality checks</li></ul>
      <div class="gal">
       <button class="shot" data-full="rs-hw-wiring.jpg" data-cap="Wiring the sensor box."><img src="rs-hw-wiring.jpg" alt="Sensor box wiring"></button>
-      <button class="shot" data-full="rs-hw-highend.jpg" data-cap="LiDAR and camera rig."><img src="rs-hw-highend.jpg" alt="LiDAR and camera rig"></button>
+      <button class="shot" data-full="rs-ai-street.jpg" data-cap="A pothole detected on a local street."><img src="rs-ai-street.jpg" alt="Detected pothole"></button>
+      <button class="shot" data-full="rs-veh-racv.jpg" data-cap="The RACV patrol vehicle that carries the system."><img src="rs-veh-racv.jpg" alt="RACV patrol vehicle"></button>
       <button class="shot" data-full="rs-veh-windscreen.jpg" data-cap="Camera unit in the vehicle."><img src="rs-veh-windscreen.jpg" alt="Camera inside a windscreen"></button>
       <button class="shot" data-full="rs-data-map.jpg" data-cap="3,284 detections on a test route, by defect type."><img src="rs-data-map.jpg" alt="Map of detections on a test route"></button>
      </div>
      <button class="pc" data-full="rs-paper-review.jpg" data-cap="Journal of Infrastructure Preservation and Resilience, 2026."><img src="rs-paper-review.jpg" alt="First page of the sensor suite review"><span><b>Journal paper, 2026</b>Co-author</span></button>
-     <p><a class="lk" href="https://www.racv.com.au/about-racv/newsroom/pothole-patrol.html">RACV story</a><a class="lk" href="https://www.youtube.com/watch?v=FNFoFT8b2HE">ABC News</a><a class="lk" href="https://www.youtube.com/watch?v=YvdD4xM0vX4">7NEWS</a></p>
-     <p class="tl"><b>Tools</b> Python, YOLO, PyTorch, NVIDIA Jetson</p>
+          <p class="tl"><b>Tools</b> Python, YOLO, PyTorch, NVIDIA Jetson</p>
     </div></details>
    </div>
-   <div class="media mosaic">
-    <button class="shot" data-full="rs-veh-racv.jpg" data-cap="The RACV patrol vehicle that carries the system."><img src="rs-veh-racv.jpg" alt="RACV roadside assistance vehicle"></button>
+   <div class="media mosaic3">
+    <button class="shot" data-full="rs-team-racv.jpg" data-cap="The RoughSense project team with the RACV patrol vehicle. Photo: RACV."><img src="rs-team-racv.jpg" alt="Project team standing in front of the RACV patrol vehicle"></button>
+    <button class="shot" data-full="rs-hw-highend.jpg" data-cap="High-end sensor suite: LiDAR and camera."><img src="rs-hw-highend.jpg" alt="LiDAR and camera sensor rig"></button>
+    <button class="shot" data-full="rs-hw-lowend.jpg" data-cap="Low-cost camera unit."><img src="rs-hw-lowend.jpg" alt="Low-cost camera unit"></button>
     <button class="shot" data-full="rs-data-dashboard.jpg" data-cap="The data-collection dashboard I built."><img src="rs-data-dashboard.jpg" alt="Data-collection dashboard"></button>
-    <button class="shot" data-full="rs-ai-street.jpg" data-cap="A pothole detected on a local street."><img src="rs-ai-street.jpg" alt="Detected pothole"></button>
+    <p class="cap" style="grid-column:1/-1;margin:0">The project team with the RACV patrol vehicle (photo: RACV), the two sensor suites, and my data-collection dashboard.</p>
    </div>
+   <ol class="lc" style="--n:5"><li><b>Need</b><span>Find road defects before complaints arrive</span></li><li><b>Design</b><span>A low-cost camera unit and a LiDAR rig</span></li><li><b>Build</b><span>Cameras, LiDAR, GNSS, IMU and an edge computer</span></li><li><b>Collect</b><span>Field drives with my in-vehicle dashboard</span></li><li><b>Deliver</b><span>AI detection, defect maps and reports to the funder</span></li></ol>
+   <div class="news"><h4>In the news</h4><div class="vids">
+    <figure><iframe src="https://www.youtube-nocookie.com/embed/FNFoFT8b2HE" title="ABC News report on the RACV pothole patrol" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe><figcaption>ABC News</figcaption></figure>
+    <figure><iframe src="https://www.youtube-nocookie.com/embed/YvdD4xM0vX4" title="7NEWS report on the RACV pothole patrol" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe><figcaption>7NEWS · <a class="lk" href="https://www.racv.com.au/about-racv/newsroom/pothole-patrol.html">RACV story</a></figcaption></figure>
+   </div></div>
   </article>
 
   <div class="minis" style="--n:2">
    <article class="m" id="crowd">
     <div class="mm"><div class="loop"><div><strong>1</strong><b>Simulate</b><span>Move every pedestrian one step</span></div><div><strong>2</strong><b>Observe</b><span>Counts from cameras and gates</span></div><div><strong>3</strong><b>Correct</b><span>Pull the model back to reality</span></div></div></div>
-    <h3>Live crowd simulation</h3>
-    <p class="one">How pedestrian simulations can correct themselves as sensor data arrive.</p>
+    <h3>Pedestrian and crowd modelling</h3>
+    <p class="one">A new model of how pedestrians move, and a review of crowd simulations that correct themselves with live data.</p>
     <p class="fact"><strong>137</strong>sources reviewed, 4 filter methods compared</p>
     <details><summary>Details</summary><div class="d">
      <button class="pc" data-full="da-paper.jpg" data-cap="Published in Mathematics, 2023."><img src="da-paper.jpg" alt="First page of the data assimilation paper"><span><b>Mathematics, 2023</b>First author</span></button>
-     <p>Particle and Kalman filters for agent-based models of stations and events.</p>
-     <a class="lk" href="https://doi.org/10.3390/math11204296">Read the paper</a>
+     <p>Review: particle and Kalman filters for agent-based models of stations and events.</p>
+     <button class="pc" data-full="st-paper.jpg" data-cap="Spacetime metric for pedestrian movement. arXiv, 2022."><img src="st-paper.jpg" alt="First page of the spacetime metric paper"><span><b>arXiv, 2022</b>Sole author</span></button>
+     <p><b style="color:var(--ink)">Spacetime metric for pedestrian movement</b>: a model where obstacles and other people bend the space each walker moves through, so the shortest path avoids them.</p>
+     <button class="shot" data-full="st-geometry.jpg" data-cap="The geometry one pedestrian sees: another walker appears as a bump to walk around. Figures from the paper." style="margin-bottom:12px"><img src="st-geometry.jpg" alt="Surface and contour plots of the pedestrian spacetime geometry"></button>
+     <p class="tl"><b>Tools</b> Python, PTV Viswalk</p>
+     <a class="lk" href="https://doi.org/10.3390/math11204296">Review paper</a><a class="lk" href="https://arxiv.org/abs/2211.10792">Pedestrian model paper</a>
     </div></details>
    </article>
    <article class="m" id="gaps">
@@ -491,7 +523,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
    <div>
     <h3>Education</h3>
     <div class="ci"><div><b>PhD, Transport Engineering</b><span>University of Melbourne, 2025 · Melbourne Research Scholarship</span></div></div>
-    <div class="ci"><div><b>Bachelor of Civil Engineering</b><span>University of Tehran, 2019 · Ranked 3rd in the faculty</span></div></div>
+    <div class="ci"><div><b>Bachelor of Civil Engineering</b><span>University of Tehran, 2019 · Faculty of Engineering award for academic rank</span></div></div>
     <h3>Professional</h3>
     <div class="ci"><div><b>Civil Engineer skills assessment</b><span>Engineers Australia · includes one year of assessed work experience</span></div></div>
     <div class="ci"><div><b>OpenPaths EMME</b><span>Bentley Systems, 2026 · ID C553654</span></div></div>
@@ -525,18 +557,6 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
 
 <script>
 {
-const SH=[['Car',88.04,82.99],['Public transport',9.36,14.57],['Cycling',1.33,1.21],['Walking',0.99,0.97],['Taxi',0.28,0.26]];
-const fs=document.getElementById('shiftsvg'),fb=document.getElementById('shift');
-function drawShift(){
- const W=fb.clientWidth,H=fb.clientHeight,nar=W<420,lw=nar?100:128,rw=nar?118:116,fz=nar?13:14.5,x0=lw,x1=W-rw,top=26,rh=(H-top-6)/SH.length,X=v=>x0+v/100*(x1-x0);
- let h='';
- for(const v of [0,25,50,75,100])h+=`<line x1="${X(v)}" x2="${X(v)}" y1="${top-6}" y2="${H-6}" stroke="var(--rule)"/>${(nar&&v%50)?'':`<text x="${X(v)}" y="${top-12}" text-anchor="middle" font-size="12" fill="var(--mut)">${v}%</text>`}`;
- SH.forEach((d,i)=>{const y=top+rh*i+rh/2,hot=i===1,col=hot?'var(--s)':'var(--mut)';
-  h+=`<text x="0" y="${y+5}" font-size="${fz}" fill="var(--ink)" font-weight="${hot?600:400}">${nar&&i===1?'Public transp.':d[0]}</text><line x1="${X(d[1])}" x2="${X(d[2])}" y1="${y}" y2="${y}" stroke="${col}" stroke-width="4"/><circle cx="${X(d[1])}" cy="${y}" r="6" fill="var(--card)" stroke="${col}" stroke-width="2.5"/><circle cx="${X(d[2])}" cy="${y}" r="6" fill="${col}"/><text x="${W}" y="${y+5}" text-anchor="end" font-size="${fz}" fill="${hot?'var(--s)':'var(--ink)'}" font-weight="${hot?600:400}">${d[1].toFixed(1)} → ${d[2].toFixed(1)}%</text>`});
- fs.innerHTML=h;
-}
-new ResizeObserver(drawShift).observe(fb);
-
 const cs=document.getElementById('crestsvg'),cb=document.getElementById('crest');
 function drawCrest(){
  const W=cb.clientWidth,H=cb.clientHeight,l=40,r=14,t=14,b=30,X=x=>l+x/300*(W-l-r),Y=y=>t+(101-y)/(101-91)*(H-t-b);
@@ -553,6 +573,7 @@ new ResizeObserver(drawCrest).observe(cb);
 const bars=(id,rows,max,fmt,hi)=>{document.getElementById(id).innerHTML=rows.map(([k,v])=>`<div class="bar${k===hi?' hi':''}"><span>${k}</span><i><b style="width:${Math.max(1.5,max(v))}%"></b></i><em>${fmt(v)}</em></div>`).join('')};
 const DU=[['Logit A',68.3],['Logit B',69.3],['Lattice net',70.5],['Neural net',72.1],['Tuned neural net',74.4],['DUET',77.3]];
 document.getElementById('duetdots').innerHTML=DU.map(([k,v])=>`<div class="drow${k==='DUET'?' hi':''}"><span>${k}</span><i><b style="left:${(v-65)/15*100}%"></b></i><em>${v.toFixed(1)}%</em></div>`).join('');
+bars('mtbars',[['Today',48.7],['10 min faster',55.2],['15 min faster',58.4],['20 min faster',61.5]],v=>v/70*100,v=>v.toFixed(0)+'%','15 min faster');
 bars('co2bars',[['Car, alone',243.8],['Car, two people',121.9],['Motorcycle',119.6],['Train',28.6],['Tram',20.2],['Bus',17.7],['Walk or bike',0]],v=>v/243.8*100,v=>v.toFixed(v%1?1:0),'Car, alone');
 bars('fleetd',[['No interlining',15],['Interlining',13]],v=>v/21*100,v=>v,'Interlining');
 bars('fleete',[['Overnight only',21],['Midday charging',18],['+ Interlining',15],['Fine-tuned',14]],v=>v/21*100,v=>v,'Fine-tuned');
