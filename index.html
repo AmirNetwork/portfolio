@@ -129,6 +129,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
 .lc b{display:block;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--lc);margin-bottom:3px}
 .lc span{font-size:14.5px;color:var(--mut);line-height:1.45;display:block}
 @media(max-width:900px){.lc{grid-template-columns:minmax(0,1fr);border-top:0;border-left:1px solid var(--rule);margin-left:4px}.lc li{padding:0 0 12px 18px}.lc li::before{top:6px;left:-5px}.p .lc{order:3}}
+.chain{margin:-14px 0 0}.chaincap{font-size:14.5px;color:var(--mut);margin:14px 0 44px}
 .news{grid-column:1/-1;margin-top:8px}
 .news h4{font:600 15px "IBM Plex Sans",sans-serif;color:var(--mut);margin:0 0 12px}
 .vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
@@ -254,8 +255,8 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
    <div><b>OpenPaths EMME</b><span>Strategic network modelling. Bentley certificate, 2026.</span></div>
    <div><b>Aimsun Next</b><span>Micro and mesoscopic traffic simulation.</span></div>
    <div><b>SIDRA INTERSECTION</b><span>Intersection capacity and performance.</span></div>
-   <div><b>Biogeme</b><span>Logit and nested logit estimation.</span></div>
-   <div><b>Python, PostgreSQL</b><span>Data pipelines, model automation, analysis.</span></div>
+   <div><b>CARLA</b><span>Autonomous-vehicle driving simulation.</span></div>
+   <div><b>Python, PostgreSQL, Biogeme</b><span>Data pipelines and choice model estimation.</span></div>
    <div><b>AI and machine learning</b><span>PyTorch, LLM fine-tuning and RAG, YOLO.</span></div>
    <div><b>AutoCAD, Civil 3D</b><span>Road geometric design.</span></div>
    <div><b>LiDAR, GNSS, IMU</b><span>Sensor integration on NVIDIA Jetson.</span></div>
@@ -268,6 +269,8 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
  <div class="wrap">
   <nav class="tabs" aria-label="Project areas"><a href="#strategic" style="--lc:var(--s)">Strategic</a><a href="#operational" style="--lc:var(--o)">Operational</a><a href="#realtime" style="--lc:var(--r)">Real-time</a></nav>
   <div class="lvh"><i>01</i><h2>Strategic planning</h2><p>Years ahead: where should we invest?</p></div>
+  <ol class="lc chain" style="--n:4"><li><b>1 Trip generation</b><span>Cross-classification by household type</span></li><li><b>2 Trip distribution</b><span>Gravity model, calibrated deterrence function</span></li><li><b>3 Mode choice</b><span>Logit and nested logit</span></li><li><b>4 Assignment</b><span>User equilibrium: MSA, Frank–Wolfe, biconjugate Frank–Wolfe</span></li></ol>
+  <p class="chaincap">The projects below cover the full four-step chain.</p>
 
   <article class="p" id="metro">
    <div>
@@ -455,7 +458,19 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
    </div></div>
   </article>
 
-  <div class="minis" style="--n:2">
+  <div class="minis">
+   <article class="m" id="carla">
+    <div class="mm"><div class="loop"><div><strong>1</strong><b>Detect</b><span>Sensor detections, some of them fake</span></div><div><strong>2</strong><b>Filter</b><span>Reject the fake ones early</span></div><div><strong>3</strong><b>Track</b><span>Vehicles stay tracked in real time</span></div></div></div>
+    <h3>Autonomous-vehicle simulation in CARLA</h3>
+    <p class="one">Driving-simulator tests of a tracking filter that keeps following vehicles when false detections are injected.</p>
+    <p class="fact"><strong>IEEE TSP</strong>published 2026, co-author</p>
+    <details><summary>Details</summary><div class="d">
+     <button class="pc" data-full="tsp-paper.jpg" data-cap="IEEE Transactions on Signal Processing, 2026."><img src="tsp-paper.jpg" alt="Header of the IEEE Transactions on Signal Processing paper"><span><b>IEEE Trans. Signal Processing, 2026</b>Co-author</span></button>
+     <p>My part: the CARLA simulation. The filter rejects ghost measurements early, so tracking stays accurate and fast under attack.</p>
+     <p class="tl"><b>Tools</b> CARLA, Python</p>
+     <a class="lk" href="https://doi.org/10.1109/TSP.2026.3697369">Read the paper</a>
+    </div></details>
+   </article>
    <article class="m" id="crowd">
     <div class="mm"><div class="loop"><div><strong>1</strong><b>Simulate</b><span>Move every pedestrian one step</span></div><div><strong>2</strong><b>Observe</b><span>Counts from cameras and gates</span></div><div><strong>3</strong><b>Correct</b><span>Pull the model back to reality</span></div></div></div>
     <h3>Pedestrian and crowd modelling</h3>
