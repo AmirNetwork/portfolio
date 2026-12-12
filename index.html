@@ -254,7 +254,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
   <div class="swl">
    <div><b>OpenPaths EMME</b><span>Strategic network modelling. Bentley certificate, 2026.</span></div>
    <div><b>Aimsun Next</b><span>Micro and mesoscopic traffic simulation.</span></div>
-   <div><b>SIDRA INTERSECTION</b><span>Intersection capacity and performance.</span></div>
+   <div><b>SIDRA INTERSECTION</b><span>Signal options to DTP intersection modelling guidelines.</span></div>
    <div><b>CARLA</b><span>Autonomous-vehicle driving simulation.</span></div>
    <div><b>Python, PostgreSQL, Biogeme</b><span>Data pipelines and choice model estimation.</span></div>
    <div><b>AI and machine learning</b><span>PyTorch, LLM fine-tuning and RAG, YOLO.</span></div>
@@ -376,6 +376,27 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
  <div class="wrap">
   <nav class="tabs" aria-label="Project areas"><a href="#strategic" style="--lc:var(--s)">Strategic</a><a href="#operational" style="--lc:var(--o)">Operational</a><a href="#realtime" style="--lc:var(--r)">Real-time</a></nav>
   <div class="lvh"><i>02</i><h2>Operational planning</h2><p>Days to months: how do we run the network?</p></div>
+
+  <article class="p" id="melville">
+   <div>
+    <span class="role">Built end to end</span>
+    <h3>Melville Road and Albion Street: walk-first signals on a tram route</h3>
+    <p class="one">Pedestrians at this Brunswick West crossroads have been hit by right-turning drivers. A SIDRA model built to the DTP intersection modelling guidelines tested a 6-second head start for people walking, with and without a peak-hour right-turn ban.</p>
+    <div class="nums"><div><strong>0.88</strong><span>degree of saturation, recommended option (limit 0.90)</span></div><div><strong>1.06</strong><span>with the head start alone: over capacity</span></div><div><strong>+4 s</strong><span>average delay per person</span></div></div>
+    <details><summary>Details</summary><div class="d">
+     <ul><li>12 months of SCATS counts at three signal sites; upstream arrivals checked against stop-line throughput</li><li>Design day set at the 30th busiest peak hour of the year</li><li>Trams and buses as separate classes; options compared on delay per person</li><li>Turning flows estimated from approach and exit counts; lane flows calibrated to SCATS (GEH under 1.5)</li><li>Head start alone fails in the PM peak; banning the small Melville Road right turns frees the tram lanes and pays for it</li></ul>
+     <div class="dg" style="--n:3">
+      <figure><button class="shot" data-full="sidra-map.jpg" data-cap="Study intersection and the SCATS sites used to check demand. Base map data: OpenStreetMap contributors."><img src="sidra-map.jpg" alt="Map of Melville Road with the study intersection and nearby SCATS sites"></button><figcaption>SCATS sites</figcaption></figure>
+      <figure><button class="shot" data-full="sidra-demand.jpg" data-cap="Southbound arrivals 256 m upstream against the stop-line count: demand, not just throughput."><img src="sidra-demand.jpg" alt="Chart comparing upstream arrivals with stop-line throughput"></button><figcaption>Demand check</figcaption></figure>
+      <figure><button class="shot" data-full="sidra-phasing.jpg" data-cap="SIDRA phasing for the recommended option: 6 s late start for vehicles, no right-turn arrows from Melville Road."><img src="sidra-phasing.jpg" alt="SIDRA phasing and timing dialog"></button><figcaption>Signal phasing</figcaption></figure>
+     </div>
+     <p>Independent study, 2026, using DTP open SCATS and signal data and the DTP Transport Modelling Guidelines, Volume 5 (2025). The model is calibrated but not fully validated: a queue survey and SCATS phase history would be needed.</p>
+     <p class="tl"><b>Tools</b> SIDRA INTERSECTION, Python</p>
+    </div></details>
+   </div>
+   <figure class="media" style="margin:0"><button class="shot" data-full="sidra-dos-options.jpg" data-cap="SIDRA degree of saturation by lane, PM design day: head start alone (left) and with the peak right-turn ban (right). SIDRA educational licence."><img src="sidra-dos-options.jpg" alt="Two SIDRA lane saturation diagrams side by side"></button><figcaption class="cap">SIDRA lane saturation, PM peak: head start alone (left), recommended option (right).</figcaption></figure>
+   <ol class="lc" style="--n:5"><li><b>Need</b><span>Right-turning drivers hit pedestrians. Can the signals help?</span></li><li><b>Data</b><span>A year of SCATS counts at three sites and the signal sheet</span></li><li><b>Model</b><span>SIDRA to DTP guidelines, with trams, buses and person delay</span></li><li><b>Result</b><span>Head start alone: 1.06. With the peak right-turn ban: 0.88</span></li><li><b>Use</b><span>A low-cost signal and signage change for DTP and council review</span></li></ol>
+  </article>
 
   <article class="p" id="bus">
    <div>
