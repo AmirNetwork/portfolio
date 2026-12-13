@@ -253,7 +253,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
   </div>
   <div class="swl">
    <div><b>OpenPaths EMME</b><span>Strategic network modelling. Bentley certificate, 2026.</span></div>
-   <div><b>Aimsun Next</b><span>Micro and mesoscopic traffic simulation.</span></div>
+   <div><b>Aimsun Next</b><span>Corridor micro-simulation with signals, trams and scenario testing.</span></div>
    <div><b>SIDRA INTERSECTION</b><span>Signal options to DTP intersection modelling guidelines.</span></div>
    <div><b>CARLA</b><span>Autonomous-vehicle driving simulation.</span></div>
    <div><b>Python, PostgreSQL, Biogeme</b><span>Data pipelines and choice model estimation.</span></div>
@@ -397,6 +397,28 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
    </div>
    <figure class="media" style="margin:0"><button class="shot" data-full="sidra-dos-options.jpg" data-cap="SIDRA degree of saturation by lane, PM design day: head start alone (left) and with the peak right-turn ban (right). SIDRA educational licence."><img src="sidra-dos-options.jpg" alt="Two SIDRA lane saturation diagrams side by side"></button><figcaption class="cap">SIDRA lane saturation, PM peak: head start alone (left), recommended option (right).</figcaption></figure>
    <ol class="lc" style="--n:5"><li><b>Need</b><span>Right-turning drivers hit pedestrians. Can the signals help?</span></li><li><b>Data</b><span>A year of SCATS counts: peaks, seasonality and a design day</span></li><li><b>Model</b><span>SIDRA to DTP guidelines, with trams, buses and person delay</span></li><li><b>Result</b><span>Head start alone: 1.06. With the peak right-turn ban: 0.88</span></li><li><b>Use</b><span>A low-cost signal and signage change for DTP and council review</span></li></ol>
+  </article>
+
+  <article class="p" id="melville-aimsun">
+   <div>
+    <span class="role">Built end to end</span>
+    <h3>Melville Road corridor: safer crossings on a tram route, tested in Aimsun</h3>
+    <p class="one">After a pedestrian death at Hope Street, an Aimsun Next model of the 1.5 km route 58 corridor tested walk head starts at three signals, a right-turn ban and a 40 km/h limit in the morning peak.</p>
+    <div class="nums"><div><strong>+5%</strong><span>vehicle hours with head starts and the turn ban</span></div><div><strong>+26 s</strong><span>per tram trip when 40 km/h is added</span></div><div><strong>12 / 12</strong><span>approach flows within GEH 3 of the counts</span></div></div>
+    <details><summary>Details</summary><div class="d">
+     <ul><li>OpenStreetMap network cleaned in Aimsun, 8 zones, OD matrix estimated from SCATS counts at three signals; signal timings and change intervals from the DTP signal sheets</li><li>Route 58 trams in the centre lanes as their own vehicle type, with timetable and dwell times at 8 stops</li><li>Options stored as a policy (turn closures) and an attribute override (40 km/h), never typed into the base network; 6 scenarios with the same 7 seeds each</li><li>Calibrated to SCATS: all 12 approaches under GEH 3, total within 1.8%. Early runs sent traffic down a local street; one route choice setting fixed it and was kept for every scenario</li><li>Every run checked on its own: 9 of 43 locked up in a junction box, were left out and replaced with extra seeds, and the cause is reported</li><li>40 km/h on Melville Road alone moves about 150 vehicles an hour onto Pearson Street, so it is recommended as an area package</li></ul>
+     <div class="dg" style="--n:4">
+      <figure><button class="shot" data-full="aimsun-poster.jpg" data-cap="Project poster, A3. Base map data: OpenStreetMap contributors."><img src="aimsun-poster.jpg" alt="Project poster: safer Melville Road, Aimsun corridor study"></button><figcaption>Poster</figcaption></figure>
+      <figure><button class="shot" data-full="aimsun-geh.jpg" data-cap="Base model against SCATS counts at 12 approaches. All within GEH 3."><img src="aimsun-geh.jpg" alt="Scatter of modelled against counted approach flows"></button><figcaption>Calibration</figcaption></figure>
+      <figure><button class="shot" data-full="aimsun-lockups.jpg" data-cap="Lock-up check: cars stuck in the junction box (left) and vehicle hours climbing in three design-day seeds (right). These runs were left out."><img src="aimsun-lockups.jpg" alt="Gridlocked junction and time series of vehicle hours by seed"></button><figcaption>Run check</figcaption></figure>
+      <figure><button class="shot" data-full="aimsun-vht.jpg" data-cap="Vehicle hours by scenario, mean of good runs with each run shown."><img src="aimsun-vht.jpg" alt="Bar chart of vehicle hours by scenario"></button><figcaption>Vehicle hours</figcaption></figure>
+     </div>
+     <p>Independent study, 2026, using DTP open SCATS and signal data and the DTP Transport Modelling Guidelines, Volume 4. Signals are fixed time and pedestrians are not simulated; travel times are not yet validated against journey-time data.</p>
+     <p class="tl"><b>Tools</b> Aimsun Next, Python</p>
+    </div></details>
+   </div>
+   <figure class="media" style="margin:0"><button class="shot" data-full="aimsun-flows.jpg" data-cap="Aimsun simulated flows, morning peak: head starts and turn ban (left), with 40 km/h added (right). Traffic moves to Pearson Street (red box)."><img src="aimsun-flows.jpg" alt="Two Aimsun flow maps side by side"></button><figcaption class="cap">Aimsun flows, AM peak: with 40 km/h (right), traffic moves to Pearson Street.</figcaption></figure>
+   <ol class="lc" style="--n:5"><li><b>Need</b><span>A pedestrian was killed at Hope Street. What do safer options cost?</span></li><li><b>Data</b><span>SCATS counts, DTP signal sheets, tram timetable</span></li><li><b>Model</b><span>Aimsun micro-simulation, 6 scenarios × 7 seeds</span></li><li><b>Result</b><span>Head starts and ban +5%; 40 km/h +24% and a rat-run</span></li><li><b>Use</b><span>Head starts and ban first; 40 km/h as an area package</span></li></ol>
   </article>
 
   <article class="p" id="bus">
