@@ -71,6 +71,7 @@ button[disabled] { opacity: .6; cursor: progress; }
     let plain;
     try { plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: buf.slice(0, 12) }, k, buf.slice(12)); } catch (e) { throw fail("release", p); }
     const html = new TextDecoder().decode(plain);
+    window.__gpLicence = { n: p.n, x: p.x }; try { sessionStorage.setItem("gp-licensed", "1"); } catch (e) {}
     document.open(); document.write(html); document.close();
     const note = () => {
       const f = document.querySelector(".foot p"); if (!f || f.querySelector(".lic")) return;
