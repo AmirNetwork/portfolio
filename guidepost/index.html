@@ -110,7 +110,7 @@ footer p { max-width: 90ch; }
 
 @media (max-width: 900px) {
   .bar nav { display: none; }
-  .sign > .face { grid-template-columns: 1fr; padding: 30px 24px; }
+  .sign > .face { grid-template-columns: minmax(0, 1fr); padding: 30px 24px; }
   .film { grid-template-columns: 1fr; }
   .route { grid-template-columns: 1fr 1fr; gap: 26px 0; }
   .route::before { display: none; }
@@ -119,6 +119,8 @@ footer p { max-width: 90ch; }
   .plan + .plan { border-left: 0; border-top: 1px solid var(--rule); }
 }
 @media (max-width: 520px) { .route { grid-template-columns: 1fr; } form.req { grid-template-columns: 1fr; } .bar .btn { padding: 10px 14px; font-size: 15px; } }
+@media (max-width: 420px) { .wrap { width: calc(100% - 24px); } .sign { padding: 7px; border-radius: 16px; } .sign > .face { padding: 22px 16px; border-width: 3px; } .sign h1 { font-size: 30px; } .sign p.lead { font-size: 17px; } .dests li { font-size: 17px; padding-left: 12px; grid-template-columns: 26px minmax(0, 1fr) auto; } .dests svg { width: 24px; height: 24px; } .brand { font-size: 18px; } .bar .btn { padding: 9px 12px; font-size: 14px; } h2 { font-size: 25px; } }
+.sign h1, .sign p { overflow-wrap: break-word; }
 </style>
 </head>
 <body>
