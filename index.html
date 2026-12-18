@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="build" content="gp22-1">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amir Ghorbani projects</title>
 <meta name="claude:search" content="Project portfolio of a transport modeller. A calm, paper-white page with serif headings: modelling software with screenshots first, then projects grouped as strategic, operational and real-time, each with one picture, three results and a fold-out for detail, followed by teaching and credentials. Also called a portfolio site, case-study page or project showcase.">
@@ -62,15 +63,22 @@ html.js .view.on{display:block;animation:fade .45s ease both}
 .area p{color:var(--mut);font-size:16px;flex:1}
 .area span{margin-top:16px;font-weight:600;font-size:15.5px;color:var(--lc)}
 .area span::after{content:" →"}
-.feat{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);margin-top:22px;text-decoration:none;background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--s);border-radius:12px;overflow:hidden;transition:transform .18s,box-shadow .18s}
-.feat:hover,.feat:focus-visible{transform:translateY(-3px);box-shadow:0 18px 40px -26px rgba(0,30,20,.5)}
+.feat{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);margin-top:22px;background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--s);border-radius:12px;overflow:hidden}
+.feat .fimg{display:block}
 .feat img{display:block;width:100%;height:100%;min-height:200px;object-fit:cover}
-.feat div{padding:22px 26px;display:flex;flex-direction:column;justify-content:center}
+.feat>div{padding:22px 26px;display:flex;flex-direction:column;justify-content:center}
+.fhead{display:flex;gap:16px;align-items:center;margin-bottom:10px}
+.appicon{width:64px;height:64px;flex:none;filter:drop-shadow(0 6px 10px rgba(10,79,59,.25))}
 .feat i{font:600 13px "IBM Plex Sans",sans-serif;font-style:normal;letter-spacing:.06em;text-transform:uppercase;color:var(--s)}
-.feat h2{font-size:30px;margin:6px 0 8px}
+.feat h2{font-size:26px;margin:4px 0 0;line-height:1.15}
+.feat h2 a{color:inherit;text-decoration:none}
+.feat h2 a:hover{text-decoration:underline}
 .feat p{color:var(--mut);font-size:16px}
-.feat span{margin-top:14px;font-weight:600;font-size:15.5px;color:var(--s)}
-.feat span::after{content:" →"}
+.facts{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:6px}
+.fgo{display:inline-flex;align-items:center;min-height:44px;padding:9px 20px;border-radius:999px;background:#0A4F3B;color:#fff;font-weight:600;font-size:15.5px;text-decoration:none}
+.fgo:hover,.fgo:focus-visible{background:#0D6A4F}
+.fmore{font-weight:600;font-size:15.5px;color:var(--s)}
+.gpact{margin-top:22px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
 @media(max-width:860px){.feat{grid-template-columns:minmax(0,1fr)}.feat img{min-height:160px;max-height:220px}}
 .also{margin-top:34px;color:var(--mut);font-size:15.5px}
 .also a{margin-left:18px;font-weight:600;color:var(--acc)}
@@ -228,7 +236,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
 <header class="wrap">
  <div class="top">
   <a class="nm" href="#home">Amir Ghorbani</a>
-  <nav aria-label="Sections"><a href="#strategic">Projects</a><a href="#guidepost">Guidepost</a><a href="#software">Software</a><a href="#teaching">Teaching</a><a href="#credentials">Credentials</a><a class="mail" href="mailto:amirghorbanimelb@gmail.com" aria-label="Email Amir"><svg><use href="#env"/></svg>Email</a></nav>
+  <nav aria-label="Sections"><a href="#strategic">Projects</a><a href="#guidepost">TIA software</a><a href="#software">Software</a><a href="#teaching">Teaching</a><a href="#credentials">Credentials</a><a class="mail" href="mailto:amirghorbanimelb@gmail.com" aria-label="Email Amir"><svg><use href="#env"/></svg>Email</a></nav>
  </div>
 </header>
 
@@ -242,7 +250,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
    <a class="area" href="#operational" style="--lc:var(--o)"><img src="vis-conflicts.jpg" alt=""><div><i>02 · days to months</i><h2>Operational</h2><p>Fleets, signals and corridors: how do we run the network?</p><span>View projects</span></div></a>
    <a class="area" href="#realtime" style="--lc:var(--r)"><img src="rs-veh-racv.jpg" alt=""><div><i>03 · minutes</i><h2>Real-time</h2><p>Live sensing and data: what is happening right now?</p><span>View projects</span></div></a>
   </div>
-  <a class="feat" href="#guidepost"><img src="gp-poster.jpg" alt="Guidepost's 3D site: a signalised intersection with cars, a tram and people walking"><div><i>Software I built</i><h2>Guidepost</h2><p>Transport impact assessment, guided: the laws, planning rules, guidelines and checks for any Australian state or territory, with a 3D site explorer.</p><span>See the tool</span></div></a>
+  <div class="feat"><a class="fimg" href="#guidepost" tabindex="-1" aria-hidden="true"><img src="gp-poster.jpg" alt=""></a><div><div class="fhead"><svg class="appicon" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="7" fill="#0A4F3B"/><path d="M12.5 27V9.5L16 6l3.5 3.5V27z" fill="#fff"/><rect x="13.8" y="11" width="4.4" height="3.2" rx=".6" fill="#F2C230"/></svg><div><i>Software I built</i><h2><a href="#guidepost">Transport impact assessment software</a></h2></div></div><p><b>Guidepost</b> reads a project brief, asks what it is missing, shows the rules that apply in any Australian state or territory, and runs the assessment step by step to a draft report.</p><div class="facts"><a class="fgo" href="guidepost/">Open Guidepost</a><a class="fmore" href="#guidepost">How I built it</a></div></div></div>
   <p class="also">Also: <a href="#software">Modelling software</a><a href="#teaching">Teaching and supervision</a><a href="#credentials">Credentials</a></p>
  </div>
 </div>
@@ -250,29 +258,29 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
 
 <section class="sec view" id="guidepost" data-view="guidepost" style="--lc:var(--s)">
  <div class="wrap">
-  <div class="lvh"><i>Software</i><h2>Guidepost</h2><p>Transport impact assessment, guided.</p></div>
+  <div class="lvh"><i>Transport impact assessment software</i><h2>Guidepost</h2><p>Transport impact assessment, guided.</p></div>
   <article class="p" id="gp">
    <div>
     <span class="role">Designed and built</span>
-    <h3>One place to see what a transport impact assessment needs</h3>
-    <p class="one">The rules for a TIA differ in every state and sit across acts, planning schemes, guidelines and standards. Guidepost reads a short project brief, or a few ticks, and shows what applies, what to check and what reviewers ask for.</p>
+    <h3>From a one-line brief to a draft assessment</h3>
+    <p class="one">The rules for a TIA differ in every state and sit across acts, planning schemes, guidelines and standards. Guidepost reads a short project brief, asks only what it is missing, and shows what applies, what to check and what reviewers ask for. It then runs the project step by step, showing what it did and what still needs you, to a draft report.</p>
     <div class="nums"><div><strong>8</strong><span>states and territories mapped</span></div><div><strong>10</strong><span>published reports used to test it, 6 from the ACT</span></div><div><strong>2</strong><span>step by step in full: ACT and NSW</span></div></div>
     <details><summary>Details</summary><div class="d">
-     <ul><li>An LLM reads the project brief; a rule-based reader takes over when the model is off. What applies always comes from the document library, not the model</li><li>Document maps show how the acts, planning schemes, guidelines, standards and models connect in each jurisdiction</li><li>The ACT and NSW guidelines step by step, with trip generation, parking and level of service calculators, letters to agencies and a report outline</li><li>A 3D site: signals, queues, buses, light rail, cyclists and people walking, with Webster delay as development traffic grows</li><li>Tested on ten published reports; their gaps, and what reviewers asked for, became a checklist</li><li>I designed it and built it with AI coding assistance: JavaScript and three.js, running in the browser, with projects saved and versioned</li></ul>
+     <ul><li>Asks clarifying questions before it acts, and a project run page shows what was done, what needs the user, and the report draft</li><li>Online with sign-up, a free trial and licence keys; projects stay in the user's browser</li><li>An LLM reads the project brief; a rule-based reader takes over when the model is off. What applies always comes from the document library, not the model</li><li>Document maps show how the acts, planning schemes, guidelines, standards and models connect in each jurisdiction</li><li>The ACT and NSW guidelines step by step, with trip generation, parking and level of service calculators, letters to agencies and a report outline</li><li>A 3D site: signals, queues, buses, light rail, cyclists and people walking, with Webster delay as development traffic grows</li><li>Tested on ten published reports; their gaps, and what reviewers asked for, became a checklist</li><li>I designed it and built it with AI coding assistance: JavaScript and three.js, running in the browser, with projects saved and versioned</li></ul>
      <div class="dg" style="--n:2">
-      <figure><button class="shot" data-full="gp-home.jpg" data-cap="Describe a project or pick the place on the map."><img src="gp-home.jpg" alt="Guidepost home page with a map of Australia"></button><figcaption>Start from a brief</figcaption></figure>
-      <figure><button class="shot" data-full="gp-result.jpg" data-cap="What applies, from law to tools, with the level of assessment."><img src="gp-result.jpg" alt="Guidepost result: laws, planning rules, guidelines, standards and tools"></button><figcaption>What applies</figcaption></figure>
+      <figure><button class="shot" data-full="gp-check.jpg" data-cap="It shows what it understood from the brief and asks what is missing."><img src="gp-check.jpg" alt="Guidepost check page: a question, the land uses and the trips it read from the brief"></button><figcaption>It checks with you first</figcaption></figure>
+      <figure><button class="shot" data-full="gp-run.jpg" data-cap="The project run: what Guidepost did, what still needs the user, and the report draft."><img src="gp-run.jpg" alt="Guidepost project run page with done and needs-you items"></button><figcaption>Project run</figcaption></figure>
       <figure><button class="shot" data-full="gp-map.jpg" data-cap="How Queensland's documents connect, from the Planning Act to SIDRA."><img src="gp-map.jpg" alt="Document map for Queensland"></button><figcaption>Document map</figcaption></figure>
       <figure><button class="shot" data-full="gp-tested.jpg" data-cap="Topics each published report covered, in the parts read."><img src="gp-tested.jpg" alt="Coverage table for ten published reports"></button><figcaption>Tested on real reports</figcaption></figure>
      </div>
     </div></details>
-    <p style="margin-top:22px"><a class="mail" href="mailto:amirghorbanimelb@gmail.com?subject=Guidepost%20demo" aria-label="Email Amir to ask for a Guidepost demo"><svg><use href="#env"/></svg>Ask for a demo</a></p>
+    <p class="gpact"><a class="fgo" href="guidepost/">Open Guidepost</a><a class="mail" href="mailto:amirghorbanimelb@gmail.com?subject=Guidepost%20demo" aria-label="Email Amir to ask for a Guidepost demo"><svg><use href="#env"/></svg>Ask for a demo</a></p>
    </div>
    <figure class="media panel" style="margin:0">
-    <video src="gp-demo.mp4" poster="gp-poster.jpg" controls muted playsinline preload="metadata" style="width:100%;border-radius:10px;display:block;background:#0f1519"></video>
-    <p class="cap">About 40 seconds: a brief for apartments in Gungahlin goes in; the rules, checks, document links and the 3D site come out.</p>
+    <video src="gp-demo.mp4?v=gp22-1" poster="gp-vposter.jpg" controls muted playsinline preload="metadata" style="width:100%;border-radius:10px;display:block;background:#0f1519"></video>
+    <p class="cap">About 45 seconds: a brief for apartments in Gungahlin goes in. Guidepost asks one question, shows what applies, walks the site in 3D and sets out the project run.</p>
    </figure>
-   <ol class="lc" style="--n:5"><li><b>Need</b><span>TIA rules differ by state and sit across many documents</span></li><li><b>Data</b><span>Acts, schemes and guidelines for 8 jurisdictions, checked against the sources</span></li><li><b>Build</b><span>Web app with an LLM reader, document maps and a 3D site</span></li><li><b>Test</b><span>Ten published reports, six from the ACT</span></li><li><b>Result</b><span>What applies, what to check and what reviewers ask for</span></li></ol>
+   <ol class="lc" style="--n:5"><li><b>Need</b><span>TIA rules differ by state and sit across many documents</span></li><li><b>Data</b><span>Acts, schemes and guidelines for 8 jurisdictions, checked against the sources</span></li><li><b>Build</b><span>Web app with an LLM reader, clarifying questions, document maps and a 3D site</span></li><li><b>Test</b><span>Ten published reports, six from the ACT</span></li><li><b>Result</b><span>Online with a free trial: what applies, what to check, and a draft report</span></li></ol>
   </article>
  </div>
 </section>
@@ -682,6 +690,7 @@ bars('fleete',[['Overnight only',21],['Midday charging',18],['+ Interlining',15]
 bars('bemae',[['Transformer',1.83],['CSDI diffusion',1.96],['BRITS',3.04],['US-GAN',3.07],['Mean fill',12.51],['Interpolation',18.54]],v=>v/18.54*100,v=>v.toFixed(2),'Transformer');
 
 
+(()=>{try{const m=document.querySelector('meta[name=build]');if(!m||sessionStorage.getItem('pfb')===m.content)return;fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{const b=(t.match(/<meta name="build" content="([^"]+)"/)||[])[1];if(b&&b!==m.content&&sessionStorage.getItem('pfb')!==b){sessionStorage.setItem('pfb',b);location.replace(location.pathname+'?v='+b+location.hash);}else sessionStorage.setItem('pfb',m.content);}).catch(()=>{});}catch(e){}})();
 const VIEWS=['home','guidepost','strategic','operational','realtime','software','teaching','credentials'];
 const NEXT={guidepost:['strategic','Strategic planning'],strategic:['operational','Operational planning'],operational:['realtime','Real-time operations'],realtime:['software','Modelling software'],software:['teaching','Teaching and supervision'],teaching:['credentials','Credentials'],credentials:['strategic','Strategic planning']};
 for(const v in NEXT){const w=document.querySelector(`[data-view="${v}"] .wrap`);const d=document.createElement('div');d.className='next';d.innerHTML=`<a href="#home">← Overview</a><a href="#${NEXT[v][0]}">Next: ${NEXT[v][1]} →</a>`;w.appendChild(d)}
