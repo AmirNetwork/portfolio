@@ -106,6 +106,22 @@ form.req .send { grid-column: 1 / -1; display: flex; gap: 16px; align-items: cen
 form.req .send p { margin: 0; font-size: 15px; color: var(--ink3); }
 #sent { grid-column: 1 / -1; background: var(--route-tint); border-radius: 10px; padding: 14px 16px; margin: 0; font-size: 16px; }
 
+/* sample project */
+.sample { margin-top: 28px; background: var(--white); border: 1px solid var(--rule); border-radius: 16px; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 0; overflow: hidden; }
+.sample .pic { display: block; background: var(--paper); padding: 22px 18px 18px; }
+.sample .pic img { width: 100%; height: auto; display: block; }
+.sample .txt { padding: 30px 34px 30px 30px; }
+.sample .where { font-size: 14px; font-weight: 700; color: var(--route); margin: 0 0 6px; }
+.sample h3 { font-size: 26px; margin-bottom: 10px; }
+.sample .txt > p { font-size: 16px; color: var(--ink2); }
+.sample dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 22px; margin: 18px 0 22px; }
+.sample dl div { border-top: 2px solid var(--ink); padding-top: 8px; }
+.sample dt { font-size: 24px; font-weight: 700; line-height: 1.1; color: var(--sign); }
+.sample dd { margin: 4px 0 0; font-size: 14.5px; color: var(--ink2); line-height: 1.4; }
+.sample .acts { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.sample .acts span { font-size: 14px; color: var(--ink3); }
+.sample .note { font-size: 13.5px; color: var(--ink3); margin: 16px 0 0; }
+@media (max-width: 900px) { .sample { grid-template-columns: 1fr; } .sample .txt { padding: 24px 22px; } }
 .qa { margin-top: 26px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 56px; }
 .qa p { font-size: 16px; color: var(--ink2); }
 
@@ -193,7 +209,7 @@ footer p { max-width: 90ch; }
   <section class="block" id="request" aria-labelledby="h-req">
     <h2 id="h-req">Request a demo</h2>
     <div class="ask">
-      <div><h3>See it on your own project</h3><p>Guidepost is shown by invitation. Tell me a little about your work and I will reply to arrange a walk-through, or access to try it on a real project.</p><p class="small">Your message is delivered to my inbox through FormSubmit, a form service. If it cannot be sent, your email app opens with the message ready instead.</p></div>
+      <div><h3>See it on your own project</h3><p>Guidepost is shown by invitation. Tell me a little about your work and I will reply to arrange a walk-through, or access to try it on a real project.</p><p class="small">Your message is delivered to my inbox through FormSubmit, a form service. Sending can take up to a minute.</p></div>
       <form class="req" id="req" novalidate>
         <div><label for="rn">Name</label><input id="rn" name="name" autocomplete="name" required></div>
         <div><label for="re">Email</label><input id="re" name="email" type="email" autocomplete="email" required></div>
@@ -225,23 +241,35 @@ footer p { max-width: 90ch; }
 (() => {
   const f = document.getElementById("req"); const out = document.getElementById("sent");
   const say = (t) => { out.hidden = false; out.textContent = t; };
+  const TO = "amirghorbanimelb@gmail.com"; const THANKS = "Thank you. Your request is on its way; I will reply by email.";
+  if (/[?&]sent=1/.test(location.search)) { say(THANKS); try { history.replaceState(null, "", location.pathname + "#request"); } catch (e) {} const r = document.getElementById("request"); if (r) r.scrollIntoView(); }
+  /* the plain form post: no scripts or cross-site checks involved, so it still works when the quick send cannot get through */
+  function post(d) {
+    const p = document.createElement("form"); p.method = "POST"; p.action = "https://formsubmit.co/" + TO; p.style.display = "none";
+    const add = (k, v) => { const i = document.createElement("input"); i.type = "hidden"; i.name = k; i.value = v; p.appendChild(i); };
+    Object.keys(d).forEach((k) => add(k, d[k]));
+    add("_captcha", "false"); add("_next", location.origin + location.pathname + "?sent=1#request");
+    document.body.appendChild(p); p.submit();
+  }
   f.addEventListener("submit", async (e) => {
     e.preventDefault();
     const name = f.name.value.trim(), email = f.email.value.trim();
     if (!name || !/^\S+@\S+\.\S+$/.test(email)) { (!name ? f.name : f.email).focus(); say(!name ? "Add your name, then send." : "Add an email address I can reply to."); return; }
     if (f._honey.value) return;
     const want = f.want.value, org = f.org.value.trim(), msg = f.message.value.trim();
+    const d = { name, email, organisation: org || "-", request: want, message: msg || "-", _subject: `Guidepost: ${want} (${name})`, _template: "table", _replyto: email };
     const btn = f.querySelector("button"); btn.disabled = true; say("Sending\u2026");
+    const slow = setTimeout(() => say("Still sending. The form service can take up to a minute; please keep this page open."), 8000);
+    const ctl = window.AbortController ? new AbortController() : null; const stop = setTimeout(() => ctl && ctl.abort(), 75000);
     try {
-      const r = await fetch("https://formsubmit.co/ajax/amirghorbanimelb@gmail.com", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify({ name, email, organisation: org || "-", request: want, message: msg || "-", _subject: `Guidepost: ${want} (${name})`, _template: "table", _replyto: email }) });
+      const r = await fetch("https://formsubmit.co/ajax/" + TO, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(d), signal: ctl ? ctl.signal : undefined });
       const j = await r.json().catch(() => ({}));
-      if (r.ok && String(j.success) === "true") { f.reset(); say("Thank you. Your request is on its way; I will reply by email."); btn.disabled = false; return; }
+      clearTimeout(slow); clearTimeout(stop);
+      if (r.ok && String(j.success) === "true") { f.reset(); say(THANKS); btn.disabled = false; return; }
       throw new Error(j.message || "not sent");
     } catch (err) {
-      const body = `Hello Amir,\n\nName: ${name}\nEmail: ${email}\nOrganisation: ${org || "-"}\nI would like: ${want}\n\n${msg}\n`;
-      location.href = `mailto:amirghorbanimelb@gmail.com?subject=${encodeURIComponent("Guidepost: " + want)}&body=${encodeURIComponent(body)}`;
-      say("The form could not send just now, so your email app should open with the message ready. Press send there, or email amirghorbanimelb@gmail.com.");
-      btn.disabled = false;
+      clearTimeout(slow); clearTimeout(stop);
+      say("Sending through the form service's page\u2026"); post(d);
     }
   });
 })();
