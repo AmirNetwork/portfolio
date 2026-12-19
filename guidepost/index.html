@@ -85,6 +85,10 @@ section.block { margin: 88px 0 0; }
 .plan { padding: 26px 26px 24px; }
 .plan + .plan { border-left: 1px solid var(--rule); }
 .plan h3 { font-size: 20px; margin-bottom: 4px; }
+.libband { display: grid; grid-template-columns: 1.3fr 1fr; gap: 28px; align-items: center; }
+.libband img { width: 100%; border-radius: 12px; box-shadow: 0 20px 50px rgba(0,0,0,.25); display: block; }
+@media (max-width: 760px) { .libband { grid-template-columns: 1fr; } }
+.req textarea { width: 100%; font: inherit; padding: 8px 10px; border: 1px solid var(--rule, #ccd); border-radius: 8px; }
 .plan .price { font-size: 34px; font-weight: 700; line-height: 1.1; margin: 10px 0 2px; }
 .plan .price span { font-size: 16px; font-weight: 600; color: var(--ink3); }
 .plan .alt { font-size: 15px; color: var(--ink3); margin-bottom: 14px; min-height: 1.4em; }
@@ -128,7 +132,8 @@ footer p { max-width: 90ch; }
   <header class="bar">
     <a class="brand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="7" fill="#0A4F3B"/><path d="M12.5 27V9.5L16 6l3.5 3.5V27z" fill="#fff"/><rect x="13.8" y="11" width="4.4" height="3.2" rx=".6" fill="#F2C230"/></svg>Guidepost</a>
     <nav aria-label="Page"><a href="#how">How it works</a></nav>
-    <nav aria-label="Plans"><a href="#plans">Plans</a></nav>
+    <nav aria-label="Library"><a href="#library">Guideline library</a></nav>
+    <nav aria-label="Demo"><a href="#request">Request a demo</a></nav>
     <a class="btn dark" href="app.html">Open the app</a>
   </header>
 
@@ -137,14 +142,14 @@ footer p { max-width: 90ch; }
       <div>
         <h1 id="t">Transport impact assessment, guided.</h1>
         <p class="lead">Describe your project in a sentence. Guidepost does the assessment end to end: the rules that apply, the trips, the intersections, parking and a draft report. Every judgement call it makes is listed for you to check.</p>
-        <div class="acts"><a class="btn go" href="#plans" data-plan="trial">Start a free trial</a><a class="btn line" href="app.html">Open the app</a></div>
-        <p class="have">Already have a licence key? <a href="app.html">Open the app</a> and paste it once.</p>
+        <div class="acts"><a class="btn go" href="#request">Request a demo</a><a class="btn line" href="app.html">Open the app</a></div>
+        <p class="have">Have an access key? <a href="app.html">Open the app</a> and paste it once.</p>
       </div>
       <ul class="dests" aria-label="Where Guidepost covers">
-        <li><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M4 15h18M15 7l8 8-8 8" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>ACT<small>Full guide</small></li>
-        <li><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M4 15h18M15 7l8 8-8 8" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>New South Wales<small>Full guide</small></li>
-        <li><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 26V5M7 13l8-8 8 8" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Victoria and Queensland<small class="sum">Rules map</small></li>
-        <li><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M26 15H8M15 7l-8 8 8 8" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>WA, SA, Tasmania and NT<small class="sum">Rules map</small></li>
+        <li><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 26V5M7 13l8-8 8 8" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Australia-wide<small>National guides</small></li>
+        <li><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M4 15h18M15 7l8 8-8 8" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>New South Wales and the ACT<small>Full guide</small></li>
+        <li><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M4 15h18M15 7l8 8-8 8" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Victoria, Queensland, WA and Tasmania<small>Step by step</small></li>
+        <li><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M26 15H8M15 7l-8 8 8 8" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>South Australia and the NT<small class="sum">Rules map</small></li>
       </ul>
     </div>
   </section>
@@ -152,7 +157,7 @@ footer p { max-width: 90ch; }
   <figure class="film">
     <div><video src="demo.mp4" poster="poster.jpg" controls muted playsinline preload="metadata"></video>
     <figcaption>One brief, from the first sentence to the draft report. No sound.</figcaption></div>
-    <aside><h2>See it work</h2><p>A brief for 150 apartments and shops in Gungahlin goes in. Guidepost estimates the trips, sets the level of assessment, tests the intersections and parking, and writes the draft report. You check its judgement calls, change one, and it runs again and remembers your value for next time.</p></aside>
+    <aside><h2>See it work</h2><p>In this run, a brief for 150 apartments and shops goes in. Guidepost estimates the trips, sets the level of assessment, tests the intersections and parking, and writes the draft report. You check its judgement calls, change one, and it runs again and remembers your value for next time.</p></aside>
   </figure>
 
   <section class="block" id="how" aria-labelledby="h-how">
@@ -170,8 +175,8 @@ footer p { max-width: 90ch; }
     <div class="inside">
       <div><h3>Every state and territory</h3><p>The acts, planning rules, strategies, guidelines, standards and modelling tools, drawn as a map of how they connect, with a link to each source.</p></div>
       <div><h3>Step-by-step detail for six states and territories</h3><p>Every task in the ACT, NSW, Queensland, Western Australian and Tasmanian guidelines, and a Victorian method built from the planning provisions: levels of assessment, referrals, parking, intersection thresholds and report outlines.</p></div>
-      <div><h3>A 3D walk of your site</h3><p>Built from your brief. It takes you to each place a reviewer will look at: the access, the signals, the bus stop, the footpaths, the queue.</p></div>
-      <div><h3>Tested on ten real reports</h3><p>Published assessments from five states and territories, run through the tool, with notes on where its answers matched the consultants' and where they did not.</p></div>
+      <div><h3>The real site, not a generic one</h3><p>It finds your address on OpenStreetMap and reads the frontage road, its speed, the nearest intersections and their controls, bus stops, light rail and schools. Aerial view, a 3D model of the site, Street View, your site photos, and Claude looking at the pictures.</p></div>
+      <div><h3>Review a submitted TIA</h3><p>Load a report and get findings against the guideline: missing parts, old data, recomputed trips, parking shortfalls and numbers to reconcile, with a draft letter to the proponent.</p></div><div><h3>Learn as it runs</h3><p>Every step says what was done, the rule behind it, why it matters and what to check, with a short quiz from your project's numbers.</p></div><div><h3>Runs SIDRA with you</h3><p>Every SIDRA input for every site, dialog by dialog, marked as guideline, default, map, your data or judgement. Claude can enter it all in SIDRA on your computer from one prompt, or you follow the steps; paste the results back and they go into the report with checks.</p></div><div><h3>It tests its own conclusions</h3><p>Built on a review of transport impact assessment research. Each run shows whether the result holds with more trips or faster growth, scores the access with the Safe System matrix, checks model calibration and asks about other developments nearby.</p></div><div><h3>Tested on real reports</h3><p>Thirteen published assessments, three of them run head to head against the consultant's numbers, with what changed in the tool.</p></div>
     </div>
     <div class="trust">
       <h3>You choose where your work lives</h3>
@@ -180,24 +185,24 @@ footer p { max-width: 90ch; }
     </div>
   </section>
 
-  <section class="block" id="plans" aria-labelledby="h-plans">
-    <h2 id="h-plans">Plans</h2>
-    <p>Every plan has the full tool. Prices are in Australian dollars.</p>
-    <div class="plans">
-      <div class="plan"><h3>Trial</h3><p class="price">Free</p><p class="alt">for 14 days</p><ul><li>One person</li><li>Every feature</li><li>Your projects stay if you subscribe</li></ul></div>
-      <div class="plan pick"><h3>Professional</h3><p class="price">$29 <span>a month</span></p><p class="alt">or $290 a year</p><ul><li>One person, any number of projects</li><li>Updates as guidelines change</li><li>Help by email</li></ul></div>
-      <div class="plan"><h3>Team</h3><p class="price">$990 <span>a year</span></p><p class="alt">up to five people</p><ul><li>Shared project files</li><li>Updates as guidelines change</li><li>One licence key for each person</li></ul></div>
-    </div>
+  <section class="block" id="library" aria-labelledby="h-lib">
+    <h2 id="h-lib">The guideline library</h2>
+    <div class="libband"><img src="shelf.jpg" alt="Guideline covers on a 3D shelf, grouped by topic" loading="lazy"><div><p>More than a hundred guidelines, standards and data sources, from the national Austroads guides on traffic management, road design and road safety to each state's impact assessment rules, modelling guidelines and parking codes.</p><p>Each is a cover you can open: what it governs, where Guidepost applies it, and a link to the official source. Browse by topic or by state, or walk along the 3D shelf. Click any reference in a project and the guideline it comes from opens.</p></div></div>
+  </section>
+
+  <section class="block" id="request" aria-labelledby="h-req">
+    <h2 id="h-req">Request a demo</h2>
     <div class="ask">
-      <div><h3>Ask for access</h3><p>Send the form and your licence key will come by email. Paid plans start with an invoice; pay by bank transfer or PayID and the key follows.</p></div>
+      <div><h3>See it on your own project</h3><p>Guidepost is shown by invitation. Tell me a little about your work and I will reply to arrange a walk-through, or access to try it on a real project.</p><p class="small">Your message is delivered to my inbox through FormSubmit, a form service. If it cannot be sent, your email app opens with the message ready instead.</p></div>
       <form class="req" id="req" novalidate>
         <div><label for="rn">Name</label><input id="rn" name="name" autocomplete="name" required></div>
         <div><label for="re">Email</label><input id="re" name="email" type="email" autocomplete="email" required></div>
         <div><label for="ro">Organisation</label><input id="ro" name="org" autocomplete="organization"></div>
-        <div><label for="rp">Plan</label><select id="rp" name="plan"><option value="trial">Trial, free for 14 days</option><option value="pro-month">Professional, $29 a month</option><option value="pro-year">Professional, $290 a year</option><option value="team">Team, $990 a year</option></select></div>
-        <div class="wide"><label for="rw">What will you use it for? <span style="font-weight:400;color:var(--ink3)">(optional)</span></label><input id="rw" name="use"></div>
-        <div class="send"><button class="btn dark" type="submit">Send the request</button><p>This opens an email to <a href="mailto:amirghorbanimelb@gmail.com">amirghorbanimelb@gmail.com</a>, ready to send.</p></div>
-        <p id="sent" hidden></p>
+        <div><label for="rp">You would like</label><select id="rp" name="want"><option>A demo</option><option>Access to try it on a project</option><option>To talk about working together</option></select></div>
+        <div class="wide"><label for="rw">Anything I should know? <span style="font-weight:400;color:var(--ink3)">(optional)</span></label><textarea id="rw" name="message" rows="3"></textarea></div>
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-5000px" aria-hidden="true">
+        <div class="send"><button class="btn dark" type="submit">Send the request</button><p>Or email <a href="mailto:amirghorbanimelb@gmail.com">amirghorbanimelb@gmail.com</a>.</p></div>
+        <p id="sent" hidden role="status"></p>
       </form>
     </div>
   </section>
@@ -207,8 +212,8 @@ footer p { max-width: 90ch; }
     <div class="qa">
       <div><h3>Is this an official government tool?</h3><p>No. Guidepost is independent. It summarises the official documents and links to each one; the official documents always come first.</p></div>
       <div><h3>Does it replace a traffic engineer?</h3><p>No. It organises the work and checks that nothing is missed. The judgement, the modelling and the sign-off stay with you.</p></div>
-      <div><h3>Which software does it work with?</h3><p>It prepares turning volumes for SIDRA and reads the results back, writes a Python script of the project, and exports matrices for Aimsun or Vissim. With Claude's computer use, Claude can enter the volumes in SIDRA for you.</p></div>
-      <div><h3>What happens when my plan ends?</h3><p>Your projects stay in your browser and your saved files still open. You need a current key to open the app.</p></div>
+      <div><h3>Which software does it work with?</h3><p>SIDRA and Aimsun run on your own computer under your licence. Guidepost prepares turning volumes for SIDRA and reads the results back, writes a Python script of the project, and exports matrices for Aimsun or Vissim. With the Claude desktop app, Claude can operate SIDRA on your screen when you allow it.</p></div>
+      <div><h3>How do I get access?</h3><p>Send the request form. Access is set up personally, with a key for each person; your projects stay in your browser or in a folder you choose.</p></div>
     </div>
   </section>
 
@@ -218,17 +223,26 @@ footer p { max-width: 90ch; }
 </div>
 <script>
 (() => {
-  const f = document.getElementById("req"), sel = document.getElementById("rp");
-  document.querySelectorAll("[data-plan]").forEach((a) => a.addEventListener("click", () => { sel.value = a.dataset.plan; setTimeout(() => document.getElementById("rn").focus({ preventScroll: true }), 400); }));
-  f.addEventListener("submit", (e) => {
+  const f = document.getElementById("req"); const out = document.getElementById("sent");
+  const say = (t) => { out.hidden = false; out.textContent = t; };
+  f.addEventListener("submit", async (e) => {
     e.preventDefault();
     const name = f.name.value.trim(), email = f.email.value.trim();
-    if (!name || !/^\S+@\S+\.\S+$/.test(email)) { (!name ? f.name : f.email).focus(); const s = document.getElementById("sent"); s.hidden = false; s.textContent = !name ? "Add your name, then send." : "Add an email address we can send the key to."; return; }
-    const plan = sel.options[sel.selectedIndex].text;
-    const body = `Hello,\n\nI would like access to Guidepost.\n\nName: ${name}\nEmail: ${email}\nOrganisation: ${f.org.value.trim() || "-"}\nPlan: ${plan}\nUse: ${f.use.value.trim() || "-"}\n\nThank you.`;
-    location.href = `mailto:amirghorbanimelb@gmail.com?subject=${encodeURIComponent("Guidepost access: " + plan)}&body=${encodeURIComponent(body)}`;
-    const s = document.getElementById("sent"); s.hidden = false;
-    s.textContent = "Your email app should now be open with the request filled in. Press send there. If nothing opened, email amirghorbanimelb@gmail.com with your name and plan.";
+    if (!name || !/^\S+@\S+\.\S+$/.test(email)) { (!name ? f.name : f.email).focus(); say(!name ? "Add your name, then send." : "Add an email address I can reply to."); return; }
+    if (f._honey.value) return;
+    const want = f.want.value, org = f.org.value.trim(), msg = f.message.value.trim();
+    const btn = f.querySelector("button"); btn.disabled = true; say("Sending\u2026");
+    try {
+      const r = await fetch("https://formsubmit.co/ajax/amirghorbanimelb@gmail.com", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify({ name, email, organisation: org || "-", request: want, message: msg || "-", _subject: `Guidepost: ${want} (${name})`, _template: "table", _replyto: email }) });
+      const j = await r.json().catch(() => ({}));
+      if (r.ok && String(j.success) === "true") { f.reset(); say("Thank you. Your request is on its way; I will reply by email."); btn.disabled = false; return; }
+      throw new Error(j.message || "not sent");
+    } catch (err) {
+      const body = `Hello Amir,\n\nName: ${name}\nEmail: ${email}\nOrganisation: ${org || "-"}\nI would like: ${want}\n\n${msg}\n`;
+      location.href = `mailto:amirghorbanimelb@gmail.com?subject=${encodeURIComponent("Guidepost: " + want)}&body=${encodeURIComponent(body)}`;
+      say("The form could not send just now, so your email app should open with the message ready. Press send there, or email amirghorbanimelb@gmail.com.");
+      btn.disabled = false;
+    }
   });
 })();
 </script>

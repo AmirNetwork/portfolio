@@ -94,7 +94,7 @@ button[disabled] { opacity: .6; cursor: progress; }
     gate.innerHTML = `${brand}<h1>Open Guidepost</h1><p>Paste the licence key from your email. You only need to do this once in each browser.</p>
       <form id="f"><label for="k">Licence key</label><textarea id="k" spellcheck="false" autocomplete="off" placeholder="GP1-…">${esc(value || "")}</textarea>
       <button id="go" type="submit">Open Guidepost</button><p class="msg${err ? " bad" : ""}" id="msg">${err ? esc((MSG[err.code] || "Something went wrong. Try again.") + extra) : ""}</p></form>
-      <p class="small">No key yet? <a href="./#plans">Start a free trial or choose a plan</a>.</p>`;
+      <p class="small">No key yet? <a href="./#request">Request a demo or access</a>.</p>`;
     document.getElementById("f").addEventListener("submit", async (e) => {
       e.preventDefault(); const v = document.getElementById("k").value; const b = document.getElementById("go"); const msg = document.getElementById("msg");
       b.disabled = true; msg.className = "msg"; msg.textContent = "Checking…";
