@@ -42,7 +42,7 @@ button[disabled] { opacity: .6; cursor: progress; }
 </div></main>
 <script>
 (() => {
-  const PUB = {"kty": "EC", "crv": "P-256", "x": "2gt0RSmQxCIlI23TW6aBvfkVzHQGKIkTHlXPMnKuCkA", "y": "tRTuDinOR7zuuIez3Yfc1ZC38qBoMcE20up1JknkQ40"}, KID = "k1", REL = "2.2.0-ad3f62b8f2", STORE = "guidepost-licence";
+  const PUB = {"kty": "EC", "crv": "P-256", "x": "2gt0RSmQxCIlI23TW6aBvfkVzHQGKIkTHlXPMnKuCkA", "y": "tRTuDinOR7zuuIez3Yfc1ZC38qBoMcE20up1JknkQ40"}, KID = "k1", REL = "2.2.0-fc3e9dbf15", STORE = "guidepost-licence";
   const gate = document.getElementById("gate");
   const brand = gate.querySelector(".brand").outerHTML;
   const b64u = (s) => { s = s.replace(/-/g, "+").replace(/_/g, "/"); while (s.length % 4) s += "="; const bin = atob(s); const out = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i); return out; };
