@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="gp26-1">
+<meta name="build" content="gp31-1">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amir Ghorbani projects</title>
 <meta name="claude:search" content="Project portfolio of a transport modeller. A calm, paper-white page with serif headings: modelling software with screenshots first, then projects grouped as strategic, operational and real-time, each with one picture, three results and a fold-out for detail, followed by teaching and credentials. Also called a portfolio site, case-study page or project showcase.">
@@ -94,6 +94,7 @@ html.js .view.on{display:block;animation:fade .45s ease both}
 .view.sec{padding-top:clamp(36px,5vw,56px)}
 .foot{padding:clamp(40px,6vw,64px) 0}
 .foot h2{font-size:clamp(24px,2.8vw,32px);margin-bottom:20px}
+.cform{max-width:560px;margin:28px auto 0;text-align:left;display:grid;gap:12px}.cform .cor{margin:0;color:var(--mut);font-size:15px;text-align:center}.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cform label{display:grid;gap:4px;font-size:14px;color:var(--mut);font-weight:600}.cform input,.cform textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:10px 12px}.cform input:focus-visible,.cform textarea:focus-visible{outline:2px solid var(--acc);outline-offset:1px}.cform .hp{position:absolute;left:-5000px}.csend{justify-self:center;background:none;cursor:pointer;font:inherit;font-weight:600}.cout{margin:0;text-align:center;font-size:15px}@media(max-width:560px){.cgrid{grid-template-columns:1fr}}
 
 /* shared */
 .sec{padding:clamp(52px,7vw,88px) 0}
@@ -228,6 +229,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
 .lb img{max-width:100%;max-height:80vh;object-fit:contain;border-radius:6px;background:#fff}
 .lb p{color:#eef3f1;max-width:70ch;text-align:center;font-size:15px}
 .lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid #6b7f78;background:#12201b;color:#fff;font:600 15px "IBM Plex Sans",sans-serif;padding:0 18px;cursor:pointer}
+.gpflow{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0 10px}.gpflow figure{margin:0}.gpflow .shot{display:block;width:100%;padding:0;border:1px solid rgba(0,0,0,.1);border-radius:8px;overflow:hidden;background:none;cursor:zoom-in}.gpflow img{display:block;width:100%;height:150px;object-fit:cover;object-position:top}.gpflow figcaption{font-size:13px;margin-top:5px}.gpflow figcaption b{display:inline-block;width:18px;height:18px;line-height:18px;text-align:center;border-radius:50%;background:#0b6a4e;color:#fff;font-size:11px;margin-right:5px}@media(max-width:620px){.gpflow{grid-template-columns:1fr}.gpflow img{height:180px}}
 </style>
 </head>
 <body>
@@ -251,7 +253,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
    <a class="area" href="#operational" style="--lc:var(--o)"><img src="vis-conflicts.jpg" alt=""><div><i>02 · days to months</i><h2>Operational</h2><p>Fleets, signals and corridors: how do we run the network?</p><span>View projects</span></div></a>
    <a class="area" href="#realtime" style="--lc:var(--r)"><img src="rs-veh-racv.jpg" alt=""><div><i>03 · minutes</i><h2>Real-time</h2><p>Live sensing and data: what is happening right now?</p><span>View projects</span></div></a>
   </div>
-  <div class="feat"><a class="fimg" href="#guidepost" tabindex="-1" aria-hidden="true"><img src="gp-poster.jpg" alt=""></a><div><div class="fhead"><svg class="appicon" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="7" fill="#0A4F3B"/><path d="M12.5 27V9.5L16 6l3.5 3.5V27z" fill="#fff"/><rect x="13.8" y="11" width="4.4" height="3.2" rx=".6" fill="#F2C230"/></svg><div><i>Software I built</i><h2><a href="#guidepost">Transport impact assessment software</a></h2></div></div><p><b>Guidepost</b> reads a project brief, asks what it is missing, shows the rules that apply in any Australian state or territory, and runs the assessment step by step to a draft report.</p><div class="facts"><a class="fgo" href="guidepost/">Open Guidepost</a><a class="fmore" href="#guidepost">How I built it</a></div></div></div>
+  <div class="feat"><a class="fimg" href="#guidepost" tabindex="-1" aria-hidden="true"><img src="gp-poster.jpg?v=3" alt=""></a><div><div class="fhead"><svg class="appicon" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="7" fill="#0A4F3B"/><path d="M12.5 27V9.5L16 6l3.5 3.5V27z" fill="#fff"/><rect x="13.8" y="11" width="4.4" height="3.2" rx=".6" fill="#F2C230"/></svg><div><i>Software I built</i><h2><a href="#guidepost">Transport impact assessment software</a></h2></div></div><p><b>Guidepost</b> reads a project brief, asks what it is missing, shows the rules that apply in any Australian state or territory, and runs the assessment step by step to a draft report.</p><div class="facts"><a class="fgo" href="guidepost/">Open Guidepost</a><a class="fmore" href="#guidepost">How I built it</a></div></div></div>
   <p class="also">Also: <a href="#software">Modelling software</a><a href="#teaching">Teaching and supervision</a><a href="#credentials">Credentials</a></p>
  </div>
 </div>
@@ -264,24 +266,34 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
    <div>
     <span class="role">Designed and built</span>
     <h3>From a one-line brief to a draft assessment</h3>
-    <p class="one">The rules for a TIA differ in every state and sit across acts, planning schemes, guidelines and standards. Guidepost reads a one-line project brief and runs the transport impact assessment end to end: the rules that apply, the trips, the intersections, parking and a draft report. Where data is missing it makes an engineering judgement and lists it for the user to check.</p>
-    <div class="nums"><div><strong>8</strong><span>states and territories mapped</span></div><div><strong>10</strong><span>published reports used to test it, 6 from the ACT</span></div><div><strong>6</strong><span>states and territories step by step in full</span></div></div>
+    <p class="one">The rules for a TIA differ in every state and sit across acts, planning schemes, guidelines and standards. Guidepost reads a one-line project brief, finds the real site on the map, and runs the transport impact assessment end to end: the rules that apply, the trips, the intersections, parking and a draft report. It explains each step and the rule behind it, so the user learns the method. It also reviews TIAs that others submit.</p>
+    <div class="nums"><div><strong>100+</strong><span>guidelines in the library</span></div><div><strong>8</strong><span>states and territories mapped</span></div><div><strong>13</strong><span>published reports used to test it; 3 run head to head</span></div><div><strong>6</strong><span>states and territories step by step in full</span></div></div>
     <details><summary>Details</summary><div class="d">
-     <ul><li>Runs end to end from one sentence: trip generation, distribution, a sketch intersection model (Webster delay for signals, gap acceptance for priority), parking and a draft report, listing every engineering judgement for the user to check</li><li>Learns from the user's corrections and uses them in later projects; hands off volumes to SIDRA, a Python script, and OD matrices for Aimsun or Vissim</li><li>Online with sign-up, a free trial and licence keys; the user chooses where projects are kept: this browser, a folder on their computer, or their own Claude account</li><li>An LLM reads the project brief; a rule-based reader takes over when the model is off. What applies always comes from the document library, not the model</li><li>Document maps show how the acts, planning schemes, guidelines, standards and models connect in each jurisdiction</li><li>The ACT, NSW, Queensland, Western Australian and Tasmanian guidelines, and Victoria's planning provisions, step by step (levels of assessment, referrals, parking, intersection thresholds), with trip generation, parking and level of service calculators, letters to agencies and a report outline</li><li>A 3D site: signals, queues, buses, light rail, cyclists and people walking, with Webster delay as development traffic grows</li><li>Tested on ten published reports; their gaps, and what reviewers asked for, became a checklist</li><li>I designed it and built it with AI coding assistance: JavaScript and three.js, running in the browser, with projects saved and versioned</li></ul>
+     <ul><li>Finds the site on OpenStreetMap: the frontage road and its speed, the nearest intersections and their controls, bus stops, light rail, schools and paths. These replace its assumptions. Aerial view, a 3D model of the site, Street View links, site photos, and Claude reading the pictures</li><li>Reviews a submitted TIA: coverage against the guideline, data age, recomputed trips, level of assessment, parking shortfalls and numbers to reconcile, with a draft letter to the proponent</li><li>Tests its own conclusions, from a review of TIA research: reruns with more trips and faster growth (forecasts are 17% from counts on average), Safe System scores for the access, a GEH calibration check, other developments nearby and a count after opening</li><li>Checks whether the numbers make sense: each trip rate, peak share, mode share, growth rate and road volume against published surveys and real reports, numbers that disagree with each other, the mistakes that most often make forecasts wrong, and Safe System speeds</li><li>For the ACT, traces 60 requirements of the 2026 TIA Guidelines to the project and reads five years of crashes from ACT open data</li><li>A guideline library of more than a hundred national and state guidelines, from the Austroads guides on traffic management, road design and safety to each state's impact assessment, modelling and parking rules. Each is a cover that opens to what it governs and where the software applies it, also on a 3D shelf</li><li>A SIDRA workbench: every input for every site, dialog by dialog, marked as guideline, default, map, user data or judgement. Claude can enter it all in SIDRA from one prompt, or the user follows the steps; results pasted back replace the sketch, with checks against the guideline</li><li>Shows where the uncertainty is: each key input, how it was decided, the range tested and whether the conclusion survives it; other developments kept in an uncertainty log</li><li>Explains each step of the run: what it did, the rule it applied, why it matters and what to check, with a short quiz from the project's own numbers</li><li>Runs end to end from one sentence: trip generation, distribution, a sketch intersection model (Webster delay for signals, gap acceptance for priority), parking and a draft report, listing every engineering judgement for the user to check</li><li>Learns from the user's corrections and uses them in later projects; hands off volumes to SIDRA, a Python script, and OD matrices for Aimsun or Vissim</li><li>Runs online; the user chooses where projects are kept: this browser, a folder on their computer, or their own Claude account</li><li>An LLM reads the project brief; a rule-based reader takes over when the model is off. What applies always comes from the document library, not the model</li><li>Document maps show how the acts, planning schemes, guidelines, standards and models connect in each jurisdiction</li><li>The ACT, NSW, Queensland, Western Australian and Tasmanian guidelines, and Victoria's planning provisions, step by step (levels of assessment, referrals, parking, intersection thresholds), with trip generation, parking and level of service calculators, letters to agencies and a report outline</li><li>A 3D site: signals, queues, buses, light rail, cyclists and people walking, with Webster delay as development traffic grows</li><li>Tested on 13 published reports; their gaps, and what reviewers asked for, became a checklist</li><li>I designed it and built it with AI coding assistance: JavaScript and three.js, running in the browser, with projects saved and versioned</li></ul>
      <div class="dg" style="--n:2">
+      <figure><button class="shot" data-full="gp-h2h.jpg" data-cap="A real ACT report's brief run end to end and set against the consultant's numbers."><img src="gp-h2h.jpg" alt="Guidepost compared with a consultant's report for a childcare centre in Evatt"></button><figcaption>Head to head with a real report</figcaption></figure>
       <figure><button class="shot" data-full="gp-check.jpg?v=2" data-cap="From one sentence: trips, level of assessment, intersections and parking, with every judgement call listed."><img src="gp-check.jpg?v=2" alt="Guidepost results after an end-to-end run: trips, level of assessment, intersection results and parking"></button><figcaption>End to end from a brief</figcaption></figure>
-      <figure><button class="shot" data-full="gp-run.jpg?v=2" data-cap="The draft report ends with every assumption Guidepost made, and whether it has been checked."><img src="gp-run.jpg?v=2" alt="Appendix of the draft report listing Guidepost's assumptions"></button><figcaption>Draft report</figcaption></figure>
+      <figure><button class="shot" data-full="gp-library.jpg" data-cap="The guideline library: national and state guidelines as covers, by topic and place."><img src="gp-library.jpg" alt="Guideline covers in the library, filtered by topic and place"></button><figcaption>Guideline library</figcaption></figure>
+      <figure><button class="shot" data-full="gp-sidra.jpg" data-cap="SIDRA inputs dialog by dialog, each marked with where the value comes from."><img src="gp-sidra.jpg" alt="SIDRA workbench inputs with their basis"></button><figcaption>SIDRA workbench</figcaption></figure>
+      <figure><button class="shot" data-full="gp-robust.jpg" data-cap="Does the conclusion hold with more trips or faster growth? Safe System scores and calibration on the same page."><img src="gp-robust.jpg" alt="Guidepost robustness tests: scenarios, Safe System scores and checks"></button><figcaption>Testing the conclusion</figcaption></figure>
+      <figure><button class="shot" data-full="gp-sense.jpg" data-cap="Each number against published surveys and real reports, with its source."><img src="gp-sense.jpg" alt="Guidepost reality checks: trip rate, peak share and growth set against published ranges"></button><figcaption>Do the numbers make sense?</figcaption></figure>
       <figure><button class="shot" data-full="gp-map.jpg" data-cap="How Queensland's documents connect, from the Planning Act to SIDRA."><img src="gp-map.jpg" alt="Document map for Queensland"></button><figcaption>Document map</figcaption></figure>
       <figure><button class="shot" data-full="gp-tested.jpg" data-cap="Topics each published report covered, in the parts read."><img src="gp-tested.jpg" alt="Coverage table for ten published reports"></button><figcaption>Tested on real reports</figcaption></figure>
      </div>
     </div></details>
-    <p class="gpact"><a class="fgo" href="guidepost/">Open Guidepost</a><a class="mail" href="mailto:amirghorbanimelb@gmail.com?subject=Guidepost%20demo" aria-label="Email Amir to ask for a Guidepost demo"><svg><use href="#env"/></svg>Ask for a demo</a></p>
+    <p class="gpact"><a class="fgo" href="guidepost/">See Guidepost</a><a class="mail" href="guidepost/#request" aria-label="Request a Guidepost demo"><svg><use href="#env"/></svg>Request a demo</a></p>
    </div>
    <figure class="media panel" style="margin:0">
-    <video src="gp-demo.mp4?v=gp23-1" poster="gp-vposter.jpg?v=2" controls muted playsinline preload="metadata" style="width:100%;border-radius:10px;display:block;background:#0f1519"></video>
-    <p class="cap">About 40 seconds: a brief for apartments in Gungahlin goes in. Guidepost runs the assessment end to end, lists its judgement calls, learns a correction and writes the draft report.</p>
+    <video src="gp-3d.mp4?v=2" poster="gp-3dposter.jpg" autoplay loop muted playsinline controls preload="metadata" style="width:100%;border-radius:10px;display:block;background:#0c1013" aria-label="The Guidepost guideline library in 3D"></video>
+    <p class="cap">The guideline library in 3D: national and state guidelines as covers, by topic. Open one to see what it governs and where Guidepost applies it. No sound. <a href="gp-demo.mp4?v=gp23-1">Watch a project run from brief to draft report (40 s)</a></p>
+    <div class="gpflow">
+     <figure><button class="shot" data-full="gp-check.jpg?v=2" data-cap="From one sentence: trips, level of assessment, intersections and parking, with every judgement call listed."><img src="gp-check.jpg?v=2" alt="Guidepost results after an end-to-end run"></button><figcaption><b>1</b> Brief to assessment</figcaption></figure>
+     <figure><button class="shot" data-full="gp-teach.jpg" data-cap="Each step: what Guidepost did, the rule it applied, why it matters and what to check."><img src="gp-teach.jpg" alt="A step of the run explained, with the rule behind it"></button><figcaption><b>2</b> Explains each step</figcaption></figure>
+     <figure><button class="shot" data-full="gp-review.jpg" data-cap="A sample report checked against the ACT guideline, with findings and what to ask the proponent."><img src="gp-review.jpg" alt="Review findings for a sample report"></button><figcaption><b>3</b> Reviews submitted TIAs</figcaption></figure>
+    </div>
+
    </figure>
-   <ol class="lc" style="--n:5"><li><b>Need</b><span>TIA rules differ by state and sit across many documents</span></li><li><b>Data</b><span>Acts, schemes and guidelines for 8 jurisdictions, checked against the sources</span></li><li><b>Build</b><span>Web app with an LLM reader, clarifying questions, document maps and a 3D site</span></li><li><b>Test</b><span>Ten published reports, six from the ACT</span></li><li><b>Result</b><span>Online with a free trial: what applies, what to check, and a draft report</span></li></ol>
+   <ol class="lc" style="--n:5"><li><b>Need</b><span>TIA rules differ by state and sit across many documents</span></li><li><b>Data</b><span>Acts, schemes and guidelines for 8 jurisdictions, checked against the sources; the real site from OpenStreetMap</span></li><li><b>Build</b><span>Web app: an LLM reader, end-to-end run, explanations, robustness tests, a SIDRA workbench, a review mode, a guideline library and a 3D site</span></li><li><b>Test</b><span>13 published reports; 3 ACT reports run head to head</span></li><li><b>Result</b><span>Prepares, explains and reviews TIAs, with every judgement and uncertainty shown</span></li></ol>
   </article>
  </div>
 </section>
@@ -661,6 +673,14 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
  <div class="wrap">
   <h2>Let's talk about your next project</h2>
   <a class="mail" href="mailto:amirghorbanimelb@gmail.com"><svg><use href="#env"/></svg>Email me</a>
+  <form class="cform" id="cform" novalidate>
+   <p class="cor">Or leave a message here and it comes straight to my inbox.</p>
+   <div class="cgrid"><label>Name<input name="name" autocomplete="name" required></label><label>Email<input name="email" type="email" autocomplete="email" required></label></div>
+   <label>Message<textarea name="message" rows="4" required></textarea></label>
+   <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+   <button class="mail csend" type="submit">Send the message</button>
+   <p class="cout" id="cout" role="status" hidden></p>
+  </form>
  </div>
 </footer>
 
@@ -711,6 +731,26 @@ document.getElementById('lbx').addEventListener('click',lbClose);
 lb.addEventListener('click',e=>{if(e.target===lb)lbClose()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lb.classList.contains('on'))lbClose()});
 }
+</script>
+<script>
+(() => {
+  const f = document.getElementById("cform"); if (!f) return; const out = document.getElementById("cout");
+  const say = (t) => { out.hidden = false; out.textContent = t; };
+  f.addEventListener("submit", async (e) => {
+    e.preventDefault(); const name = f.name.value.trim(), email = f.email.value.trim(), msg = f.message.value.trim();
+    if (!name || !/^\S+@\S+\.\S+$/.test(email) || !msg) { say(!name ? "Add your name, then send." : !msg ? "Add a message, then send." : "Add an email address I can reply to."); return; }
+    if (f._honey.value) return; const b = f.querySelector("button"); b.disabled = true; say("Sending\u2026");
+    try {
+      const r = await fetch("https://formsubmit.co/ajax/amirghorbanimelb@gmail.com", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify({ name, email, message: msg, _subject: `Portfolio message from ${name}`, _template: "table", _replyto: email }) });
+      const j = await r.json().catch(() => ({}));
+      if (r.ok && String(j.success) === "true") { f.reset(); say("Thank you. Your message is on its way."); b.disabled = false; return; }
+      throw new Error("not sent");
+    } catch (err) {
+      location.href = `mailto:amirghorbanimelb@gmail.com?subject=${encodeURIComponent("Message from " + name)}&body=${encodeURIComponent(msg + "\n\n" + name + " (" + email + ")")}`;
+      say("The form could not send just now, so your email app should open with the message ready."); b.disabled = false;
+    }
+  });
+})();
 </script>
 </body>
 </html>
