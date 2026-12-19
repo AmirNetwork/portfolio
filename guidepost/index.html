@@ -107,7 +107,7 @@ form.req .send p { margin: 0; font-size: 15px; color: var(--ink3); }
 #sent { grid-column: 1 / -1; background: var(--route-tint); border-radius: 10px; padding: 14px 16px; margin: 0; font-size: 16px; }
 
 /* sample project */
-.sample { margin-top: 28px; background: var(--white); border: 1px solid var(--rule); border-radius: 16px; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 0; overflow: hidden; }
+.sample { margin-top: 24px; background: var(--white); border: 1px solid var(--rule); border-radius: 16px; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 0; overflow: hidden; }
 .sample .pic { display: block; background: var(--paper); padding: 22px 18px 18px; }
 .sample .pic img { width: 100%; height: auto; display: block; }
 .sample .txt { padding: 30px 34px 30px 30px; }
@@ -121,7 +121,9 @@ form.req .send p { margin: 0; font-size: 15px; color: var(--ink3); }
 .sample .acts { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
 .sample .acts span { font-size: 14px; color: var(--ink3); }
 .sample .note { font-size: 13.5px; color: var(--ink3); margin: 16px 0 0; }
-@media (max-width: 900px) { .sample { grid-template-columns: 1fr; } .sample .txt { padding: 24px 22px; } }
+.sample.flip .pic { order: 2; }
+#sample > .note { font-size: 13.5px; color: var(--ink3); margin: 18px 0 0; }
+@media (max-width: 900px) { .sample { grid-template-columns: 1fr; } .sample.flip .pic { order: 0; } .sample .txt { padding: 24px 22px; } }
 .qa { margin-top: 26px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 56px; }
 .qa p { font-size: 16px; color: var(--ink2); }
 
@@ -148,6 +150,7 @@ footer p { max-width: 90ch; }
   <header class="bar">
     <a class="brand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="7" fill="#0A4F3B"/><path d="M12.5 27V9.5L16 6l3.5 3.5V27z" fill="#fff"/><rect x="13.8" y="11" width="4.4" height="3.2" rx=".6" fill="#F2C230"/></svg>Guidepost</a>
     <nav aria-label="Page"><a href="#how">How it works</a></nav>
+    <nav aria-label="Sample"><a href="#sample">Sample projects</a></nav>
     <nav aria-label="Library"><a href="#library">Guideline library</a></nav>
     <nav aria-label="Demo"><a href="#request">Request a demo</a></nav>
     <a class="btn dark" href="app.html">Open the app</a>
@@ -186,13 +189,64 @@ footer p { max-width: 90ch; }
     </ol>
   </section>
 
+  <section class="block" id="sample" aria-labelledby="h-sample">
+    <h2 id="h-sample">Sample projects</h2>
+    <p>Three published planning proposals, each assessed from a one-sentence brief and checked against what really happened. Two are in the ACT: a large rezoning and a small one next to a school.</p>
+    <article class="sample">
+      <a class="pic" href="sample-belconnen-block-42.pdf" target="_blank" rel="noopener" aria-label="Open the Belconnen sample project (PDF)"><img src="sample-belconnen-block-42.jpg" alt="Pages from the Belconnen sample project: the cover, the intersection results and the comparison with the consultant and government" loading="lazy" width="1200" height="757"></a>
+      <div class="txt">
+        <p class="where">ACT &middot; rezoning (Draft Plan Amendment 11) &middot; 2025</p>
+        <h3>Block 42 Section 65, Belconnen</h3>
+        <p>About 330 apartments and 4,000 m&sup2; of community uses next to Belconnen Town Centre, with access shared with a college. Guidepost was given only the project description from the consultant's report.</p>
+        <dl>
+          <div><dt>111 trips</dt><dd>for the apartments, at the same EAN 14 rate the consultant used</dd></div>
+          <div><dt>LOS F</dt><dd>for the right turn out of the shared access, as in the consultant's report</dd></div>
+          <div><dt>Same fix</dt><dd>signals linked to Emu Bank, or no right turn out, in the draft report</dd></div>
+          <div><dt>School peak</dt><dd>flagged at the shared access: the concern the Education Directorate raised</dd></div>
+        </dl>
+        <div class="acts"><a class="btn dark" href="sample-belconnen-block-42.pdf" target="_blank" rel="noopener">Read the sample project</a><span>PDF, 21 pages, 3.4 MB</span></div>
+      </div>
+    </article>
+    <article class="sample flip">
+      <a class="pic" href="sample-braddon-block-16.pdf" target="_blank" rel="noopener" aria-label="Open the Braddon sample project (PDF)"><img src="sample-braddon-block-16.jpg" alt="Pages from the Braddon sample project: the cover, the real site and the comparison with the consultant and government" loading="lazy" width="1200" height="757"></a>
+      <div class="txt">
+        <p class="where">ACT &middot; rezoning (Draft Plan Amendment 07) &middot; 2024</p>
+        <h3>Block 16 Section 25, Braddon</h3>
+        <p>24 townhouses across the street from Ainslie Primary School. A small proposal, to check that Guidepost scales down and still finds what matters.</p>
+        <dl>
+          <div><dt>14 trips</dt><dd>the same as the consultant's, from the same rate</dd></div>
+          <div><dt>Level 1</dt><dd>a short Transport Impact Statement may be enough, so the review asks for two things, not nine</dd></div>
+          <div><dt>2 of 2</dt><dd>intersections the consultant counted, found from the map</dd></div>
+          <div><dt>School</dt><dd>the afternoon school peak, the matter parents raised at the Assembly inquiry</dd></div>
+        </dl>
+        <div class="acts"><a class="btn dark" href="sample-braddon-block-16.pdf" target="_blank" rel="noopener">Read the sample project</a><span>PDF, 16 pages, 2.1 MB</span></div>
+      </div>
+    </article>
+    <article class="sample">
+      <a class="pic" href="sample-8-louise-street.pdf" target="_blank" rel="noopener" aria-label="Open the Louise Street sample project (PDF)"><img src="sample-8-louise-street.jpg" alt="Pages from the Louise Street sample project: the cover, the SIDRA results and the comparison with the consultant and the council" loading="lazy" width="1200" height="757"></a>
+      <div class="txt">
+        <p class="where">Victoria &middot; individual development &middot; 2021</p>
+        <h3>8 Louise Street, Melbourne</h3>
+        <p>104 apartments and shops on St Kilda Road, near the new Anzac Station. The key intersection was then modelled in SIDRA Intersection.</p>
+        <dl>
+          <div><dt>2 of 2</dt><dd>intersections the council later asked about, found from the map alone</dd></div>
+          <div><dt>1 input</dt><dd>decides the result: the traffic counts, the same survey the council's condition asked for</dd></div>
+          <div><dt>LOS F</dt><dd>in SIDRA for the right turn out of Louise Street, matching Guidepost's estimate</dd></div>
+          <div><dt>9 fixes</dt><dd>made to Guidepost because of this test, published the same day</dd></div>
+        </dl>
+        <div class="acts"><a class="btn dark" href="sample-8-louise-street.pdf" target="_blank" rel="noopener">Read the sample project</a><span>PDF, 29 pages, 3.5 MB</span></div>
+      </div>
+    </article>
+    <p class="note">Traffic volumes are assumed until counts are taken, and each document marks every assumption. The consultants' reports and the government decisions are public records.</p>
+  </section>
+
   <section class="block" aria-labelledby="h-in">
     <h2 id="h-in">What is inside</h2>
     <div class="inside">
       <div><h3>Every state and territory</h3><p>The acts, planning rules, strategies, guidelines, standards and modelling tools, drawn as a map of how they connect, with a link to each source.</p></div>
       <div><h3>Step-by-step detail for six states and territories</h3><p>Every task in the ACT, NSW, Queensland, Western Australian and Tasmanian guidelines, and a Victorian method built from the planning provisions: levels of assessment, referrals, parking, intersection thresholds and report outlines.</p></div>
       <div><h3>The real site, not a generic one</h3><p>It finds your address on OpenStreetMap and reads the frontage road, its speed, the nearest intersections and their controls, bus stops, light rail and schools. Aerial view, a 3D model of the site, Street View, your site photos, and Claude looking at the pictures.</p></div>
-      <div><h3>Review a submitted TIA</h3><p>Load a report and get findings against the guideline: missing parts, old data, recomputed trips, parking shortfalls and numbers to reconcile, with a draft letter to the proponent.</p></div><div><h3>Learn as it runs</h3><p>Every step says what was done, the rule behind it, why it matters and what to check, with a short quiz from your project's numbers.</p></div><div><h3>Runs SIDRA with you</h3><p>Every SIDRA input for every site, dialog by dialog, marked as guideline, default, map, your data or judgement. Claude can enter it all in SIDRA on your computer from one prompt, or you follow the steps; paste the results back and they go into the report with checks.</p></div><div><h3>It tests its own conclusions</h3><p>Built on a review of transport impact assessment research. Each run shows whether the result holds with more trips or faster growth, scores the access with the Safe System matrix, checks model calibration and asks about other developments nearby.</p></div><div><h3>Tested on real reports</h3><p>Thirteen published assessments, three of them run head to head against the consultant's numbers, with what changed in the tool.</p></div>
+      <div><h3>Review a submitted TIA</h3><p>Load a report and get findings against the guideline: missing parts, old data, recomputed trips, parking shortfalls and numbers to reconcile, with a draft letter to the proponent.</p></div><div><h3>Learn as it runs</h3><p>Every step says what was done, the rule behind it, why it matters and what to check, with a short quiz from your project's numbers.</p></div><div><h3>Runs SIDRA with you</h3><p>Every SIDRA input for every site, dialog by dialog, marked as guideline, default, map, your data or judgement. Claude can enter it all in SIDRA on your computer from one prompt, or you follow the steps; paste the results back and they go into the report with checks.</p></div><div><h3>It tests its own conclusions</h3><p>Built on a review of transport impact assessment research. Each run shows whether the result holds with more trips or faster growth, scores the access with the Safe System matrix, checks model calibration and asks about other developments nearby.</p></div><div><h3>Tested on real reports</h3><p>Thirteen published assessments, three of them run head to head against the consultant's numbers, and three <a href="#sample">sample projects</a> written up in full, one modelled in SIDRA, each with what changed in the tool.</p></div>
     </div>
     <div class="trust">
       <h3>You choose where your work lives</h3>
