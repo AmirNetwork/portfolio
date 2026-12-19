@@ -42,7 +42,7 @@ button[disabled] { opacity: .6; cursor: progress; }
 </div></main>
 <script>
 (() => {
-  const PUB = {"kty": "EC", "crv": "P-256", "x": "2gt0RSmQxCIlI23TW6aBvfkVzHQGKIkTHlXPMnKuCkA", "y": "tRTuDinOR7zuuIez3Yfc1ZC38qBoMcE20up1JknkQ40"}, KID = "k1", REL = "2.2.0-511b5dd7d4", STORE = "guidepost-licence";
+  const PUB = {"kty": "EC", "crv": "P-256", "x": "2gt0RSmQxCIlI23TW6aBvfkVzHQGKIkTHlXPMnKuCkA", "y": "tRTuDinOR7zuuIez3Yfc1ZC38qBoMcE20up1JknkQ40"}, KID = "k1", REL = "2.2.0-2c79fe6674", STORE = "guidepost-licence";
   const gate = document.getElementById("gate");
   const brand = gate.querySelector(".brand").outerHTML;
   const b64u = (s) => { s = s.replace(/-/g, "+").replace(/_/g, "/"); while (s.length % 4) s += "="; const bin = atob(s); const out = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i); return out; };
@@ -91,10 +91,10 @@ button[disabled] { opacity: .6; cursor: progress; }
   };
   function showForm(err, value) {
     const extra = err && err.code === "expired" && err.p && err.p.x ? ` It ended on ${longDate(err.p.x)}.` : "";
-    gate.innerHTML = `${brand}<h1>Open Guidepost</h1><p>Paste the licence key from your email. You only need to do this once in each browser.</p>
-      <form id="f"><label for="k">Licence key</label><textarea id="k" spellcheck="false" autocomplete="off" placeholder="GP1-…">${esc(value || "")}</textarea>
+    gate.innerHTML = `${brand}<h1>Open Guidepost</h1><p>Guidepost is a personal research project. Paste your key to open it; you only need to do this once in each browser.</p>
+      <form id="f"><label for="k">Key</label><textarea id="k" spellcheck="false" autocomplete="off" placeholder="GP1-…">${esc(value || "")}</textarea>
       <button id="go" type="submit">Open Guidepost</button><p class="msg${err ? " bad" : ""}" id="msg">${err ? esc((MSG[err.code] || "Something went wrong. Try again.") + extra) : ""}</p></form>
-      <p class="small">No key yet? <a href="./#request">Request a demo or access</a>.</p>`;
+      <p class="small"><a href="./">About Guidepost</a></p>`;
     document.getElementById("f").addEventListener("submit", async (e) => {
       e.preventDefault(); const v = document.getElementById("k").value; const b = document.getElementById("go"); const msg = document.getElementById("msg");
       b.disabled = true; msg.className = "msg"; msg.textContent = "Checking…";
