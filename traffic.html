@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="20261223t">
+<meta name="build" content="20261223u">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amir Ghorbani, traffic engineering projects</title>
 <meta name="description" content="Traffic engineering projects by Amir Ghorbani: signals, road safety, road design and traffic impact assessment.">
@@ -244,6 +244,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
 .st figure{margin:0}.st figcaption{font-size:12.5px;color:var(--mut);margin-top:6px}.st h3+p:not(.when){margin-top:10px}
 .st.nophoto{grid-template-columns:minmax(0,1fr)}
 @media(max-width:760px){.st{grid-template-columns:minmax(0,1fr)}}
+.home h1{max-width:21ch}
 .sw .shot img{aspect-ratio:16/10;object-fit:cover}
 </style>
 </head>
@@ -254,21 +255,22 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
 <header class="wrap">
  <div class="top">
   <a class="nm" href="#home">Amir Ghorbani</a>
-  <nav aria-label="Sections"><a href="#about">About</a><a href="#signals">Projects</a><a href="#guidepost">Traffic impact</a><a href="#software">Standards</a><a href="#teaching">Teaching</a><a href="#credentials">Credentials</a><a class="mail" href="mailto:amirghorbanimelb@gmail.com" aria-label="Email Amir"><svg><use href="#env"/></svg>Email</a></nav>
+  <nav aria-label="Sections"><a href="#about">About</a><a href="#measure">Projects</a><a href="#guidepost">Traffic impact</a><a href="#software">Standards</a><a href="#teaching">Teaching</a><a href="#credentials">Credentials</a><a class="mail" href="mailto:amirghorbanimelb@gmail.com" aria-label="Email Amir"><svg><use href="#env"/></svg>Email</a></nav>
  </div>
 </header>
 
 <div class="view" data-view="home">
  <div class="wrap home">
   <p class="k">Traffic and transport engineer · PhD, University of Melbourne</p>
-  <h1>I'm Amir. I test changes to roads and signals before they are built.</h1>
-  <p class="lede">Signal timing, road safety, road design and traffic impact, on real streets with real counts.</p>
+  <h1>I'm Amir. I measure traffic, predict it and design for it.</h1>
+  <p class="lede">Every traffic job asks three questions. Pick one to see the projects.</p>
   <div class="areas">
-   <a class="area" href="#signals" style="--lc:var(--o)"><img src="vis-conflicts.jpg" alt=""><div><h2>Signals</h2><p>SIDRA and VISSIM: safer turns and time for people to cross.</p><span>View projects</span></div></a>
-   <a class="area" href="#safety" style="--lc:var(--r)"><img src="aimsun2-albion.jpg" alt=""><div><h2>Safety and design</h2><p>Speed limits, curves and sight distance, and finding road defects.</p><span>View projects</span></div></a>
-   <a class="area" href="#guidepost" style="--lc:var(--s)"><img src="gp-map.jpg" alt=""><div><h2>Traffic impact</h2><p>Guidepost: my software for traffic impact assessments.</p><span>View project</span></div></a>
+   <a class="area" href="#measure" style="--lc:var(--r)"><img src="rs-veh-racv.jpg" alt=""><div><i>1 · Measure</i><h2>What is happening?</h2><p>Road surveys, signal counts and sensors.</p><span>View projects</span></div></a>
+   <a class="area" href="#predict" style="--lc:var(--s)"><img src="tc-fs-map.jpg" alt=""><div><i>2 · Predict</i><h2>What will happen?</h2><p>Trips, mode shift and network traffic, with my PhD research.</p><span>View projects</span></div></a>
+   <a class="area" href="#design" style="--lc:var(--o)"><img src="vis-conflicts.jpg" alt=""><div><i>3 · Design</i><h2>What should we change?</h2><p>Signals, speed limits, curves, crossings and buses.</p><span>View projects</span></div></a>
   </div>
-  <p class="also">Also: <a href="#planning">Transport planning</a><a href="#software">Standards and software</a><a href="#teaching">Teaching</a><a href="#credentials">Credentials</a><a href="./">Transport modelling portfolio</a></p>
+  <div class="feat"><a class="fimg" href="#guidepost"><img src="gp-map.jpg" alt="Guidepost guideline map"></a><div><i>All three in one tool</i><h2><a href="#guidepost">Guidepost</a></h2><p>A traffic impact assessment asks the same three questions: existing traffic, new trips, and what to fix. My software runs one from start to draft report.</p><div class="facts"><a class="fmore" href="#guidepost">See Guidepost →</a></div></div></div>
+  <p class="also">Also: <a href="#roughsense">Industry experience</a><a href="#software">Standards and software</a><a href="#teaching">Teaching</a><a href="#credentials">Credentials</a><a href="./">Transport modelling portfolio</a></p>
  </div>
 </div>
 
@@ -307,92 +309,10 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
   </div></article>
  </div>
 </section>
-<section class="sec view" id="signals" data-view="signals" style="--lc:var(--o)">
+<section class="sec view" id="measure" data-view="measure" style="--lc:var(--r)">
  <div class="wrap">
-  <nav class="tabs" aria-label="Project areas"><a href="#signals" style="--lc:var(--o)">Signals</a><a href="#safety" style="--lc:var(--r)">Safety and design</a><a href="#planning" style="--lc:var(--s)">Planning</a></nav>
-  <div class="sh" style="padding-bottom:16px;border-bottom:2px solid var(--lc)"><h2>Signals and intersections</h2><p>Who gets green, when, and what it costs everyone else.</p></div>
-  <article class="p" id="melville">
-   <div>
-    <span class="role">Built end to end</span>
-    <h3>Melville Road and Albion Street: walk-first signals on a tram route</h3>
-    <p class="one">Pedestrians at this Brunswick West crossroads have been hit by right-turning drivers. A SIDRA model built to the DTP intersection modelling guidelines tested a 6-second head start for people walking, with and without a peak-hour right-turn ban.</p>
-    <div class="nums"><div><strong>0.88</strong><span>degree of saturation, recommended option (limit 0.90)</span></div><div><strong>1.06</strong><span>with the head start alone: over capacity</span></div><div><strong>+4 s</strong><span>average delay per person</span></div></div>
-    <details><summary>Details</summary><div class="d">
-     <ul><li>12 months of SCATS counts at three signal sites; upstream arrivals checked against stop-line throughput</li><li>Seasonality checked over a full year: summer holidays up to 17% quieter, September 1–5% busier than November. Options tested at the 30th busiest peak hour (AM ×1.01, PM ×1.03) and again at +5%, a level exceeded on only 3 days a year</li><li>Checked against the DTP Intersection Modelling Guidelines (2025): November survey, measured peak flow factor (96%), trams and buses as their own classes, delay per person, DoS limits of 0.90 and 0.95, and a sensitivity test</li><li>Turning flows estimated from approach and exit counts; lane flows calibrated to SCATS (GEH under 1.5)</li><li>Head start alone fails in the PM peak; banning the small Melville Road right turns frees the tram lanes and pays for it</li></ul>
-     <div class="dg" style="--n:4">
-      <figure><button class="shot" data-full="sidra-poster.jpg" data-cap="Project poster, A3. Base map data: OpenStreetMap contributors."><img src="sidra-poster.jpg" alt="Project poster: walk-first signals at Melville Road and Albion Street"></button><figcaption>Poster</figcaption></figure>
-      <figure><button class="shot" data-full="sidra-season.jpg" data-cap="Seasonality: weekday peak-hour traffic by month as a share of the November survey. Summer holidays are quieter; September is the busiest month."><img src="sidra-season.jpg" alt="Line chart of monthly peak-hour traffic as a percentage of November"></button><figcaption>Seasonality</figcaption></figure>
-      <figure><button class="shot" data-full="sidra-demand.jpg" data-cap="Southbound arrivals 256 m upstream against the stop-line count: demand, not just throughput."><img src="sidra-demand.jpg" alt="Chart comparing upstream arrivals with stop-line throughput"></button><figcaption>Demand check</figcaption></figure>
-      <figure><button class="shot" data-full="sidra-phasing.jpg" data-cap="SIDRA phasing for the recommended option: 6 s late start for vehicles, no right-turn arrows from Melville Road."><img src="sidra-phasing.jpg" alt="SIDRA phasing and timing dialog"></button><figcaption>Signal phasing</figcaption></figure>
-     </div>
-     <p>Independent study, 2026, using DTP open SCATS and signal data and the DTP Transport Modelling Guidelines, Volume 5 (2025). The model is calibrated but not fully validated: a queue survey and SCATS phase history would be needed.</p>
-     <p class="tl"><b>Tools</b> SIDRA INTERSECTION, Python</p>
-    </div></details>
-   </div>
-   <figure class="media" style="margin:0"><button class="shot" data-full="sidra-dos-options.jpg" data-cap="SIDRA degree of saturation by lane, PM design day: head start alone (left) and with the peak right-turn ban (right). SIDRA educational licence."><img src="sidra-dos-options.jpg" alt="Two SIDRA lane saturation diagrams side by side"></button><figcaption class="cap">SIDRA lane saturation, PM peak: head start alone (left), recommended option (right).</figcaption></figure>
-   <ol class="lc" style="--n:5"><li><b>Need</b><span>Right-turning drivers hit pedestrians. Can the signals help?</span></li><li><b>Data</b><span>A year of SCATS counts: peaks, seasonality and a design day</span></li><li><b>Model</b><span>SIDRA to DTP guidelines, with trams, buses and person delay</span></li><li><b>Result</b><span>Head start alone: 1.06. With the peak right-turn ban: 0.88</span></li><li><b>Use</b><span>A low-cost signal and signage change for DTP and council review</span></li></ol>
-  </article>
-
-  <article class="p" id="swanston">
-   <div>
-    <span class="role">Planned and supervised</span>
-    <h3>Swanston Street signals: protected or permissive right turns?</h3>
-    <p class="one">A VISSIM model of two busy intersections with cars, trams, bikes and pedestrians. Permissive turns cut delay but add many conflicts, so protected turns suit this corridor.</p>
-    <div class="nums"><div><strong>77 s / 18 s</strong><span>average delay, protected against permissive turns</span></div><div><strong>4</strong><span>modes simulated together</span></div><div><strong>2</strong><span>signal plans tested</span></div></div>
-    <details><summary>Details</summary><div class="d">
-     <ul><li>Taught signal design and supervised the build</li><li>Demand from site counts, tram timetables and pedestrian counters</li><li>Cycle times from Webster's formula</li></ul>
-     <div class="dg" style="--n:2">
-      <figure><button class="shot" data-full="vis-network.jpg" data-cap="The modelled corridor on Swanston Street."><img src="vis-network.jpg" alt="Aerial view of the modelled corridor"></button><figcaption>Corridor</figcaption></figure>
-      <figure><button class="shot" data-full="vis-hook.jpg" data-cap="Bike hook turns in VISSIM."><img src="vis-hook.jpg" alt="VISSIM intersection with a hook turn path"></button><figcaption>Bike hook turns</figcaption></figure>
-     </div>
-     <p>Course project, Transport Systems, University of Melbourne, 2024. Screenshots and results: student project output.</p>
-     <p class="tl"><b>Tools</b> PTV VISSIM</p>
-    </div></details>
-   </div>
-   <figure class="media" style="margin:0"><button class="shot" data-full="vis-conflicts.jpg" data-cap="Conflict areas in VISSIM: protected right turns (left), permissive right turns (right). Student project output."><img src="vis-conflicts.jpg" alt="Two VISSIM views of an intersection with conflict areas"></button><figcaption class="cap">Conflict areas: protected right turns (left), permissive (right).</figcaption></figure>
-   <ol class="lc" style="--n:5"><li><b>Need</b><span>Safer or faster right turns on a tram corridor?</span></li><li><b>Data</b><span>Site counts, tram timetables and pedestrian counters</span></li><li><b>Model</b><span>VISSIM network with four modes and two signal plans</span></li><li><b>Result</b><span>Permissive: 18 s delay but many conflicts. Protected: 77 s</span></li><li><b>Use</b><span>Protected turns recommended for this corridor</span></li></ol>
-  </article>
- </div>
-</section>
-
-<section class="sec view" id="safety" data-view="safety" style="--lc:var(--r)">
- <div class="wrap">
-  <nav class="tabs" aria-label="Project areas"><a href="#signals" style="--lc:var(--o)">Signals</a><a href="#safety" style="--lc:var(--r)">Safety and design</a><a href="#planning" style="--lc:var(--s)">Planning</a></nav>
-  <div class="sh" style="padding-bottom:16px;border-bottom:2px solid var(--lc)"><h2>Road safety and design</h2><p>Slower, clearer and smoother roads.</p></div>
-  <article class="p" id="melville-aimsun">
-   <div>
-    <span class="role">Built end to end</span>
-    <h3>Melville Road: walk head start and 40 km/h, tested in Aimsun</h3>
-    <p class="one">Two people were killed at the Hope Street intersection on Melville Road in 2021 and 2023. I built an Aimsun model of 0.8 km of the road, with the 58 tram and three sets of traffic lights, and tested a 6-second walk head start and a 40 km/h limit.</p>
-    <div class="nums"><div><strong>+10%</strong><span>more driving time with the walk head start</span></div><div><strong>+21 s</strong><span>per tram trip when 40 km/h is added</span></div><div><strong>12 / 12</strong><span>approaches where the model matches real traffic counts</span></div></div>
-    <details><summary>Details</summary><div class="d">
-     <ul><li>Built from real data: DTP traffic counts (SCATS, November 2026), DTP signal timing sheets, tram detector counts, OpenStreetMap and aerial photos</li><li>Checked with the DTP Transport Modelling Guidelines, Volume 4: seven random seeds, run spread under 3% in the base, all 12 approaches within GEH 5 (11 within 2), stable over time</li><li>Five scenarios, each run with the same seven seeds, so every change is compared run by run</li><li>Result: the walk head start adds about 12 s per km driven and 5 s per tram trip. 40 km/h adds about 19 s more per km and 16.5 s more per tram trip</li><li>Recommendation: put in the walk head start now, and decide 40 km/h in the state review, with stronger tram priority</li></ul>
-     <div class="dg" style="--n:4">
-      <figure><button class="shot" data-full="aimsun2-poster.jpg" data-cap="Project poster, A3. Base map data: OpenStreetMap contributors."><img src="aimsun2-poster.jpg" alt="Project poster: Melville Road walk head start and 40 km/h, Aimsun corridor study"></button><figcaption>Poster</figcaption></figure>
-      <figure><button class="shot" data-full="aimsun2-geh.jpg" data-cap="Model flows against SCATS counts on 12 approaches, peak hour. All within GEH 5, 11 within GEH 2."><img src="aimsun2-geh.jpg" alt="Scatter of modelled against counted flows with GEH bands"></button><figcaption>Matches counts</figcaption></figure>
-      <figure><button class="shot" data-full="aimsun2-stability.jpg" data-cap="Vehicles in the network and average speed, minute by minute, for seven runs. Each run stays close to the median."><img src="aimsun2-stability.jpg" alt="Line charts of vehicles in the network and speed for seven runs"></button><figcaption>Stable runs</figcaption></figure>
-      <figure><button class="shot" data-full="aimsun2-vht.jpg" data-cap="Total driving time by scenario, mean of seven runs, with the 95% range."><img src="aimsun2-vht.jpg" alt="Bar chart of driving time by scenario"></button><figcaption>Driving time</figcaption></figure>
-     </div>
-     <p>Independent study, 2026, using DTP open data and the DTP Transport Modelling Guidelines, Volume 4. Limits: fixed-time signals without tram priority, no people walking, fixed routes, and no check against real journey times yet.</p>
-     <p class="tl"><b>Tools</b> Aimsun Next, Python</p>
-    </div></details>
-   </div>
-   <figure class="media" style="margin:0"><button class="shot" data-full="aimsun2-albion.jpg" data-cap="Aimsun model at Albion Street: two lanes each way on Melville Road, one on Albion Street, tram stops in the centre lanes (yellow)."><img src="aimsun2-albion.jpg" alt="Aimsun model of the Melville Road and Albion Street junction"></button><figcaption class="cap">Aimsun model at Albion Street, with tram stops in the centre lanes.</figcaption></figure>
-   <ol class="lc" style="--n:5"><li><b>Need</b><span>Two people were killed here. What do safer options cost?</span></li><li><b>Data</b><span>SCATS counts, signal sheets, tram counts</span></li><li><b>Model</b><span>Aimsun, 5 scenarios, 7 runs each, DTP checks</span></li><li><b>Result</b><span>Head start: small cost. 40 km/h: bigger cost for cars and trams</span></li><li><b>Use</b><span>Head start now; 40 km/h in the state review</span></li></ol>
-  </article>
-
-  <article class="p" id="design">
-   <div>
-    <span class="role">Taught and supervised</span>
-    <h3>Geometric design of an urban arterial</h3>
-    <p class="one">From a two-hour traffic count to lanes, a horizontal curve and a crest curve that meet Austroads.</p>
-    <div class="nums"><div><strong>47,700</strong><span>vehicles a day</span></div><div><strong>160 m</strong><span>curve radius, 3% superelevation</span></div><div><strong>205 m</strong><span>crest curve for safe stopping</span></div></div>
-   </div>
-   <figure class="media panel" style="margin:0">
-    <h4>Crest curve between a +5% and a −2% grade</h4>
-    <div class="fig" id="crest" style="min-height:220px" role="img" aria-label="Vertical crest curve rising from 92.5 m to a peak near 97.9 m and ending at 97 m over 300 m"><svg id="crestsvg"></svg></div>
-   </figure>
-  </article>
+  <nav class="tabs" aria-label="Project areas"><a href="#measure" style="--lc:var(--r)">1 Measure</a><a href="#predict" style="--lc:var(--s)">2 Predict</a><a href="#design" style="--lc:var(--o)">3 Design</a></nav>
+  <div class="lvh"><i>1</i><h2>What is happening?</h2><p>Measure the road and the traffic before changing anything.</p></div>
 
   <article class="p" id="roughsense">
    <div>
@@ -434,72 +354,47 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
     <figure><iframe src="https://www.youtube-nocookie.com/embed/YvdD4xM0vX4" title="7NEWS report on the RACV pothole patrol" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe><figcaption>7NEWS · <a class="lk" href="https://www.racv.com.au/about-racv/newsroom/pothole-patrol.html">RACV story</a></figcaption></figure>
    </div></div>
   </article>
+
+  <p class="sub">Making the data right</p>
+  <div class="minis">
+   <article class="m" id="counts">
+    <div class="mm"><button class="shot" data-full="sidra-season.jpg" data-cap="Weekday peak-hour traffic by month as a share of the November survey, from SCATS counts."><img src="sidra-season.jpg" alt="Line chart of monthly peak-hour traffic"></button></div>
+    <h3>A year of signal counts</h3>
+    <p class="one">Is the survey day a normal day? Twelve months of SCATS counts on Melville Road show when traffic is high and when it is not.</p>
+    <p class="fact"><strong>Up to 17%</strong>less peak traffic in the summer holidays</p>
+    <details><summary>Details</summary><div class="d"><p>Three signal sites. September runs 1 to 5% above November. The design day is the 30th busiest peak hour of the year.</p><a class="lk" href="#melville">Used in the SIDRA study</a></div></details>
+   </article>
+   <article class="m" id="gaps">
+    <div class="mm"><div class="bars" id="bemae"></div></div>
+    <h3>Filling gaps in live sensor data</h3>
+    <p class="one">Twelve methods compared for repairing sensor dropouts fast enough for real-time control.</p>
+    <p class="fact"><strong>10×</strong>lower error than interpolation, 0.33 s per run</p>
+    <details><summary>Details</summary><div class="d">
+     <button class="pc" data-full="be-paper.jpg" data-cap="Building and Environment, 2025."><img src="be-paper.jpg" alt="Header of the Building and Environment paper"><span><b>Building and Environment, 2025</b>Co-author</span></button>
+     <p>Transformers, diffusion models, GANs and graph networks on subway air-quality sensors. My part: study design, software and validation.</p>
+     <a class="lk" href="https://doi.org/10.1016/j.buildenv.2025.113713">Read the paper</a>
+    </div></details>
+   </article>
+   <article class="m" id="carla">
+    <div class="mm"><div class="loop"><div><strong>1</strong><b>Detect</b><span>Sensor detections, some of them fake</span></div><div><strong>2</strong><b>Filter</b><span>Reject the fake ones early</span></div><div><strong>3</strong><b>Track</b><span>Vehicles stay tracked in real time</span></div></div></div>
+    <h3>Autonomous-vehicle simulation in CARLA</h3>
+    <p class="one">Driving-simulator tests of a tracking filter that keeps following vehicles when false detections are injected.</p>
+    <p class="fact"><strong>IEEE TSP</strong>published 2026, co-author</p>
+    <details><summary>Details</summary><div class="d">
+     <button class="pc" data-full="tsp-paper.jpg" data-cap="IEEE Transactions on Signal Processing, 2026."><img src="tsp-paper.jpg" alt="Header of the IEEE Transactions on Signal Processing paper"><span><b>IEEE Trans. Signal Processing, 2026</b>Co-author</span></button>
+     <p>My part: the CARLA simulation. The filter rejects ghost measurements early, so tracking stays accurate and fast under attack.</p>
+     <p class="tl"><b>Tools</b> CARLA, Python</p>
+     <a class="lk" href="https://doi.org/10.1109/TSP.2026.3697369">Read the paper</a>
+    </div></details>
+   </article>
+  </div>
  </div>
 </section>
 
-<section class="sec view" id="guidepost" data-view="guidepost" style="--lc:var(--s)">
+<section class="sec view" id="predict" data-view="predict" style="--lc:var(--s)">
  <div class="wrap">
-  <div class="lvh"><i>Transport impact assessment software</i><h2>Guidepost</h2><p>Transport impact assessment, guided.</p></div>
-  <article class="p" id="gp">
-   <div>
-    <span class="role">Designed and built</span>
-    <h3>From a one-line brief to a draft assessment</h3>
-    <p class="one">The rules for a TIA differ in every state and sit across acts, planning schemes, guidelines and standards. Guidepost reads a one-line project brief, finds the real site on the map, and runs the transport impact assessment end to end: the rules that apply, the trips, the intersections, parking and a draft report. It explains each step and the rule behind it, so the user learns the method. It also reviews TIAs that others submit.</p>
-    <div class="nums"><div><strong>100+</strong><span>guidelines in the library</span></div><div><strong>8</strong><span>states and territories mapped</span></div><div><strong>13</strong><span>published reports used to test it; 3 run head to head</span></div><div><strong>6</strong><span>states and territories step by step in full</span></div></div>
-    <p class="gpone"><a href="guidepost/sample-8-louise-street.pdf" target="_blank" rel="noopener">Sample project: 8 Louise Street, Melbourne</a>, from a one-line brief, checked against what the council later asked for (PDF)</p>
-    <details><summary>Details</summary><div class="d">
-     <ul><li>Finds the site on OpenStreetMap: the frontage road and its speed, the nearest intersections and their controls, bus stops, light rail, schools and paths. These replace its assumptions. Aerial view, a 3D model of the site, Street View links, site photos, and Claude reading the pictures</li><li>Reviews a submitted TIA: coverage against the guideline, data age, recomputed trips, level of assessment, parking shortfalls and numbers to reconcile, with a draft letter to the proponent</li><li>Tests its own conclusions, from a review of TIA research: reruns with more trips and faster growth (forecasts are 17% from counts on average), Safe System scores for the access, a GEH calibration check, other developments nearby and a count after opening</li><li>Checks whether the numbers make sense: each trip rate, peak share, mode share, growth rate and road volume against published surveys and real reports, numbers that disagree with each other, the mistakes that most often make forecasts wrong, and Safe System speeds</li><li>For the ACT, traces 60 requirements of the 2026 TIA Guidelines to the project and reads five years of crashes from ACT open data</li><li>A guideline library of more than a hundred national and state guidelines, from the Austroads guides on traffic management, road design and safety to each state's impact assessment, modelling and parking rules. Each is a cover that opens to what it governs and where the software applies it, also on a 3D shelf</li><li>A SIDRA workbench: every input for every site, dialog by dialog, marked as guideline, default, map, user data or judgement. Claude can enter it all in SIDRA from one prompt, or the user follows the steps; results pasted back replace the sketch, with checks against the guideline</li><li>Shows where the uncertainty is: each key input, how it was decided, the range tested and whether the conclusion survives it; other developments kept in an uncertainty log</li><li>Explains each step of the run: what it did, the rule it applied, why it matters and what to check, with a short quiz from the project's own numbers</li><li>Runs end to end from one sentence: trip generation, distribution, a sketch intersection model (Webster delay for signals, gap acceptance for priority), parking and a draft report, listing every engineering judgement for the user to check</li><li>Learns from the user's corrections and uses them in later projects; hands off volumes to SIDRA, a Python script, and OD matrices for Aimsun or Vissim</li><li>Runs online; the user chooses where projects are kept: this browser, a folder on their computer, or their own Claude account</li><li>An LLM reads the project brief; a rule-based reader takes over when the model is off. What applies always comes from the document library, not the model</li><li>Document maps show how the acts, planning schemes, guidelines, standards and models connect in each jurisdiction</li><li>The ACT, NSW, Queensland, Western Australian and Tasmanian guidelines, and Victoria's planning provisions, step by step (levels of assessment, referrals, parking, intersection thresholds), with trip generation, parking and level of service calculators, letters to agencies and a report outline</li><li>A 3D site: signals, queues, buses, light rail, cyclists and people walking, with Webster delay as development traffic grows</li><li>Tested on 13 published reports; their gaps, and what reviewers asked for, became a checklist</li><li>I designed it and built it with AI coding assistance: JavaScript and three.js, running in the browser, with projects saved and versioned</li></ul>
-     <div class="dg" style="--n:2">
-      <figure><button class="shot" data-full="gp-h2h.jpg" data-cap="A real ACT report's brief run end to end and set against the consultant's numbers."><img src="gp-h2h.jpg" alt="Guidepost compared with a consultant's report for a childcare centre in Evatt"></button><figcaption>Head to head with a real report</figcaption></figure>
-      <figure><button class="shot" data-full="gp-check.jpg?v=2" data-cap="From one sentence: trips, level of assessment, intersections and parking, with every judgement call listed."><img src="gp-check.jpg?v=2" alt="Guidepost results after an end-to-end run: trips, level of assessment, intersection results and parking"></button><figcaption>End to end from a brief</figcaption></figure>
-      <figure><button class="shot" data-full="gp-library.jpg" data-cap="The guideline library: national and state guidelines as covers, by topic and place."><img src="gp-library.jpg" alt="Guideline covers in the library, filtered by topic and place"></button><figcaption>Guideline library</figcaption></figure>
-      <figure><button class="shot" data-full="gp-sidra.jpg" data-cap="SIDRA inputs dialog by dialog, each marked with where the value comes from."><img src="gp-sidra.jpg" alt="SIDRA workbench inputs with their basis"></button><figcaption>SIDRA workbench</figcaption></figure>
-      <figure><button class="shot" data-full="gp-robust.jpg" data-cap="Does the conclusion hold with more trips or faster growth? Safe System scores and calibration on the same page."><img src="gp-robust.jpg" alt="Guidepost robustness tests: scenarios, Safe System scores and checks"></button><figcaption>Testing the conclusion</figcaption></figure>
-      <figure><button class="shot" data-full="gp-sense.jpg" data-cap="Each number against published surveys and real reports, with its source."><img src="gp-sense.jpg" alt="Guidepost reality checks: trip rate, peak share and growth set against published ranges"></button><figcaption>Do the numbers make sense?</figcaption></figure>
-      <figure><button class="shot" data-full="gp-map.jpg" data-cap="How Queensland's documents connect, from the Planning Act to SIDRA."><img src="gp-map.jpg" alt="Document map for Queensland"></button><figcaption>Document map</figcaption></figure>
-      <figure><button class="shot" data-full="gp-tested.jpg" data-cap="Topics each published report covered, in the parts read."><img src="gp-tested.jpg" alt="Coverage table for ten published reports"></button><figcaption>Tested on real reports</figcaption></figure>
-     </div>
-    </div></details>
-    <p class="gpact"><a class="fgo" href="guidepost/">See Guidepost</a></p>
-   </div>
-   <figure class="media panel" style="margin:0">
-    <video src="gp-3d.mp4?v=2" poster="gp-3dposter.jpg" autoplay loop muted playsinline controls preload="metadata" style="width:100%;border-radius:10px;display:block;background:#0c1013" aria-label="The Guidepost guideline library in 3D"></video>
-    <p class="cap">The guideline library in 3D: national and state guidelines as covers, by topic. Open one to see what it governs and where Guidepost applies it. No sound. <a href="gp-demo.mp4?v=gp23-1">Watch a project run from brief to draft report (40 s)</a></p>
-    <div class="gpflow">
-     <figure><button class="shot" data-full="gp-check.jpg?v=2" data-cap="From one sentence: trips, level of assessment, intersections and parking, with every judgement call listed."><img src="gp-check.jpg?v=2" alt="Guidepost results after an end-to-end run"></button><figcaption><b>1</b> Brief to assessment</figcaption></figure>
-     <figure><button class="shot" data-full="gp-teach.jpg" data-cap="Each step: what Guidepost did, the rule it applied, why it matters and what to check."><img src="gp-teach.jpg" alt="A step of the run explained, with the rule behind it"></button><figcaption><b>2</b> Explains each step</figcaption></figure>
-     <figure><button class="shot" data-full="gp-review.jpg" data-cap="A sample report checked against the ACT guideline, with findings and what to ask the proponent."><img src="gp-review.jpg" alt="Review findings for a sample report"></button><figcaption><b>3</b> Reviews submitted TIAs</figcaption></figure>
-    </div>
-
-   </figure>
-   <ol class="lc" style="--n:5"><li><b>Need</b><span>TIA rules differ by state and sit across many documents</span></li><li><b>Data</b><span>Acts, schemes and guidelines for 8 jurisdictions, checked against the sources; the real site from OpenStreetMap</span></li><li><b>Build</b><span>Web app: an LLM reader, end-to-end run, explanations, robustness tests, a SIDRA workbench, a review mode, a guideline library and a 3D site</span></li><li><b>Test</b><span>13 published reports; 3 ACT reports run head to head</span></li><li><b>Result</b><span>Prepares, explains and reviews TIAs, with every judgement and uncertainty shown</span></li></ol>
-  </article>
- </div>
-</section>
-<section class="sec view" id="planning" data-view="planning" style="--lc:var(--s)">
- <div class="wrap">
-  <nav class="tabs" aria-label="Project areas"><a href="#signals" style="--lc:var(--o)">Signals</a><a href="#safety" style="--lc:var(--r)">Safety and design</a><a href="#planning" style="--lc:var(--s)">Planning</a></nav>
-  <div class="sh" style="padding-bottom:16px;border-bottom:2px solid var(--lc)"><h2>Transport planning</h2><p>How many people, by which mode, and what it takes to carry them.</p></div>
-  <article class="p" id="bus">
-   <div>
-    <span class="role">Planned and supervised</span>
-    <h3>Electric bus fleet: how many buses does the timetable need?</h3>
-    <p class="one">Seven Sunbury bus routes scheduled for diesel and for electric buses that must return to the depot to charge.</p>
-    <div class="nums"><div><strong>14</strong><span>electric buses, down from 21</span></div><div><strong>13</strong><span>diesel buses, down from 15</span></div><div><strong>≈ equal</strong><span>daily energy cost, electric and diesel</span></div></div>
-    <details><summary>Details</summary><div class="d">
-     <ul><li>Taught vehicle scheduling and supervised the team</li><li>PTV timetables, interlining between routes, midday charging windows</li><li>Energy cost: $1,894 a day electric, $1,877 to $2,250 diesel</li></ul>
-     <p>Course project, Transport Infrastructure Design, University of Melbourne, 2025.</p>
-    </div></details>
-   </div>
-   <figure class="media panel" style="margin:0">
-    <h4>Fleet size falls with each planning step</h4>
-    <p class="cap" style="margin:0 0 8px;font-weight:600;color:var(--ink)">Diesel</p>
-    <div class="bars" id="fleetd"></div>
-    <p class="cap" style="margin:16px 0 8px;font-weight:600;color:var(--ink)">Electric</p>
-    <div class="bars" id="fleete"></div>
-   </figure>
-   <ol class="lc" style="--n:5"><li><b>Need</b><span>Can electric buses run today's timetable?</span></li><li><b>Data</b><span>PTV timetables for seven routes and depot travel times</span></li><li><b>Plan</b><span>Vehicle schedules with interlining and midday charging</span></li><li><b>Result</b><span>14 electric buses instead of 21, against 13 for diesel</span></li><li><b>Use</b><span>Fleet size and energy cost for a business case</span></li></ol>
-  </article>
+  <nav class="tabs" aria-label="Project areas"><a href="#measure" style="--lc:var(--r)">1 Measure</a><a href="#predict" style="--lc:var(--s)">2 Predict</a><a href="#design" style="--lc:var(--o)">3 Design</a></nav>
+  <div class="lvh"><i>2</i><h2>What will happen?</h2><p>How many trips, by which mode, on which road.</p></div>
 
   <article class="p" id="metro">
    <div>
@@ -543,9 +438,227 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
    <figure class="media" style="margin:0"><button class="shot" data-full="tsm-map-pair.jpg" data-cap="Travel time from the CBD: free flow (top) and morning peak (bottom). Student project output."><img src="tsm-map-pair.jpg" alt="Two maps of travel time from the CBD, free flow and congested"></button><figcaption class="cap">Travel time from the CBD: free flow (top), morning peak (bottom).</figcaption></figure>
    <ol class="lc" style="--n:5"><li><b>Need</b><span>Where is the network congested, and what would an upgrade do?</span></li><li><b>Data</b><span>Chicago road network, demand matrices and GTFS feeds</span></li><li><b>Model</b><span>Equilibrium assignment with three algorithms</span></li><li><b>Result</b><span>Biconjugate Frank–Wolfe converged fastest; rerouting changes the benefit of an upgrade</span></li><li><b>Use</b><span>Travel-time maps for car and public transport</span></li></ol>
   </article>
+
+  <article class="p" id="carbon">
+   <div>
+    <span class="role">Planned and supervised</span>
+    <h3>Household carbon footprint and travel demand</h3>
+    <p class="one">Which households produce the most travel CO2, and why? Survey trips turned into a carbon footprint for every household, then into demand models.</p>
+    <div class="nums"><div><strong>14×</strong><span>CO2 per km, driving alone against bus</span></div><div><strong>307</strong><span>zones in the trip matrix</span></div><div><strong>6</strong><span>travel modes modelled</span></div></div>
+    <details><summary>Details</summary><div class="d">
+     <ul><li>Set the project and guided each student through data, code and model choices</li><li>Regression of household CO2; gravity model; logit and nested logit</li></ul>
+     <p>Course project, Transport Systems Modelling, University of Melbourne, 2025.</p>
+     <p class="tl"><b>Tools</b> PostgreSQL, Python, Biogeme, VISTA</p>
+    </div></details>
+   </div>
+   <figure class="media panel" style="margin:0">
+    <h4>CO2 per passenger-kilometre, by mode</h4>
+    <div class="bars" id="co2bars"></div>
+    <p class="cap">Grams of CO2 per passenger-km.</p>
+   </figure>
+   <ol class="lc" style="--n:5"><li><b>Need</b><span>Which households produce the most travel CO2, and why?</span></li><li><b>Data</b><span>Survey trips by mode and distance, with emission factors</span></li><li><b>Model</b><span>Regression for CO2, gravity model, logit mode choice</span></li><li><b>Result</b><span>Car ownership and living outside Melbourne raise CO2 most; apartments lower it</span></li><li><b>Use</b><span>Shows where policy can cut emissions fastest</span></li></ol>
+  </article>
+
+  <p class="sub">Who drives, who takes the tram, and why: my PhD research</p>
+  <div class="minis">
+   <article class="m" id="duet">
+    <div class="mm"><div class="dots" id="duetdots"></div></div>
+    <h3>DUET</h3>
+    <p class="one">An algorithm that builds choice models automatically and keeps them readable.</p>
+    <p class="fact"><strong>77.3%</strong>test accuracy, best of six models</p>
+    <details><summary>Details</summary><div class="d">
+     <button class="pc" data-full="duet-paper.jpg" data-cap="Published in Transportation, 2025."><img src="duet-paper.jpg" alt="First page of the DUET paper"><span><b>Transportation, 2025</b>First author</span></button>
+     <p>Genetic search with maximum likelihood estimation, tested on Swissmetro data. 6.5% better Brier score than a neural network.</p>
+     <a class="lk" href="https://doi.org/10.1007/s11116-024-10579-1">Read the paper</a>
+    </div></details>
+   </article>
+   <article class="m" id="binn">
+    <div class="mm"><button class="shot" data-full="binn-concept.jpg" data-cap="BINN (green) follows the expected trend; a plain neural network (purple) breaks it."><img src="binn-concept.jpg" alt="Utility against cost for BINN and a plain neural network"></button></div>
+    <h3>BINN</h3>
+    <p class="one">A neural network that respects travel behaviour, so values of time stay believable.</p>
+    <p class="fact"><strong>−64%</strong>error in value of waiting time against a standard neural network, in tests with known true values</p>
+    <details><summary>Details</summary><div class="d">
+     <button class="pc" data-full="binn-paper.jpg" data-cap="BINN paper, under review."><img src="binn-paper.jpg" alt="First page of the BINN paper"><span><b>Under review</b>First author</span></button>
+     <p>Behavioural rules built into the network and its loss. Accuracy 74.2%, on par with a deep network at 74.7%.</p>
+    </div></details>
+   </article>
+   <article class="m" id="infinity">
+    <div class="mm"><button class="shot" data-full="infinity-ui.jpg" data-cap="Infinity, the working prototype."><img src="infinity-ui.jpg" alt="Infinity chat assistant web app"></button></div>
+    <h3>Infinity</h3>
+    <p class="one">An AI agent that guides analysts through building a choice model and writes the code.</p>
+    <p class="fact"><strong>LLM + RAG</strong>fine-tuned Mistral-7B</p>
+    <details><summary>Details</summary><div class="d">
+     <button class="pc" data-full="infinity-paper.jpg" data-cap="Infinity paper, prepared for submission."><img src="infinity-paper.jpg" alt="First page of the Infinity paper"><span><b>Thesis chapter</b>First author</span></button>
+     <p>Full web app with LoRA fine-tuning and FAISS retrieval. Scored 3.06 out of 5 on an expert rubric.</p>
+    </div></details>
+   </article>
+  </div>
  </div>
 </section>
 
+<section class="sec view" id="design" data-view="design" style="--lc:var(--o)">
+ <div class="wrap">
+  <nav class="tabs" aria-label="Project areas"><a href="#measure" style="--lc:var(--r)">1 Measure</a><a href="#predict" style="--lc:var(--s)">2 Predict</a><a href="#design" style="--lc:var(--o)">3 Design</a></nav>
+  <div class="lvh"><i>3</i><h2>What should we change?</h2><p>Test the change, count what it costs, then recommend.</p></div>
+
+  <article class="p" id="melville">
+   <div>
+    <span class="role">Built end to end</span>
+    <h3>Melville Road and Albion Street: walk-first signals on a tram route</h3>
+    <p class="one">Pedestrians at this Brunswick West crossroads have been hit by right-turning drivers. A SIDRA model built to the DTP intersection modelling guidelines tested a 6-second head start for people walking, with and without a peak-hour right-turn ban.</p>
+    <div class="nums"><div><strong>0.88</strong><span>degree of saturation, recommended option (limit 0.90)</span></div><div><strong>1.06</strong><span>with the head start alone: over capacity</span></div><div><strong>+4 s</strong><span>average delay per person</span></div></div>
+    <details><summary>Details</summary><div class="d">
+     <ul><li>12 months of SCATS counts at three signal sites; upstream arrivals checked against stop-line throughput</li><li>Seasonality checked over a full year: summer holidays up to 17% quieter, September 1–5% busier than November. Options tested at the 30th busiest peak hour (AM ×1.01, PM ×1.03) and again at +5%, a level exceeded on only 3 days a year</li><li>Checked against the DTP Intersection Modelling Guidelines (2025): November survey, measured peak flow factor (96%), trams and buses as their own classes, delay per person, DoS limits of 0.90 and 0.95, and a sensitivity test</li><li>Turning flows estimated from approach and exit counts; lane flows calibrated to SCATS (GEH under 1.5)</li><li>Head start alone fails in the PM peak; banning the small Melville Road right turns frees the tram lanes and pays for it</li></ul>
+     <div class="dg" style="--n:4">
+      <figure><button class="shot" data-full="sidra-poster.jpg" data-cap="Project poster, A3. Base map data: OpenStreetMap contributors."><img src="sidra-poster.jpg" alt="Project poster: walk-first signals at Melville Road and Albion Street"></button><figcaption>Poster</figcaption></figure>
+      <figure><button class="shot" data-full="sidra-season.jpg" data-cap="Seasonality: weekday peak-hour traffic by month as a share of the November survey. Summer holidays are quieter; September is the busiest month."><img src="sidra-season.jpg" alt="Line chart of monthly peak-hour traffic as a percentage of November"></button><figcaption>Seasonality</figcaption></figure>
+      <figure><button class="shot" data-full="sidra-demand.jpg" data-cap="Southbound arrivals 256 m upstream against the stop-line count: demand, not just throughput."><img src="sidra-demand.jpg" alt="Chart comparing upstream arrivals with stop-line throughput"></button><figcaption>Demand check</figcaption></figure>
+      <figure><button class="shot" data-full="sidra-phasing.jpg" data-cap="SIDRA phasing for the recommended option: 6 s late start for vehicles, no right-turn arrows from Melville Road."><img src="sidra-phasing.jpg" alt="SIDRA phasing and timing dialog"></button><figcaption>Signal phasing</figcaption></figure>
+     </div>
+     <p>Independent study, 2026, using DTP open SCATS and signal data and the DTP Transport Modelling Guidelines, Volume 5 (2025). The model is calibrated but not fully validated: a queue survey and SCATS phase history would be needed.</p>
+     <p class="tl"><b>Tools</b> SIDRA INTERSECTION, Python</p>
+    </div></details>
+   </div>
+   <figure class="media" style="margin:0"><button class="shot" data-full="sidra-dos-options.jpg" data-cap="SIDRA degree of saturation by lane, PM design day: head start alone (left) and with the peak right-turn ban (right). SIDRA educational licence."><img src="sidra-dos-options.jpg" alt="Two SIDRA lane saturation diagrams side by side"></button><figcaption class="cap">SIDRA lane saturation, PM peak: head start alone (left), recommended option (right).</figcaption></figure>
+   <ol class="lc" style="--n:5"><li><b>Need</b><span>Right-turning drivers hit pedestrians. Can the signals help?</span></li><li><b>Data</b><span>A year of SCATS counts: peaks, seasonality and a design day</span></li><li><b>Model</b><span>SIDRA to DTP guidelines, with trams, buses and person delay</span></li><li><b>Result</b><span>Head start alone: 1.06. With the peak right-turn ban: 0.88</span></li><li><b>Use</b><span>A low-cost signal and signage change for DTP and council review</span></li></ol>
+  </article>
+
+  <article class="p" id="melville-aimsun">
+   <div>
+    <span class="role">Built end to end</span>
+    <h3>Melville Road: walk head start and 40 km/h, tested in Aimsun</h3>
+    <p class="one">Two people were killed at the Hope Street intersection on Melville Road in 2021 and 2023. I built an Aimsun model of 0.8 km of the road, with the 58 tram and three sets of traffic lights, and tested a 6-second walk head start and a 40 km/h limit.</p>
+    <div class="nums"><div><strong>+10%</strong><span>more driving time with the walk head start</span></div><div><strong>+21 s</strong><span>per tram trip when 40 km/h is added</span></div><div><strong>12 / 12</strong><span>approaches where the model matches real traffic counts</span></div></div>
+    <details><summary>Details</summary><div class="d">
+     <ul><li>Built from real data: DTP traffic counts (SCATS, November 2026), DTP signal timing sheets, tram detector counts, OpenStreetMap and aerial photos</li><li>Checked with the DTP Transport Modelling Guidelines, Volume 4: seven random seeds, run spread under 3% in the base, all 12 approaches within GEH 5 (11 within 2), stable over time</li><li>Five scenarios, each run with the same seven seeds, so every change is compared run by run</li><li>Result: the walk head start adds about 12 s per km driven and 5 s per tram trip. 40 km/h adds about 19 s more per km and 16.5 s more per tram trip</li><li>Recommendation: put in the walk head start now, and decide 40 km/h in the state review, with stronger tram priority</li></ul>
+     <div class="dg" style="--n:4">
+      <figure><button class="shot" data-full="aimsun2-poster.jpg" data-cap="Project poster, A3. Base map data: OpenStreetMap contributors."><img src="aimsun2-poster.jpg" alt="Project poster: Melville Road walk head start and 40 km/h, Aimsun corridor study"></button><figcaption>Poster</figcaption></figure>
+      <figure><button class="shot" data-full="aimsun2-geh.jpg" data-cap="Model flows against SCATS counts on 12 approaches, peak hour. All within GEH 5, 11 within GEH 2."><img src="aimsun2-geh.jpg" alt="Scatter of modelled against counted flows with GEH bands"></button><figcaption>Matches counts</figcaption></figure>
+      <figure><button class="shot" data-full="aimsun2-stability.jpg" data-cap="Vehicles in the network and average speed, minute by minute, for seven runs. Each run stays close to the median."><img src="aimsun2-stability.jpg" alt="Line charts of vehicles in the network and speed for seven runs"></button><figcaption>Stable runs</figcaption></figure>
+      <figure><button class="shot" data-full="aimsun2-vht.jpg" data-cap="Total driving time by scenario, mean of seven runs, with the 95% range."><img src="aimsun2-vht.jpg" alt="Bar chart of driving time by scenario"></button><figcaption>Driving time</figcaption></figure>
+     </div>
+     <p>Independent study, 2026, using DTP open data and the DTP Transport Modelling Guidelines, Volume 4. Limits: fixed-time signals without tram priority, no people walking, fixed routes, and no check against real journey times yet.</p>
+     <p class="tl"><b>Tools</b> Aimsun Next, Python</p>
+    </div></details>
+   </div>
+   <figure class="media" style="margin:0"><button class="shot" data-full="aimsun2-albion.jpg" data-cap="Aimsun model at Albion Street: two lanes each way on Melville Road, one on Albion Street, tram stops in the centre lanes (yellow)."><img src="aimsun2-albion.jpg" alt="Aimsun model of the Melville Road and Albion Street junction"></button><figcaption class="cap">Aimsun model at Albion Street, with tram stops in the centre lanes.</figcaption></figure>
+   <ol class="lc" style="--n:5"><li><b>Need</b><span>Two people were killed here. What do safer options cost?</span></li><li><b>Data</b><span>SCATS counts, signal sheets, tram counts</span></li><li><b>Model</b><span>Aimsun, 5 scenarios, 7 runs each, DTP checks</span></li><li><b>Result</b><span>Head start: small cost. 40 km/h: bigger cost for cars and trams</span></li><li><b>Use</b><span>Head start now; 40 km/h in the state review</span></li></ol>
+  </article>
+
+  <article class="p" id="swanston">
+   <div>
+    <span class="role">Planned and supervised</span>
+    <h3>Swanston Street signals: protected or permissive right turns?</h3>
+    <p class="one">A VISSIM model of two busy intersections with cars, trams, bikes and pedestrians. Permissive turns cut delay but add many conflicts, so protected turns suit this corridor.</p>
+    <div class="nums"><div><strong>77 s / 18 s</strong><span>average delay, protected against permissive turns</span></div><div><strong>4</strong><span>modes simulated together</span></div><div><strong>2</strong><span>signal plans tested</span></div></div>
+    <details><summary>Details</summary><div class="d">
+     <ul><li>Taught signal design and supervised the build</li><li>Demand from site counts, tram timetables and pedestrian counters</li><li>Cycle times from Webster's formula</li></ul>
+     <div class="dg" style="--n:2">
+      <figure><button class="shot" data-full="vis-network.jpg" data-cap="The modelled corridor on Swanston Street."><img src="vis-network.jpg" alt="Aerial view of the modelled corridor"></button><figcaption>Corridor</figcaption></figure>
+      <figure><button class="shot" data-full="vis-hook.jpg" data-cap="Bike hook turns in VISSIM."><img src="vis-hook.jpg" alt="VISSIM intersection with a hook turn path"></button><figcaption>Bike hook turns</figcaption></figure>
+     </div>
+     <p>Course project, Transport Systems, University of Melbourne, 2024. Screenshots and results: student project output.</p>
+     <p class="tl"><b>Tools</b> PTV VISSIM</p>
+    </div></details>
+   </div>
+   <figure class="media" style="margin:0"><button class="shot" data-full="vis-conflicts.jpg" data-cap="Conflict areas in VISSIM: protected right turns (left), permissive right turns (right). Student project output."><img src="vis-conflicts.jpg" alt="Two VISSIM views of an intersection with conflict areas"></button><figcaption class="cap">Conflict areas: protected right turns (left), permissive (right).</figcaption></figure>
+   <ol class="lc" style="--n:5"><li><b>Need</b><span>Safer or faster right turns on a tram corridor?</span></li><li><b>Data</b><span>Site counts, tram timetables and pedestrian counters</span></li><li><b>Model</b><span>VISSIM network with four modes and two signal plans</span></li><li><b>Result</b><span>Permissive: 18 s delay but many conflicts. Protected: 77 s</span></li><li><b>Use</b><span>Protected turns recommended for this corridor</span></li></ol>
+  </article>
+
+  <article class="p" id="arterial">
+   <div>
+    <span class="role">Taught and supervised</span>
+    <h3>Geometric design of an urban arterial</h3>
+    <p class="one">From a two-hour traffic count to lanes, a horizontal curve and a crest curve that meet Austroads.</p>
+    <div class="nums"><div><strong>47,700</strong><span>vehicles a day</span></div><div><strong>160 m</strong><span>curve radius, 3% superelevation</span></div><div><strong>205 m</strong><span>crest curve for safe stopping</span></div></div>
+   </div>
+   <figure class="media panel" style="margin:0">
+    <h4>Crest curve between a +5% and a −2% grade</h4>
+    <div class="fig" id="crest" style="min-height:220px" role="img" aria-label="Vertical crest curve rising from 92.5 m to a peak near 97.9 m and ending at 97 m over 300 m"><svg id="crestsvg"></svg></div>
+   </figure>
+  </article>
+
+  <article class="p" id="bus">
+   <div>
+    <span class="role">Planned and supervised</span>
+    <h3>Electric bus fleet: how many buses does the timetable need?</h3>
+    <p class="one">Seven Sunbury bus routes scheduled for diesel and for electric buses that must return to the depot to charge.</p>
+    <div class="nums"><div><strong>14</strong><span>electric buses, down from 21</span></div><div><strong>13</strong><span>diesel buses, down from 15</span></div><div><strong>≈ equal</strong><span>daily energy cost, electric and diesel</span></div></div>
+    <details><summary>Details</summary><div class="d">
+     <ul><li>Taught vehicle scheduling and supervised the team</li><li>PTV timetables, interlining between routes, midday charging windows</li><li>Energy cost: $1,894 a day electric, $1,877 to $2,250 diesel</li></ul>
+     <p>Course project, Transport Infrastructure Design, University of Melbourne, 2025.</p>
+    </div></details>
+   </div>
+   <figure class="media panel" style="margin:0">
+    <h4>Fleet size falls with each planning step</h4>
+    <p class="cap" style="margin:0 0 8px;font-weight:600;color:var(--ink)">Diesel</p>
+    <div class="bars" id="fleetd"></div>
+    <p class="cap" style="margin:16px 0 8px;font-weight:600;color:var(--ink)">Electric</p>
+    <div class="bars" id="fleete"></div>
+   </figure>
+   <ol class="lc" style="--n:5"><li><b>Need</b><span>Can electric buses run today's timetable?</span></li><li><b>Data</b><span>PTV timetables for seven routes and depot travel times</span></li><li><b>Plan</b><span>Vehicle schedules with interlining and midday charging</span></li><li><b>Result</b><span>14 electric buses instead of 21, against 13 for diesel</span></li><li><b>Use</b><span>Fleet size and energy cost for a business case</span></li></ol>
+  </article>
+
+  <article class="p" id="crowd">
+   <div>
+    <span class="role">Research, first and sole author</span>
+    <h3>People walking: how crowds move, and how to keep the model right</h3>
+    <p class="one">A new model of how pedestrians choose their path, and a review of crowd simulations that correct themselves with live counts. Useful for stations, events and busy crossings.</p>
+    <div class="nums"><div><strong>137</strong><span>sources reviewed</span></div><div><strong>4</strong><span>correction methods compared</span></div><div><strong>2</strong><span>papers</span></div></div>
+    <details><summary>Details</summary><div class="d">
+     <button class="pc" data-full="da-paper.jpg" data-cap="Published in Mathematics, 2023."><img src="da-paper.jpg" alt="First page of the data assimilation paper"><span><b>Mathematics, 2023</b>First author</span></button>
+     <p>Review: particle and Kalman filters for agent-based models of stations and events.</p>
+     <button class="pc" data-full="st-paper.jpg" data-cap="Spacetime metric for pedestrian movement. arXiv, 2022."><img src="st-paper.jpg" alt="First page of the spacetime metric paper"><span><b>arXiv, 2022</b>Sole author</span></button>
+     <p><b style="color:var(--ink)">Spacetime metric for pedestrian movement</b>: a model where obstacles and other people bend the space each walker moves through, so the shortest path avoids them.</p>
+     
+     <p class="tl"><b>Tools</b> Python, PTV Viswalk</p>
+     <a class="lk" href="https://doi.org/10.3390/math11204296">Review paper</a><a class="lk" href="https://arxiv.org/abs/2211.10792">Pedestrian model paper</a>
+    </div></details>
+   </div>
+   <figure class="media" style="margin:0"><button class="shot" data-full="st-geometry.jpg" data-cap="The geometry one pedestrian sees: another walker appears as a bump to walk around. Figures from the paper."><img src="st-geometry.jpg" alt="Surface and contour plots of the pedestrian spacetime geometry"></button><figcaption class="cap">What one pedestrian sees: another walker is a bump to walk around.</figcaption></figure>
+  </article>
+ </div>
+</section>
+
+<section class="sec view" id="guidepost" data-view="guidepost" style="--lc:var(--s)">
+ <div class="wrap">
+  <div class="lvh"><i>Transport impact assessment software</i><h2>Guidepost</h2><p>Transport impact assessment, guided.</p></div>
+  <article class="p" id="gp">
+   <div>
+    <span class="role">Designed and built</span>
+    <h3>From a one-line brief to a draft assessment</h3>
+    <p class="one">The rules for a TIA differ in every state and sit across acts, planning schemes, guidelines and standards. Guidepost reads a one-line project brief, finds the real site on the map, and runs the transport impact assessment end to end: the rules that apply, the trips, the intersections, parking and a draft report. It explains each step and the rule behind it, so the user learns the method. It also reviews TIAs that others submit.</p>
+    <div class="nums"><div><strong>100+</strong><span>guidelines in the library</span></div><div><strong>8</strong><span>states and territories mapped</span></div><div><strong>13</strong><span>published reports used to test it; 3 run head to head</span></div><div><strong>6</strong><span>states and territories step by step in full</span></div></div>
+    <p class="gpone"><a href="guidepost/sample-8-louise-street.pdf" target="_blank" rel="noopener">Sample project: 8 Louise Street, Melbourne</a>, from a one-line brief, checked against what the council later asked for (PDF)</p>
+    <details><summary>Details</summary><div class="d">
+     <ul><li>Finds the site on OpenStreetMap: the frontage road and its speed, the nearest intersections and their controls, bus stops, light rail, schools and paths. These replace its assumptions. Aerial view, a 3D model of the site, Street View links, site photos, and Claude reading the pictures</li><li>Reviews a submitted TIA: coverage against the guideline, data age, recomputed trips, level of assessment, parking shortfalls and numbers to reconcile, with a draft letter to the proponent</li><li>Tests its own conclusions, from a review of TIA research: reruns with more trips and faster growth (forecasts are 17% from counts on average), Safe System scores for the access, a GEH calibration check, other developments nearby and a count after opening</li><li>Checks whether the numbers make sense: each trip rate, peak share, mode share, growth rate and road volume against published surveys and real reports, numbers that disagree with each other, the mistakes that most often make forecasts wrong, and Safe System speeds</li><li>For the ACT, traces 60 requirements of the 2026 TIA Guidelines to the project and reads five years of crashes from ACT open data</li><li>A guideline library of more than a hundred national and state guidelines, from the Austroads guides on traffic management, road design and safety to each state's impact assessment, modelling and parking rules. Each is a cover that opens to what it governs and where the software applies it, also on a 3D shelf</li><li>A SIDRA workbench: every input for every site, dialog by dialog, marked as guideline, default, map, user data or judgement. Claude can enter it all in SIDRA from one prompt, or the user follows the steps; results pasted back replace the sketch, with checks against the guideline</li><li>Shows where the uncertainty is: each key input, how it was decided, the range tested and whether the conclusion survives it; other developments kept in an uncertainty log</li><li>Explains each step of the run: what it did, the rule it applied, why it matters and what to check, with a short quiz from the project's own numbers</li><li>Runs end to end from one sentence: trip generation, distribution, a sketch intersection model (Webster delay for signals, gap acceptance for priority), parking and a draft report, listing every engineering judgement for the user to check</li><li>Learns from the user's corrections and uses them in later projects; hands off volumes to SIDRA, a Python script, and OD matrices for Aimsun or Vissim</li><li>Runs online; the user chooses where projects are kept: this browser, a folder on their computer, or their own Claude account</li><li>An LLM reads the project brief; a rule-based reader takes over when the model is off. What applies always comes from the document library, not the model</li><li>Document maps show how the acts, planning schemes, guidelines, standards and models connect in each jurisdiction</li><li>The ACT, NSW, Queensland, Western Australian and Tasmanian guidelines, and Victoria's planning provisions, step by step (levels of assessment, referrals, parking, intersection thresholds), with trip generation, parking and level of service calculators, letters to agencies and a report outline</li><li>A 3D site: signals, queues, buses, light rail, cyclists and people walking, with Webster delay as development traffic grows</li><li>Tested on 13 published reports; their gaps, and what reviewers asked for, became a checklist</li><li>I designed it and built it with AI coding assistance: JavaScript and three.js, running in the browser, with projects saved and versioned</li></ul>
+     <div class="dg" style="--n:2">
+      <figure><button class="shot" data-full="gp-h2h.jpg" data-cap="A real ACT report's brief run end to end and set against the consultant's numbers."><img src="gp-h2h.jpg" alt="Guidepost compared with a consultant's report for a childcare centre in Evatt"></button><figcaption>Head to head with a real report</figcaption></figure>
+      <figure><button class="shot" data-full="gp-check.jpg?v=2" data-cap="From one sentence: trips, level of assessment, intersections and parking, with every judgement call listed."><img src="gp-check.jpg?v=2" alt="Guidepost results after an end-to-end run: trips, level of assessment, intersection results and parking"></button><figcaption>End to end from a brief</figcaption></figure>
+      <figure><button class="shot" data-full="gp-library.jpg" data-cap="The guideline library: national and state guidelines as covers, by topic and place."><img src="gp-library.jpg" alt="Guideline covers in the library, filtered by topic and place"></button><figcaption>Guideline library</figcaption></figure>
+      <figure><button class="shot" data-full="gp-sidra.jpg" data-cap="SIDRA inputs dialog by dialog, each marked with where the value comes from."><img src="gp-sidra.jpg" alt="SIDRA workbench inputs with their basis"></button><figcaption>SIDRA workbench</figcaption></figure>
+      <figure><button class="shot" data-full="gp-robust.jpg" data-cap="Does the conclusion hold with more trips or faster growth? Safe System scores and calibration on the same page."><img src="gp-robust.jpg" alt="Guidepost robustness tests: scenarios, Safe System scores and checks"></button><figcaption>Testing the conclusion</figcaption></figure>
+      <figure><button class="shot" data-full="gp-sense.jpg" data-cap="Each number against published surveys and real reports, with its source."><img src="gp-sense.jpg" alt="Guidepost reality checks: trip rate, peak share and growth set against published ranges"></button><figcaption>Do the numbers make sense?</figcaption></figure>
+      <figure><button class="shot" data-full="gp-map.jpg" data-cap="How Queensland's documents connect, from the Planning Act to SIDRA."><img src="gp-map.jpg" alt="Document map for Queensland"></button><figcaption>Document map</figcaption></figure>
+      <figure><button class="shot" data-full="gp-tested.jpg" data-cap="Topics each published report covered, in the parts read."><img src="gp-tested.jpg" alt="Coverage table for ten published reports"></button><figcaption>Tested on real reports</figcaption></figure>
+     </div>
+    </div></details>
+    <p class="gpact"><a class="fgo" href="guidepost/">See Guidepost</a></p>
+   </div>
+   <figure class="media panel" style="margin:0">
+    <video src="gp-3d.mp4?v=2" poster="gp-3dposter.jpg" autoplay loop muted playsinline controls preload="metadata" style="width:100%;border-radius:10px;display:block;background:#0c1013" aria-label="The Guidepost guideline library in 3D"></video>
+    <p class="cap">The guideline library in 3D: national and state guidelines as covers, by topic. Open one to see what it governs and where Guidepost applies it. No sound. <a href="gp-demo.mp4?v=gp23-1">Watch a project run from brief to draft report (40 s)</a></p>
+    <div class="gpflow">
+     <figure><button class="shot" data-full="gp-check.jpg?v=2" data-cap="From one sentence: trips, level of assessment, intersections and parking, with every judgement call listed."><img src="gp-check.jpg?v=2" alt="Guidepost results after an end-to-end run"></button><figcaption><b>1</b> Brief to assessment</figcaption></figure>
+     <figure><button class="shot" data-full="gp-teach.jpg" data-cap="Each step: what Guidepost did, the rule it applied, why it matters and what to check."><img src="gp-teach.jpg" alt="A step of the run explained, with the rule behind it"></button><figcaption><b>2</b> Explains each step</figcaption></figure>
+     <figure><button class="shot" data-full="gp-review.jpg" data-cap="A sample report checked against the ACT guideline, with findings and what to ask the proponent."><img src="gp-review.jpg" alt="Review findings for a sample report"></button><figcaption><b>3</b> Reviews submitted TIAs</figcaption></figure>
+    </div>
+
+   </figure>
+   <ol class="lc" style="--n:5"><li><b>Need</b><span>TIA rules differ by state and sit across many documents</span></li><li><b>Data</b><span>Acts, schemes and guidelines for 8 jurisdictions, checked against the sources; the real site from OpenStreetMap</span></li><li><b>Build</b><span>Web app: an LLM reader, end-to-end run, explanations, robustness tests, a SIDRA workbench, a review mode, a guideline library and a 3D site</span></li><li><b>Test</b><span>13 published reports; 3 ACT reports run head to head</span></li><li><b>Result</b><span>Prepares, explains and reviews TIAs, with every judgement and uncertainty shown</span></li></ol>
+  </article>
+ </div>
+</section>
 <section class="sec view" id="software" data-view="software">
  <div class="wrap">
   <div class="sh"><h2>Standards and software</h2></div>
@@ -562,11 +675,13 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
   </div>
   <div class="swl">
    <div><b>AutoCAD, Civil 3D</b><span>Road geometric design.</span></div>
-   <div><b>QGIS</b><span>Maps, networks and site data.</span></div>
+   <div><b>AequilibraE, QGIS</b><span>Traffic assignment, maps and site data.</span></div>
    <div><b>SCATS data</b><span>Counts for calibration, seasonality and peak hours.</span></div>
-   <div><b>Python</b><span>Traffic data checks and reports.</span></div>
+   <div><b>Python, PostgreSQL, Biogeme</b><span>Traffic and survey data, choice models.</span></div>
    <div><b>TransCAD, OpenPaths EMME</b><span>Network and demand modelling.</span></div>
    <div><b>LiDAR, GNSS, cameras</b><span>Road condition survey from a vehicle.</span></div>
+   <div><b>AI and machine learning</b><span>PyTorch, LLM fine-tuning and RAG, YOLO.</span></div>
+   <div><b>CARLA, Viswalk</b><span>Driving and pedestrian simulation.</span></div>
   </div>
  </div>
 </section>
@@ -665,8 +780,8 @@ bars('bemae',[['Transformer',1.83],['CSDI diffusion',1.96],['BRITS',3.04],['US-G
 
 
 (()=>{try{const m=document.querySelector('meta[name=build]');if(!m||sessionStorage.getItem('pft')===m.content)return;fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{const b=(t.match(/<meta name="build" content="([^"]+)"/)||[])[1];if(b&&b!==m.content&&sessionStorage.getItem('pft')!==b){sessionStorage.setItem('pft',b);location.replace(location.pathname+'?v='+b+location.hash);}else sessionStorage.setItem('pft',m.content);}).catch(()=>{});}catch(e){}})();
-const VIEWS=['home','about','signals','safety','guidepost','planning','software','teaching','credentials'];
-const NEXT={about:['signals','Signals'],signals:['safety','Safety and design'],safety:['guidepost','Traffic impact assessment'],guidepost:['planning','Transport planning'],planning:['software','Standards and software'],software:['teaching','Teaching'],teaching:['credentials','Credentials'],credentials:['signals','Signals']};
+const VIEWS=['home','about','measure','predict','design','guidepost','software','teaching','credentials'];
+const NEXT={about:['measure','What is happening?'],measure:['predict','What will happen?'],predict:['design','What should we change?'],design:['guidepost','Guidepost'],guidepost:['software','Standards and software'],software:['teaching','Teaching'],teaching:['credentials','Credentials'],credentials:['measure','What is happening?']};
 for(const v in NEXT){const w=document.querySelector(`[data-view="${v}"] .wrap`);const d=document.createElement('div');d.className='next';d.innerHTML=`<a href="#home">← Overview</a><a href="#${NEXT[v][0]}">Next: ${NEXT[v][1]} →</a>`;w.appendChild(d)}
 function route(){
  const id=location.hash.slice(1)||'home';let el=document.getElementById(id),view=VIEWS.includes(id)?id:(el&&el.closest('[data-view]')?.dataset.view)||'home';
