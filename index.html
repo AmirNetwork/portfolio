@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="20261222a">
+<meta name="build" content="20261222b">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amir Ghorbani projects</title>
 <meta name="claude:search" content="Project portfolio of a transport modeller. A calm, paper-white page with serif headings: modelling software with screenshots first, then projects grouped as strategic, operational and real-time, each with one picture, three results and a fold-out for detail, followed by teaching and credentials. Also called a portfolio site, case-study page or project showcase.">
@@ -232,6 +232,18 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
 .lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid #6b7f78;background:#12201b;color:#fff;font:600 15px "IBM Plex Sans",sans-serif;padding:0 18px;cursor:pointer}
 .gpflow{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0 10px}.gpflow figure{margin:0}.gpflow .shot{display:block;width:100%;padding:0;border:1px solid rgba(0,0,0,.1);border-radius:8px;overflow:hidden;background:none;cursor:zoom-in}.gpflow img{display:block;width:100%;height:150px;object-fit:cover;object-position:top}.gpflow figcaption{font-size:13px;margin-top:5px}.gpflow figcaption b{display:inline-block;width:18px;height:18px;line-height:18px;text-align:center;border-radius:50%;background:#0b6a4e;color:#fff;font-size:11px;margin-right:5px}@media(max-width:620px){.gpflow{grid-template-columns:1fr}.gpflow img{height:180px}}
 .gpone{margin:22px 0 0;font-size:15px;color:var(--mut)}.gpone a{color:var(--lc);font-weight:600}
+
+/* about */
+.ab{max-width:900px}
+.ab .open{font:600 clamp(24px,2.6vw,31px)/1.35 "Source Serif 4",Georgia,serif;letter-spacing:-.01em;max-width:27em;margin-bottom:clamp(36px,5vw,56px)}
+.st{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:14px 48px;align-items:start;padding:30px 0;border-top:1px solid var(--rule)}
+.st h3{font-size:25px}.st .when{color:var(--mut);font-size:15px;margin:6px 0 12px}
+.st p{max-width:56ch}
+.st img,.st .ph{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+.st .ph{border:1.5px dashed var(--rule);display:grid;place-items:center;text-align:center;color:var(--mut);font-size:14px;padding:14px}
+.st figure{margin:0}.st figcaption{font-size:12.5px;color:var(--mut);margin-top:6px}.st h3+p:not(.when){margin-top:10px}
+.st.nophoto{grid-template-columns:minmax(0,1fr)}
+@media(max-width:760px){.st{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -241,7 +253,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
 <header class="wrap">
  <div class="top">
   <a class="nm" href="#home">Amir Ghorbani</a>
-  <nav aria-label="Sections"><a href="#strategic">Projects</a><a href="#guidepost">TIA software</a><a href="#software">Software</a><a href="#teaching">Teaching</a><a href="#credentials">Credentials</a><a class="mail" href="mailto:amirghorbanimelb@gmail.com" aria-label="Email Amir"><svg><use href="#env"/></svg>Email</a></nav>
+  <nav aria-label="Sections"><a href="#about">About</a><a href="#strategic">Projects</a><a href="#guidepost">TIA software</a><a href="#software">Software</a><a href="#teaching">Teaching</a><a href="#credentials">Credentials</a><a class="mail" href="mailto:amirghorbanimelb@gmail.com" aria-label="Email Amir"><svg><use href="#env"/></svg>Email</a></nav>
  </div>
 </header>
 
@@ -259,6 +271,41 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
  </div>
 </div>
 
+
+<section class="sec view" id="about" data-view="about">
+ <div class="wrap ab">
+  <p class="open">I studied transport modelling because I like hard problems. I moved toward industry because I want to see the answers used on real roads.</p>
+
+  <article class="st nophoto"><div>
+   <h3>A school for gifted students</h3>
+   <p class="when">NODET (Sampad), Iran</p>
+   <p>I went to one of Iran's national schools for exceptional talents. Students get in through an entrance exam, and fewer than 5% of applicants are accepted.</p>
+  </div></article>
+
+  <article class="st"><div>
+   <h3>University of Tehran</h3>
+   <p class="when">Bachelor of Civil Engineering, 2019</p>
+   <p>This is Iran's oldest university, and places are decided by a national exam. I won the Faculty of Engineering's annual award, ranked 3rd among undergraduate students.</p>
+  </div><figure><img src="ab-tehran.jpg" alt="Main gate of the University of Tehran"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:University_of_Tehran_main_entrance_2019_2.jpg" rel="noopener">GTVM92</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a></figcaption></figure></article>
+
+  <article class="st"><div>
+   <h3>University of Melbourne</h3>
+   <p class="when">PhD in Transport Engineering, 2025</p>
+   <p>I was accepted into the PhD straight from my bachelor's degree, on a Melbourne Research Scholarship. I developed new ways to model how people choose to travel, published them, and taught Master's students how to build transport models.</p>
+  </div><img src="ab-melbourne.jpg" alt="Old Arts building, University of Melbourne"></article>
+
+  <article class="st"><div>
+   <h3>Into industry</h3>
+   <p class="when">RMIT University, based at MetaSpatial Solutions, 2025 to 2026</p>
+   <p>As I finished the PhD, I wanted industry experience, so I took a role inside a consultancy. RMIT employed me, and I worked from MetaSpatial's office with its engineers. We built a system that finds road defects from a moving vehicle, and tested it with RACV on Victorian roads. <a class="lk" href="#roughsense">See the project</a></p>
+  </div><img src="rs-office-metaspatial.jpg" alt="Amir Ghorbani at the MetaSpatial office"></article>
+
+  <article class="st nophoto"><div>
+   <h3>What I want next</h3>
+   <p>A long-term role in transport modelling or traffic engineering, where the model ends in a decision and I can see what gets built.</p>
+  </div></article>
+ </div>
+</section>
 
 <section class="sec view" id="guidepost" data-view="guidepost" style="--lc:var(--s)">
  <div class="wrap">
@@ -722,8 +769,8 @@ bars('bemae',[['Transformer',1.83],['CSDI diffusion',1.96],['BRITS',3.04],['US-G
 
 
 (()=>{try{const m=document.querySelector('meta[name=build]');if(!m||sessionStorage.getItem('pfb')===m.content)return;fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{const b=(t.match(/<meta name="build" content="([^"]+)"/)||[])[1];if(b&&b!==m.content&&sessionStorage.getItem('pfb')!==b){sessionStorage.setItem('pfb',b);location.replace(location.pathname+'?v='+b+location.hash);}else sessionStorage.setItem('pfb',m.content);}).catch(()=>{});}catch(e){}})();
-const VIEWS=['home','guidepost','strategic','operational','realtime','software','teaching','credentials'];
-const NEXT={guidepost:['strategic','Strategic planning'],strategic:['operational','Operational planning'],operational:['realtime','Real-time operations'],realtime:['software','Modelling software'],software:['teaching','Teaching and supervision'],teaching:['credentials','Credentials'],credentials:['strategic','Strategic planning']};
+const VIEWS=['home','about','guidepost','strategic','operational','realtime','software','teaching','credentials'];
+const NEXT={about:['strategic','Strategic planning'],guidepost:['strategic','Strategic planning'],strategic:['operational','Operational planning'],operational:['realtime','Real-time operations'],realtime:['software','Modelling software'],software:['teaching','Teaching and supervision'],teaching:['credentials','Credentials'],credentials:['strategic','Strategic planning']};
 for(const v in NEXT){const w=document.querySelector(`[data-view="${v}"] .wrap`);const d=document.createElement('div');d.className='next';d.innerHTML=`<a href="#home">← Overview</a><a href="#${NEXT[v][0]}">Next: ${NEXT[v][1]} →</a>`;w.appendChild(d)}
 function route(){
  const id=location.hash.slice(1)||'home';let el=document.getElementById(id),view=VIEWS.includes(id)?id:(el&&el.closest('[data-view]')?.dataset.view)||'home';
