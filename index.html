@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="20261223a">
+<meta name="build" content="20261223c">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Amir Ghorbani projects</title>
+<title>Amir Ghorbani, transport modelling and traffic engineering</title>
 <meta name="claude:search" content="Project portfolio of a transport modeller. A calm, paper-white page with serif headings: modelling software with screenshots first, then projects grouped as strategic, operational and real-time, each with one picture, three results and a fold-out for detail, followed by teaching and credentials. Also called a portfolio site, case-study page or project showcase.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -244,6 +244,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
 .st figure{margin:0}.st figcaption{font-size:12.5px;color:var(--mut);margin-top:6px}.st h3+p:not(.when){margin-top:10px}
 .st.nophoto{grid-template-columns:minmax(0,1fr)}
 @media(max-width:760px){.st{grid-template-columns:minmax(0,1fr)}}
+.sw .shot img{aspect-ratio:16/10;object-fit:cover;object-position:top}
 </style>
 </head>
 <body>
@@ -253,21 +254,21 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
 <header class="wrap">
  <div class="top">
   <a class="nm" href="#home">Amir Ghorbani</a>
-  <nav aria-label="Sections"><a href="#about">About</a><a href="#strategic">Projects</a><a href="#guidepost">TIA software</a><a href="#software">Software</a><a href="#teaching">Teaching</a><a href="#credentials">Credentials</a><a class="mail" href="mailto:amirghorbanimelb@gmail.com" aria-label="Email Amir"><svg><use href="#env"/></svg>Email</a></nav>
+  <nav aria-label="Sections"><a href="#about">About</a><a href="#strategic">Projects</a><a href="#guidepost">Traffic impact</a><a href="#software">Software</a><a href="#teaching">Teaching</a><a href="#credentials">Credentials</a><a class="mail" href="mailto:amirghorbanimelb@gmail.com" aria-label="Email Amir"><svg><use href="#env"/></svg>Email</a></nav>
  </div>
 </header>
 
 <div class="view" data-view="home">
  <div class="wrap home">
-  <p class="k">Transport modeller · PhD, University of Melbourne</p>
-  <h1>I'm Amir. I build transport models that planners and policy makers can act on.</h1>
+  <p class="k">Transport modeller and traffic engineer · PhD, University of Melbourne</p>
+  <h1>I'm Amir. I build transport models that planners and traffic engineers can act on.</h1>
   <p class="lede">My work covers three kinds of transport decisions. Pick one to see the projects.</p>
   <div class="areas">
-   <a class="area" href="#strategic" style="--lc:var(--s)"><img src="tc-fs-map.jpg" alt=""><div><i>01 · years ahead</i><h2>Strategic</h2><p>Demand models and network scenarios: where should we invest?</p><span>View projects</span></div></a>
-   <a class="area" href="#operational" style="--lc:var(--o)"><img src="vis-conflicts.jpg" alt=""><div><i>02 · days to months</i><h2>Operational</h2><p>Fleets, signals and corridors: how do we run the network?</p><span>View projects</span></div></a>
-   <a class="area" href="#realtime" style="--lc:var(--r)"><img src="rs-veh-racv.jpg" alt=""><div><i>03 · minutes</i><h2>Real-time</h2><p>Live sensing and data: what is happening right now?</p><span>View projects</span></div></a>
+   <a class="area" href="#strategic" style="--lc:var(--s)"><img src="tc-fs-map.jpg" alt=""><div><i>01 · years ahead</i><h2>Strategic</h2><p>Demand, mode shift and network models: where should we invest?</p><span>View projects</span></div></a>
+   <a class="area" href="#operational" style="--lc:var(--o)"><img src="vis-conflicts.jpg" alt=""><div><i>02 · days to months</i><h2>Operational</h2><p>Signals, intersections, road safety and fleets: how do we run the network?</p><span>View projects</span></div></a>
+   <a class="area" href="#realtime" style="--lc:var(--r)"><img src="rs-veh-racv.jpg" alt=""><div><i>03 · minutes</i><h2>Real-time</h2><p>Road condition, sensors and live data: what is happening right now?</p><span>View projects</span></div></a>
   </div>
-  <p class="also">Also: <a href="#roughsense">Industry experience</a><a href="#software">Modelling software</a><a href="#teaching">Teaching and supervision</a><a href="#credentials">Credentials</a><a href="traffic.html">Traffic engineering portfolio</a></p>
+  <p class="also">Also: <a href="#roughsense">Industry experience</a><a href="#guidepost">Traffic impact assessment</a><a href="#software">Software and standards</a><a href="#teaching">Teaching and supervision</a><a href="#credentials">Credentials</a></p>
  </div>
 </div>
 
@@ -349,7 +350,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
 
 <section class="sec view" id="software" data-view="software">
  <div class="wrap">
-  <div class="sh"><h2>Modelling software</h2><p>The packages I work in, with examples from my projects.</p></div>
+  <div class="sh"><h2>Software and standards</h2><p>What I work with, with examples from my projects.</p></div>
   <div class="sw3">
    <figure class="sw"><button class="shot" data-full="tc-fs-map.jpg" data-cap="TransCAD: assigned peak traffic coloured by volume-to-capacity ratio."><img src="tc-fs-map.jpg" alt="TransCAD network map with links coloured by congestion"></button><h3>TransCAD</h3><p>Four-step modelling, mode choice estimation and scenario testing.</p>
     <details><summary>Four-step workflow</summary><div class="d"><div class="dg" style="--n:2">
@@ -358,18 +359,26 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
      <figure><button class="shot" data-full="tc-fs-mode.jpg" data-cap="TransCAD: nested logit mode choice."><img src="tc-fs-mode.jpg" alt="TransCAD nested logit model"></button><figcaption>3 Mode choice</figcaption></figure>
      <figure><button class="shot" data-full="tc-fs-assign.jpg" data-cap="TransCAD: user-equilibrium traffic assignment."><img src="tc-fs-assign.jpg" alt="TransCAD traffic assignment settings"></button><figcaption>4 Assignment</figcaption></figure>
     </div></div></details></figure>
+   <figure class="sw"><button class="shot" data-full="sidra-phasing.jpg" data-cap="SIDRA phasing for Melville Road and Albion Street. SIDRA educational licence."><img src="sidra-phasing.jpg" alt="SIDRA phasing and timing dialog"></button><h3>SIDRA INTERSECTION</h3><p>Signal options, phasing and capacity, to DTP guidelines.</p></figure>
+   <figure class="sw"><button class="shot" data-full="aimsun2-albion.jpg" data-cap="Aimsun model at Albion Street, with tram stops in the centre lanes."><img src="aimsun2-albion.jpg" alt="Aimsun model of a junction"></button><h3>Aimsun Next</h3><p>Corridor simulation with signals and trams, checked against counts.</p></figure>
    <figure class="sw"><button class="shot" data-full="vis-signals.jpg" data-cap="PTV VISSIM: four-phase signal program with pedestrian phases."><img src="vis-signals.jpg" alt="VISSIM signal program"></button><h3>PTV VISSIM and Viswalk</h3><p>Microsimulation and signal design for cars, trams, bikes and pedestrians.</p></figure>
    <figure class="sw"><button class="shot" data-full="tsm-qgis.jpg" data-cap="QGIS with AequilibraE: travel times across the Chicago network."><img src="tsm-qgis.jpg" alt="QGIS travel time map with skim table"></button><h3>AequilibraE and QGIS</h3><p>Assignment, skims and public transport on city-scale networks.</p></figure>
+   <figure class="sw"><button class="shot" data-full="gp-review.jpg" data-cap="Guidepost reviewing a submitted traffic impact assessment."><img src="gp-review.jpg" alt="Guidepost review findings"></button><h3>Guidepost</h3><p>My own software for traffic impact assessment. <a class="lk" href="#guidepost">See it</a></p></figure>
   </div>
   <div class="swl">
    <div><b>OpenPaths EMME</b><span>Strategic network modelling. Bentley certificate, 2026.</span></div>
-   <div><b>Aimsun Next</b><span>Corridor micro-simulation with signals, trams and scenario testing.</span></div>
-   <div><b>SIDRA INTERSECTION</b><span>Signal options to DTP intersection modelling guidelines.</span></div>
    <div><b>CARLA</b><span>Autonomous-vehicle driving simulation.</span></div>
    <div><b>Python, PostgreSQL, Biogeme</b><span>Data pipelines and choice model estimation.</span></div>
    <div><b>AI and machine learning</b><span>PyTorch, LLM fine-tuning and RAG, YOLO.</span></div>
    <div><b>AutoCAD, Civil 3D</b><span>Road geometric design.</span></div>
    <div><b>LiDAR, GNSS, IMU</b><span>Sensor integration on NVIDIA Jetson.</span></div>
+  </div>
+  <p class="sub" style="margin-top:44px">Standards and guidelines</p>
+  <div class="swl" style="margin-top:0">
+   <div><b>Austroads road design</b><span>Curves, superelevation and sight distance, taught and checked in student designs.</span></div>
+   <div><b>DTP modelling guidelines</b><span>Volume 4 for the Aimsun corridor, Volume 5 for the SIDRA intersection.</span></div>
+   <div><b>Traffic impact guidelines</b><span>Every state and territory, with Victoria's planning and parking provisions, built into Guidepost.</span></div>
+   <div><b>Safe System and audits</b><span>NTRO course, Road Safety Audits for Non-Auditors, 2026.</span></div>
   </div>
  </div>
 </section>
@@ -485,7 +494,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
 <section class="sec view" id="operational" data-view="operational" style="--lc:var(--o)">
  <div class="wrap">
   <nav class="tabs" aria-label="Project areas"><a href="#strategic" style="--lc:var(--s)">Strategic</a><a href="#operational" style="--lc:var(--o)">Operational</a><a href="#realtime" style="--lc:var(--r)">Real-time</a></nav>
-  <div class="lvh"><i>02</i><h2>Operational planning</h2><p>Days to months: how do we run the network?</p></div>
+  <div class="lvh"><i>02</i><h2>Operational planning</h2><p>Days to months: signals, intersections, road safety and fleets.</p></div>
 
   <article class="p" id="melville">
    <div>
@@ -531,6 +540,26 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
    <ol class="lc" style="--n:5"><li><b>Need</b><span>Two people were killed here. What do safer options cost?</span></li><li><b>Data</b><span>SCATS counts, signal sheets, tram counts</span></li><li><b>Model</b><span>Aimsun, 5 scenarios, 7 runs each, DTP checks</span></li><li><b>Result</b><span>Head start: small cost. 40 km/h: bigger cost for cars and trams</span></li><li><b>Use</b><span>Head start now; 40 km/h in the state review</span></li></ol>
   </article>
 
+  <article class="p" id="swanston">
+   <div>
+    <span class="role">Planned and supervised</span>
+    <h3>Swanston Street signals: protected or permissive right turns?</h3>
+    <p class="one">A VISSIM model of two busy intersections with cars, trams, bikes and pedestrians. Permissive turns cut delay but add many conflicts, so protected turns suit this corridor.</p>
+    <div class="nums"><div><strong>77 s / 18 s</strong><span>average delay, protected against permissive turns</span></div><div><strong>4</strong><span>modes simulated together</span></div><div><strong>2</strong><span>signal plans tested</span></div></div>
+    <details><summary>Details</summary><div class="d">
+     <ul><li>Taught signal design and supervised the build</li><li>Demand from site counts, tram timetables and pedestrian counters</li><li>Cycle times from Webster's formula</li></ul>
+     <div class="dg" style="--n:2">
+      <figure><button class="shot" data-full="vis-network.jpg" data-cap="The modelled corridor on Swanston Street."><img src="vis-network.jpg" alt="Aerial view of the modelled corridor"></button><figcaption>Corridor</figcaption></figure>
+      <figure><button class="shot" data-full="vis-hook.jpg" data-cap="Bike hook turns in VISSIM."><img src="vis-hook.jpg" alt="VISSIM intersection with a hook turn path"></button><figcaption>Bike hook turns</figcaption></figure>
+     </div>
+     <p>Course project, Transport Systems, University of Melbourne, 2024. Screenshots and results: student project output.</p>
+     <p class="tl"><b>Tools</b> PTV VISSIM</p>
+    </div></details>
+   </div>
+   <figure class="media" style="margin:0"><button class="shot" data-full="vis-conflicts.jpg" data-cap="Conflict areas in VISSIM: protected right turns (left), permissive right turns (right). Student project output."><img src="vis-conflicts.jpg" alt="Two VISSIM views of an intersection with conflict areas"></button><figcaption class="cap">Conflict areas: protected right turns (left), permissive (right).</figcaption></figure>
+   <ol class="lc" style="--n:5"><li><b>Need</b><span>Safer or faster right turns on a tram corridor?</span></li><li><b>Data</b><span>Site counts, tram timetables and pedestrian counters</span></li><li><b>Model</b><span>VISSIM network with four modes and two signal plans</span></li><li><b>Result</b><span>Permissive: 18 s delay but many conflicts. Protected: 77 s</span></li><li><b>Use</b><span>Protected turns recommended for this corridor</span></li></ol>
+  </article>
+
   <article class="p" id="bus">
    <div>
     <span class="role">Planned and supervised</span>
@@ -550,26 +579,6 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
     <div class="bars" id="fleete"></div>
    </figure>
    <ol class="lc" style="--n:5"><li><b>Need</b><span>Can electric buses run today's timetable?</span></li><li><b>Data</b><span>PTV timetables for seven routes and depot travel times</span></li><li><b>Plan</b><span>Vehicle schedules with interlining and midday charging</span></li><li><b>Result</b><span>14 electric buses instead of 21, against 13 for diesel</span></li><li><b>Use</b><span>Fleet size and energy cost for a business case</span></li></ol>
-  </article>
-
-  <article class="p" id="swanston">
-   <div>
-    <span class="role">Planned and supervised</span>
-    <h3>Swanston Street signals: protected or permissive right turns?</h3>
-    <p class="one">A VISSIM model of two busy intersections with cars, trams, bikes and pedestrians. Permissive turns cut delay but add many conflicts, so protected turns suit this corridor.</p>
-    <div class="nums"><div><strong>77 s / 18 s</strong><span>average delay, protected against permissive turns</span></div><div><strong>4</strong><span>modes simulated together</span></div><div><strong>2</strong><span>signal plans tested</span></div></div>
-    <details><summary>Details</summary><div class="d">
-     <ul><li>Taught signal design and supervised the build</li><li>Demand from site counts, tram timetables and pedestrian counters</li><li>Cycle times from Webster's formula</li></ul>
-     <div class="dg" style="--n:2">
-      <figure><button class="shot" data-full="vis-network.jpg" data-cap="The modelled corridor on Swanston Street."><img src="vis-network.jpg" alt="Aerial view of the modelled corridor"></button><figcaption>Corridor</figcaption></figure>
-      <figure><button class="shot" data-full="vis-hook.jpg" data-cap="Bike hook turns in VISSIM."><img src="vis-hook.jpg" alt="VISSIM intersection with a hook turn path"></button><figcaption>Bike hook turns</figcaption></figure>
-     </div>
-     <p>Course project, Transport Systems, University of Melbourne, 2024. Screenshots and results: student project output.</p>
-     <p class="tl"><b>Tools</b> PTV VISSIM</p>
-    </div></details>
-   </div>
-   <figure class="media" style="margin:0"><button class="shot" data-full="vis-conflicts.jpg" data-cap="Conflict areas in VISSIM: protected right turns (left), permissive right turns (right). Student project output."><img src="vis-conflicts.jpg" alt="Two VISSIM views of an intersection with conflict areas"></button><figcaption class="cap">Conflict areas: protected right turns (left), permissive (right).</figcaption></figure>
-   <ol class="lc" style="--n:5"><li><b>Need</b><span>Safer or faster right turns on a tram corridor?</span></li><li><b>Data</b><span>Site counts, tram timetables and pedestrian counters</span></li><li><b>Model</b><span>VISSIM network with four modes and two signal plans</span></li><li><b>Result</b><span>Permissive: 18 s delay but many conflicts. Protected: 77 s</span></li><li><b>Use</b><span>Protected turns recommended for this corridor</span></li></ol>
   </article>
  </div>
 </section>
@@ -672,8 +681,8 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
    <div>
     <p class="one" style="margin:0">I taught road and transport design to Master's students and supervised their projects from brief to final report.</p>
     <ul class="subj">
-     <li><b>Transport Systems</b><span>Traffic flow theory, mode choice, VISSIM simulation, signal design</span></li>
-     <li><b>Transport Systems Modelling</b><span>Demand models, traffic assignment, AequilibraE</span></li>
+     <li><b>Transport Systems</b><span>Traffic flow theory, signal design, VISSIM simulation, mode choice</span></li>
+     <li><b>Transport Systems Modelling</b><span>Traffic assignment, demand models, AequilibraE</span></li>
      <li><b>Transport Infrastructure Design</b><span>Road geometric design, public transport operations</span></li>
     </ul>
    </div>
@@ -681,7 +690,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
   <article class="p" style="margin-top:56px">
    <div>
     <span class="role">Taught and supervised</span>
-    <h3>Geometric design of an urban arterial</h3>
+    <h3>Road geometric design of an urban arterial</h3>
     <p class="one">From a two-hour traffic count to lanes, a horizontal curve and a crest curve that meet Austroads.</p>
     <div class="nums"><div><strong>47,700</strong><span>vehicles a day</span></div><div><strong>160 m</strong><span>curve radius, 3% superelevation</span></div><div><strong>205 m</strong><span>crest curve for safe stopping</span></div></div>
    </div>
@@ -770,7 +779,7 @@ bars('bemae',[['Transformer',1.83],['CSDI diffusion',1.96],['BRITS',3.04],['US-G
 
 (()=>{try{const m=document.querySelector('meta[name=build]');if(!m||sessionStorage.getItem('pfb')===m.content)return;fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{const b=(t.match(/<meta name="build" content="([^"]+)"/)||[])[1];if(b&&b!==m.content&&sessionStorage.getItem('pfb')!==b){sessionStorage.setItem('pfb',b);location.replace(location.pathname+'?v='+b+location.hash);}else sessionStorage.setItem('pfb',m.content);}).catch(()=>{});}catch(e){}})();
 const VIEWS=['home','about','guidepost','strategic','operational','realtime','software','teaching','credentials'];
-const NEXT={about:['strategic','Strategic planning'],guidepost:['strategic','Strategic planning'],strategic:['operational','Operational planning'],operational:['realtime','Real-time operations'],realtime:['software','Modelling software'],software:['teaching','Teaching and supervision'],teaching:['credentials','Credentials'],credentials:['strategic','Strategic planning']};
+const NEXT={about:['strategic','Strategic planning'],guidepost:['strategic','Strategic planning'],strategic:['operational','Operational planning'],operational:['realtime','Real-time operations'],realtime:['software','Software and standards'],software:['teaching','Teaching and supervision'],teaching:['credentials','Credentials'],credentials:['strategic','Strategic planning']};
 for(const v in NEXT){const w=document.querySelector(`[data-view="${v}"] .wrap`);const d=document.createElement('div');d.className='next';d.innerHTML=`<a href="#home">← Overview</a><a href="#${NEXT[v][0]}">Next: ${NEXT[v][1]} →</a>`;w.appendChild(d)}
 function route(){
  const id=location.hash.slice(1)||'home';let el=document.getElementById(id),view=VIEWS.includes(id)?id:(el&&el.closest('[data-view]')?.dataset.view)||'home';
