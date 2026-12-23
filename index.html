@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="20261223c">
+<meta name="build" content="20261223d">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amir Ghorbani, transport modelling and traffic engineering</title>
 <meta name="claude:search" content="Project portfolio of a transport modeller. A calm, paper-white page with serif headings: modelling software with screenshots first, then projects grouped as strategic, operational and real-time, each with one picture, three results and a fold-out for detail, followed by teaching and credentials. Also called a portfolio site, case-study page or project showcase.">
@@ -245,6 +245,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
 .st.nophoto{grid-template-columns:minmax(0,1fr)}
 @media(max-width:760px){.st{grid-template-columns:minmax(0,1fr)}}
 .sw .shot img{aspect-ratio:16/10;object-fit:cover;object-position:top}
+.dl{margin:14px 0 16px;padding-left:18px}.dl li{margin:6px 0}
 </style>
 </head>
 <body>
@@ -254,7 +255,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
 <header class="wrap">
  <div class="top">
   <a class="nm" href="#home">Amir Ghorbani</a>
-  <nav aria-label="Sections"><a href="#about">About</a><a href="#strategic">Projects</a><a href="#guidepost">Traffic impact</a><a href="#software">Software</a><a href="#teaching">Teaching</a><a href="#credentials">Credentials</a><a class="mail" href="mailto:amirghorbanimelb@gmail.com" aria-label="Email Amir"><svg><use href="#env"/></svg>Email</a></nav>
+  <nav aria-label="Sections"><a href="#about">About</a><a href="#strategic">Projects</a><a href="#guidepost">Traffic impact</a><a href="#dashboards">Dashboards</a><a href="#software">Software</a><a href="#teaching">Teaching</a><a href="#credentials">Credentials</a><a class="mail" href="mailto:amirghorbanimelb@gmail.com" aria-label="Email Amir"><svg><use href="#env"/></svg>Email</a></nav>
  </div>
 </header>
 
@@ -268,7 +269,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
    <a class="area" href="#operational" style="--lc:var(--o)"><img src="vis-conflicts.jpg" alt=""><div><i>02 · days to months</i><h2>Operational</h2><p>Signals, intersections, road safety and fleets: how do we run the network?</p><span>View projects</span></div></a>
    <a class="area" href="#realtime" style="--lc:var(--r)"><img src="rs-veh-racv.jpg" alt=""><div><i>03 · minutes</i><h2>Real-time</h2><p>Road condition, sensors and live data: what is happening right now?</p><span>View projects</span></div></a>
   </div>
-  <p class="also">Also: <a href="#roughsense">Industry experience</a><a href="#guidepost">Traffic impact assessment</a><a href="#software">Software and standards</a><a href="#teaching">Teaching and supervision</a><a href="#credentials">Credentials</a></p>
+  <p class="also">Also: <a href="#roughsense">Industry experience</a><a href="#guidepost">Traffic impact assessment</a><a href="#dashboards">Dashboards</a><a href="#software">Software and standards</a><a href="#teaching">Teaching and supervision</a><a href="#credentials">Credentials</a></p>
  </div>
 </div>
 
@@ -345,6 +346,28 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
    </figure>
    <ol class="lc" style="--n:5"><li><b>Need</b><span>TIA rules differ by state and sit across many documents</span></li><li><b>Data</b><span>Acts, schemes and guidelines for 8 jurisdictions, checked against the sources; the real site from OpenStreetMap</span></li><li><b>Build</b><span>Web app: an LLM reader, end-to-end run, explanations, robustness tests, a SIDRA workbench, a review mode, a guideline library and a 3D site</span></li><li><b>Test</b><span>13 published reports; 3 ACT reports run head to head</span></li><li><b>Result</b><span>Prepares, explains and reviews TIAs, with every judgement and uncertainty shown</span></li></ol>
   </article>
+ </div>
+</section>
+
+<section class="sec view" id="dashboards" data-view="dashboards" style="--lc:var(--r)">
+ <div class="wrap">
+  <div class="sh"><h2>Dashboards</h2><p>Screens that turn field data and models into something a team can use.</p></div>
+  <article class="p" id="dash-vehicle">
+   <div>
+    <span class="role">Built for RoughSense, with RMIT, MetaSpatial and RACV</span>
+    <h3>In-vehicle data-collection dashboard</h3>
+    <p class="one">One screen in the car that shows where the car is and if the system is working. I built it and used it in field trials on Victorian roads.</p>
+    <ul class="dl"><li><b>Live map</b> of the vehicle's position</li><li><b>Data checks:</b> GPS accuracy, speed and free storage</li><li><b>Sensor checks:</b> image and scan counts for each camera and scanner</li><li><b>Touch buttons</b> for the cameras, scanner and map</li></ul>
+    <p><a class="lk" href="#roughsense">See the full project</a></p>
+   </div>
+   <button class="shot" data-full="rs-data-dashboard.jpg" data-cap="The in-vehicle data-collection dashboard I built."><img src="rs-data-dashboard.jpg" alt="In-vehicle dashboard with a live map, GPS accuracy, speed, storage and camera counts"></button>
+  </article>
+  <p class="sub" style="margin-top:44px">Maps and web tools</p>
+  <div class="sw3">
+   <figure class="sw"><button class="shot" data-full="rs-data-map.jpg" data-cap="3,284 detections on a test route, by defect type."><img src="rs-data-map.jpg" alt="Map of road defects by type"></button><h3>Road defect map</h3><p>3,284 detections on a Collingwood test route, by defect type.</p></figure>
+   <figure class="sw"><button class="shot" data-full="gp-robust.jpg" data-cap="Guidepost: testing the conclusion of an assessment."><img src="gp-robust.jpg" alt="Guidepost charts testing an assessment"></button><h3>Guidepost</h3><p>Maps, charts and checks for a traffic impact assessment. <a class="lk" href="#guidepost">See it</a></p></figure>
+   <figure class="sw"><button class="shot" data-full="infinity-ui.jpg" data-cap="Infinity: upload a dataset and build a choice model in a chat."><img src="infinity-ui.jpg" alt="Infinity web app"></button><h3>Infinity</h3><p>A web app to upload travel data and build a choice model with AI. <a class="lk" href="#infinity">See it</a></p></figure>
+  </div>
  </div>
 </section>
 
@@ -778,8 +801,8 @@ bars('bemae',[['Transformer',1.83],['CSDI diffusion',1.96],['BRITS',3.04],['US-G
 
 
 (()=>{try{const m=document.querySelector('meta[name=build]');if(!m||sessionStorage.getItem('pfb')===m.content)return;fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{const b=(t.match(/<meta name="build" content="([^"]+)"/)||[])[1];if(b&&b!==m.content&&sessionStorage.getItem('pfb')!==b){sessionStorage.setItem('pfb',b);location.replace(location.pathname+'?v='+b+location.hash);}else sessionStorage.setItem('pfb',m.content);}).catch(()=>{});}catch(e){}})();
-const VIEWS=['home','about','guidepost','strategic','operational','realtime','software','teaching','credentials'];
-const NEXT={about:['strategic','Strategic planning'],guidepost:['strategic','Strategic planning'],strategic:['operational','Operational planning'],operational:['realtime','Real-time operations'],realtime:['software','Software and standards'],software:['teaching','Teaching and supervision'],teaching:['credentials','Credentials'],credentials:['strategic','Strategic planning']};
+const VIEWS=['home','about','guidepost','strategic','operational','realtime','software','teaching','credentials','dashboards'];
+const NEXT={about:['strategic','Strategic planning'],guidepost:['dashboards','Dashboards'],dashboards:['software','Software and standards'],strategic:['operational','Operational planning'],operational:['realtime','Real-time operations'],realtime:['software','Software and standards'],software:['teaching','Teaching and supervision'],teaching:['credentials','Credentials'],credentials:['strategic','Strategic planning']};
 for(const v in NEXT){const w=document.querySelector(`[data-view="${v}"] .wrap`);const d=document.createElement('div');d.className='next';d.innerHTML=`<a href="#home">← Overview</a><a href="#${NEXT[v][0]}">Next: ${NEXT[v][1]} →</a>`;w.appendChild(d)}
 function route(){
  const id=location.hash.slice(1)||'home';let el=document.getElementById(id),view=VIEWS.includes(id)?id:(el&&el.closest('[data-view]')?.dataset.view)||'home';
