@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="20261223h">
+<meta name="build" content="20261224a">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amir Ghorbani, transport modelling and traffic engineering</title>
 <meta name="claude:search" content="Project portfolio of a transport modeller. A calm, paper-white page with serif headings: modelling software with screenshots first, then projects grouped as strategic, operational and real-time, each with one picture, three results and a fold-out for detail, followed by teaching and credentials. Also called a portfolio site, case-study page or project showcase.">
@@ -394,7 +394,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
      <figure><button class="shot" data-full="tc-fs-mode.jpg" data-cap="TransCAD: nested logit mode choice."><img src="tc-fs-mode.jpg" alt="TransCAD nested logit model"></button><figcaption>3 Mode choice</figcaption></figure>
      <figure><button class="shot" data-full="tc-fs-assign.jpg" data-cap="TransCAD: user-equilibrium traffic assignment."><img src="tc-fs-assign.jpg" alt="TransCAD traffic assignment settings"></button><figcaption>4 Assignment</figcaption></figure>
     </div></div></details></figure>
-   <figure class="sw"><button class="shot" data-full="sidra-phasing.jpg" data-cap="SIDRA phasing for Melville Road and Albion Street. SIDRA educational licence."><img src="sidra-phasing.jpg" alt="SIDRA phasing and timing dialog"></button><h3>SIDRA INTERSECTION</h3><p>Signal options, phasing and capacity, to DTP guidelines.</p></figure>
+   <figure class="sw"><button class="shot" data-full="sidra-phasing.jpg" data-cap="SIDRA phasing for Melville Road and Albion Street. SIDRA educational licence."><img src="sidra-phasing.jpg" alt="SIDRA phasing and timing dialog"></button><h3>SIDRA INTERSECTION</h3><p>Signal options, phasing and capacity, for single intersections and coordinated networks.</p></figure>
    <figure class="sw"><button class="shot" data-full="aimsun2-albion.jpg" data-cap="Aimsun model at Albion Street, with tram stops in the centre lanes."><img src="aimsun2-albion.jpg" alt="Aimsun model of a junction"></button><h3>Aimsun Next</h3><p>Corridor simulation with signals and trams, checked against counts.</p></figure>
    <figure class="sw"><button class="shot" data-full="vis-signals.jpg" data-cap="PTV VISSIM: four-phase signal program with pedestrian phases."><img src="vis-signals.jpg" alt="VISSIM signal program"></button><h3>PTV VISSIM and Viswalk</h3><p>Microsimulation and signal design for cars, trams, bikes and pedestrians.</p></figure>
    <figure class="sw"><button class="shot" data-full="tsm-qgis.jpg" data-cap="QGIS with AequilibraE: travel times across the Chicago network."><img src="tsm-qgis.jpg" alt="QGIS travel time map with skim table"></button><h3>AequilibraE and QGIS</h3><p>Assignment, skims and public transport on city-scale networks.</p></figure>
@@ -411,7 +411,7 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
   <p class="sub" style="margin-top:44px">Standards and guidelines</p>
   <div class="swl" style="margin-top:0">
    <div><b>Austroads road design</b><span>Curves, superelevation and sight distance, taught and checked in student designs.</span></div>
-   <div><b>DTP modelling guidelines</b><span>Volume 4 for the Aimsun corridor, Volume 5 for the SIDRA intersection.</span></div>
+   <div><b>DTP modelling guidelines</b><span>Volume 4 for the Aimsun corridor, Volume 5 for the SIDRA models.</span></div>
    <div><b>Traffic impact guidelines</b><span>Every state and territory, with Victoria's planning and parking provisions, built into Guidepost.</span></div>
    <div><b>Safe System and audits</b><span>NTRO course, Road Safety Audits for Non-Auditors, 2026.</span></div>
   </div>
@@ -551,6 +551,26 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
    </div>
    <figure class="media" style="margin:0"><button class="shot" data-full="sidra-dos-options.jpg" data-cap="SIDRA degree of saturation by lane, PM design day: head start alone (left) and with the peak right-turn ban (right). SIDRA educational licence."><img src="sidra-dos-options.jpg" alt="Two SIDRA lane saturation diagrams side by side"></button><figcaption class="cap">SIDRA lane saturation, PM peak: head start alone (left), recommended option (right).</figcaption></figure>
    <ol class="lc" style="--n:5"><li><b>Need</b><span>Right-turning drivers hit pedestrians. Can the signals help?</span></li><li><b>Data</b><span>A year of SCATS counts: peaks, seasonality and a design day</span></li><li><b>Model</b><span>SIDRA to DTP guidelines, with trams, buses and person delay</span></li><li><b>Result</b><span>Head start alone: 1.06. With the peak right-turn ban: 0.88</span></li><li><b>Use</b><span>A low-cost signal and signage change for DTP and council review</span></li></ol>
+  </article>
+
+  <article class="p" id="lygon">
+   <div>
+    <span class="role">Built end to end</span>
+    <h3>Lygon Street: a pedestrian head start at coordinated signals</h3>
+    <p class="one">In five years, 22 injury crashes happened at four signals on this Brunswick East tram street, and 13 of them involved someone walking or cycling. The signal timing sheets show a head start for people walking at only one of them. A SIDRA NETWORK model of all four tested what it would cost to add one at the others.</p>
+    <div class="nums"><div><strong>+1%</strong><span>travel time for everyone, cars and trams, with a 3-second head start</span></div><div><strong>0.78</strong><span>highest degree of saturation in any test (limit 0.90)</span></div><div><strong>4</strong><span>signals modelled together, with trams and buses</span></div></div>
+    <details><summary>Details</summary><div class="d">
+     <ul><li>Why here: all 5 pedestrian crashes at these signals were after 6 pm, so the evening (7 to 8 pm) was modelled as well as the afternoon peak</li><li>Why this fix: Victoria Street already has a 3-second head start, so the question was whether its neighbours could follow. It is a timing change, with no roadworks</li><li>Why a network model: the signals are 165 to 366 m apart, so traffic arrives in groups and a queue at one can reach the next</li><li>Built from DTP signal timing sheets and SCATS counts (nine weekdays, November 2026); lane use calibrated to the detectors</li><li>Seven runs: signals as they are, 3 seconds at Blyth Street and Glenlyon Road, and 6 seconds at all three intersections, in both periods, plus a test of the coordination</li><li>Six seconds costs 3 to 4% in travel time. The green wave still works without new offsets</li><li>Recommendation: start with 3 seconds at both intersections, then look at 6 seconds in the evening, when the pedestrian crashes happened</li></ul>
+     <div class="dg" style="--n:2">
+      <figure><button class="shot" data-full="lyg-crash.svg" data-cap="Injury crashes at each signal, 2021 to 2025, and how many involved someone walking or cycling. Source: Victorian road crash data."><img src="lyg-crash.svg" alt="Bar chart of crashes at four signals"></button><figcaption>The need</figcaption></figure>
+      <figure><button class="shot" data-full="lyg-dos.svg" data-cap="Degree of saturation at each signal for the three timings, afternoon peak and evening. All are under the 0.90 limit."><img src="lyg-dos.svg" alt="Bar charts of degree of saturation by signal"></button><figcaption>All under the limit</figcaption></figure>
+     </div>
+     <p>Independent study, 2026, using DTP open data. Limits: turning flows are estimated from lane counts, pedestrian numbers and the 90-second cycle are assumed, and tram stop time is not modelled. SIDRA shows the cost to traffic, not how many crashes are avoided. A turning count and a check of the current timings would come first.</p>
+     <p class="tl"><b>Tools</b> SIDRA INTERSECTION (NETWORK), Python</p>
+    </div></details>
+   </div>
+   <figure class="media" style="margin:0"><button class="shot" data-full="lyg-wave.svg" data-cap="Signal timings from the SIDRA network model, afternoon peak, signals as they are today. The blue band is northbound traffic meeting green at all four signals."><img src="lyg-wave.svg" alt="Diagram of green and red times at four signals with a band of northbound traffic passing through on green"></button><figcaption class="cap">The green wave on Lygon Street, afternoon peak. The head start had to fit without breaking it.</figcaption></figure>
+   <ol class="lc" style="--n:5"><li><b>Need</b><span>22 crashes, 13 with someone walking or cycling, and one head start among four signals</span></li><li><b>Data</b><span>SCATS counts, signal timing sheets, tram timetables and crash records</span></li><li><b>Model</b><span>Four signals in one SIDRA network, afternoon peak and evening</span></li><li><b>Result</b><span>3 seconds costs about 1% in travel time; every signal keeps spare capacity</span></li><li><b>Use</b><span>A low-cost timing change for DTP and council to trial</span></li></ol>
   </article>
 
   <article class="p" id="melville-aimsun">
