@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="20261224a">
+<meta name="build" content="20261224b">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amir Ghorbani, transport modelling and traffic engineering</title>
 <meta name="claude:search" content="Project portfolio of a transport modeller. A calm, paper-white page with serif headings: modelling software with screenshots first, then projects grouped as strategic, operational and real-time, each with one picture, three results and a fold-out for detail, followed by teaching and credentials. Also called a portfolio site, case-study page or project showcase.">
@@ -561,8 +561,10 @@ details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
     <div class="nums"><div><strong>+1%</strong><span>travel time for everyone, cars and trams, with a 3-second head start</span></div><div><strong>0.78</strong><span>highest degree of saturation in any test (limit 0.90)</span></div><div><strong>4</strong><span>signals modelled together, with trams and buses</span></div></div>
     <details><summary>Details</summary><div class="d">
      <ul><li>Why here: all 5 pedestrian crashes at these signals were after 6 pm, so the evening (7 to 8 pm) was modelled as well as the afternoon peak</li><li>Why this fix: Victoria Street already has a 3-second head start, so the question was whether its neighbours could follow. It is a timing change, with no roadworks</li><li>Why a network model: the signals are 165 to 366 m apart, so traffic arrives in groups and a queue at one can reach the next</li><li>Built from DTP signal timing sheets and SCATS counts (nine weekdays, November 2026); lane use calibrated to the detectors</li><li>Seven runs: signals as they are, 3 seconds at Blyth Street and Glenlyon Road, and 6 seconds at all three intersections, in both periods, plus a test of the coordination</li><li>Six seconds costs 3 to 4% in travel time. The green wave still works without new offsets</li><li>Recommendation: start with 3 seconds at both intersections, then look at 6 seconds in the evening, when the pedestrian crashes happened</li></ul>
-     <div class="dg" style="--n:2">
+     <div class="dg" style="--n:4">
       <figure><button class="shot" data-full="lyg-crash.svg" data-cap="Injury crashes at each signal, 2021 to 2025, and how many involved someone walking or cycling. Source: Victorian road crash data."><img src="lyg-crash.svg" alt="Bar chart of crashes at four signals"></button><figcaption>The need</figcaption></figure>
+      <figure><button class="shot" data-full="lyg-sidra.jpg" data-cap="SIDRA time-distance diagram for the afternoon peak: the green bands show how traffic moves between signals. SIDRA educational licence."><img src="lyg-sidra.jpg" alt="SIDRA time-distance diagram"></button><figcaption>Coordination</figcaption></figure>
+      <figure><button class="shot" data-full="lyg-phasing.jpg" data-cap="SIDRA movement data at Blyth Street: vehicles wait 6 seconds while people start walking. SIDRA educational licence."><img src="lyg-phasing.jpg" alt="SIDRA dialog with a 6-second late start for vehicles"></button><figcaption>Head start</figcaption></figure>
       <figure><button class="shot" data-full="lyg-dos.svg" data-cap="Degree of saturation at each signal for the three timings, afternoon peak and evening. All are under the 0.90 limit."><img src="lyg-dos.svg" alt="Bar charts of degree of saturation by signal"></button><figcaption>All under the limit</figcaption></figure>
      </div>
      <p>Independent study, 2026, using DTP open data. Limits: turning flows are estimated from lane counts, pedestrian numbers and the 90-second cycle are assumed, and tram stop time is not modelled. SIDRA shows the cost to traffic, not how many crashes are avoided. A turning count and a check of the current timings would come first.</p>
